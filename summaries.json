@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-11-28T07:54:41.913Z",
+  "generated_at": "2026-11-28T20:09:57.391Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "date": "2026-11-28T17:46:47.000Z",
+      "simple_summary": "OpenAI is fighting back against Apple in court by saying Apple is treating vendors unfairly. These two big tech companies are now in a legal battle with each other.",
+      "why_it_matters": "This mostly matters to investors and lawyers. There's nothing you need to do about it right now."
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "date": "2026-11-28T14:00:00.000Z",
+      "simple_summary": "A company called Sakana AI is building AI tools specifically for Japan so the country can be stronger in business and technology. They want Japan to have its own AI instead of relying on other countries.",
+      "why_it_matters": "This matters mostly to investors and people in Japan. If you're a small business owner elsewhere, there's nothing you need to know today."
+    },
     {
       "title": "Chinese American Fields Medalist Calls for Math Collaboration in AI Age",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWlJNS2hYa2k5VDQ5d2xqVElxVFRqVnJGMFV2bnZFOFBiTGhLRkRKbEljYTRKY0ltNE1FcHNHM2FJUjRrM0Vkd3VfTG1udkJja2VLcWNicE5ibEVYd3gtaTZtZGFDU0pIbFhfSVZ1RVVMQkNTUnRNZndOaGdIR3Y5RHA4a1JTLVkwcHZmdE01SVpSYWJ4dmVGYjQ4Mk1SV2ZzME9rczNpbHdBZlFfTGxjUDhTUnU1c1BCaDYxcmU4U09nNDB1SUZDQ0t3?oc=5",
       "source": "Sixth Tone",
       "date": "2026-11-28T06:31:26.000Z",
-      "simple_summary": "A mathematician from China and America is encouraging people to work together on math skills needed for artificial intelligence. This is about making sure different countries cooperate on AI knowledge.",
-      "why_it_matters": "This mostly matters to researchers and universities. There's nothing you need to do."
+      "simple_summary": "A mathematician is saying that countries should work together on AI instead of competing against each other. He believes sharing knowledge about math and AI will help everyone.",
+      "why_it_matters": "This is mostly interesting to professors and policy makers. For your daily life or small business, there's nothing here you need to act on."
     },
     {
       "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
       "source": "The Guardian",
       "date": "2026-11-28T05:00:00.000Z",
-      "simple_summary": "Some AI experts say that AI companies have discovered important information they haven't told the public about yet, and they worry it could cause serious problems. The experts think people should know about these findings.",
-      "why_it_matters": "This is a warning about keeping watch on what AI companies are doing, though the details aren't clear from the headline alone."
+      "simple_summary": "Some AI experts are warning that big AI companies know things that could cause serious worldwide problems. These experts think the companies should share these secrets with the public or government.",
+      "why_it_matters": "This is a warning about future risks from AI development. Right now there's no specific action you need to take, but it shows experts are concerned about safety."
     },
     {
       "title": "Exploring an AI reboot and the ethics that surround it",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzUyQkxTczhwaDhBYmhYaFhuNHhLUktJTGNRMS1XTDdGLXR0aWl5Z0RxTHRKcUJ0NURTSXJCZXNIMXhwSDB1NHhJeEEzR1pIMUxUR1VseXRwVlhxekhBNHB2bmRTa0ZGWGZtYWUyQ1pJLVpFLUxaNzJHaHg0UnBWWW9zeXFUMDVCRkFEbDJfY3NjQQ?oc=5",
       "source": "PBS",
       "date": "2026-11-27T23:35:30.000Z",
-      "simple_summary": "Someone is looking at what happens when you restart or rebuild an AI system, and asking what the right and wrong ways to do it are. This is about being fair and honest when making changes to AI.",
-      "why_it_matters": "This matters mostly to people building AI systems. Regular people won't see this directly."
+      "simple_summary": "An article is discussing what it means to restart or rebuild AI systems and the right way to do it. The focus is on the moral questions around these decisions.",
+      "why_it_matters": "Without more details it's hard to say if this affects you. This likely matters mostly to AI engineers and companies."
     },
     {
       "title": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFBtQzZXcFliTUQ0S3RaX3ZmZ1dIYlZxT3c2SDFHSElpVzdFajZ3TFRSUG80MHRHZURmankyTFdBMGNrRkZUZzZ3NHRUc2pYUGpJNGtRSTVHc0lHNExhaE10WF8yRUpNUVhaUTk1ZW9WaWdLa3RPem5WTDVIT0g1RlY1RldiWm1vd1ZvajQzaWNnSW1ldlF5SjV5VlBsdm91Mkx2UWs3eXh1cDEyRm5MMEl3?oc=5",
       "source": "Bloomberg.com",
       "date": "2026-11-27T18:43:36.000Z",
-      "simple_summary": "President Trump has made decisions about artificial intelligence that caused big ups and downs in stock prices on Wall Street during Thanksgiving week. Investors were reacting strongly to his choices.",
-      "why_it_matters": "This mostly matters to investors and people with stock portfolios. There's nothing you need to do."
+      "simple_summary": "Stock prices for AI and tech companies went up and down a lot this week because of things President Trump said about AI. Wall Street investors were reacting to his plans.",
+      "why_it_matters": "This matters mostly to stock investors. Unless you have money in tech stocks, it doesn't affect your daily life."
     },
     {
       "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORi1McEY4Z0s0WFpoM1JMenFlX1hiejdjbExuMkwyNlI4cWljR0V2V2pkcEV0NDRZYXM4Rzd2TFJjRnBJLW8tcWI5S0ZSX3lUcEpkaWs3X2J0MFpCd3BXZ2FZSm03WGV0WVlOdE8xSDhhR3R1Wk4ySGhaRkRPMk9mdm5XSV85QklC?oc=5",
       "source": "The New York Times",
       "date": "2026-11-27T18:01:19.000Z",
-      "simple_summary": "Russia wants to become a leader in artificial intelligence, but their involvement in war is making that goal harder for them. The conflict is taking resources and attention away from AI work.",
-      "why_it_matters": "This is news about other countries' technology plans. It doesn't affect your daily life or business."
+      "simple_summary": "Russia is trying to build strong AI technology but it's struggling because of the war and other problems affecting the country. Their AI efforts are slower than they want.",
+      "why_it_matters": "This is mostly important to foreign policy experts. For you as a business owner or retiree, there's nothing here you need to know."
     },
     {
       "title": "A gadget straight out of a James Bond film: Tiny tooth-mounted sensor recognizes silent speech",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByX2dETTR5V3pCenpSRlRrb09HN2xaMzVtNkx3d3g3SmhMOEVZVjNRX012b3Q3LV94VTFtXzhzcWlmY1ZySnk4MUFSRzdiS2ttcnZrbWpqMVlxREZXWE9pWG5RdzVPcTFtcU81RGQ1c045N2oxdzBlWS1GcXo?oc=5",
       "source": "Tech Xplore",
       "date": "2026-11-27T15:00:10.000Z",
-      "simple_summary": "Scientists have made a tiny sensor so small it can fit on a tooth, and it can understand what you're thinking or saying even when you're not making noise out loud. It works like those spy gadgets in movies.",
-      "why_it_matters": "This is still experimental technology. It may never become something regular people use."
+      "simple_summary": "Scientists created a tiny sensor that sticks on your tooth and can tell what you're thinking or saying just from small mouth movements. It's like technology from spy movies but real.",
+      "why_it_matters": "This is very early science that might lead to new inventions someday. Right now it's just research and not something any ordinary person can use."
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
       "source": "The Verge",
       "date": "2026-11-27T14:00:00.000Z",
-      "simple_summary": "Android phones can now have small AI helpers that show you useful information without you having to open an app. For example, one could tell you if you're about to miss your bus without you tapping around.",
-      "why_it_matters": "If you use an Android phone, this means AI tools could make finding information faster and easier in the future."
+      "simple_summary": "Android phones are getting new tools that let AI help you create small programs called widgets that do specific jobs. One example is a widget that tells you when your bus is coming.",
+      "why_it_matters": "If you have an Android phone, this means you might soon see easier ways for AI to help you customize your phone. It's a small convenience, not something urgent."
     },
     {
       "title": "Why SAP’s second 10,000-job overhaul in two years matters to CIOs",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHV2bTRnLXNka0tHZkpIR0ZFWGpHU1dDMXBBWGEtVXl6YjluVldlSWFZbEs2cnZxT2FSTUx6UXZCS1B0Q1pMUzJaa0N4NUM4MUl5Z1hBZHJOQW5oWDItYUN2eWpnQ2xaRmhtSER3aFZaODk0blViLWQ4SXp4RG9WNzlLUTlPbXB6UHBncWtVdjUtSUVCbkg1S2xzVkxobWxfYzNXS1VuRQ?oc=5",
       "source": "CIO",
       "date": "2026-11-27T12:14:31.000Z",
-      "simple_summary": "A big software company called SAP is laying off 10,000 workers for the second time in two years, and this matters to business technology leaders. It's a big change in how the company is organized.",
-      "why_it_matters": "This mostly matters to companies using SAP's software and IT managers. Small businesses should ignore this."
+      "simple_summary": "A big software company called SAP is laying off thousands of workers for the second time in two years. The article is aimed at IT managers at large companies.",
+      "why_it_matters": "This matters mostly to big business managers and investors. If you're a small business owner using SAP, there's nothing specific you need to do now."
     },
     {
       "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX28yVGlpUUl3UEpZMGJaTDRFbXBWR09uX1diWWotVXFuQ2JOTDlZRVVCUXRtN3FyUUNzczI2SG9sTXZXanlELUZfYU1YTHZ3enQ1NUoyUGU4NmwzNzJYV3l5ZjM0cHF0NHlhMDl2R3gwaWROaHREY3Zrd3BBd2hHd202WnFqWTJwSF9pSThfUk5wRV9TQkdBVC1zc09hbHh6M1BVVHJ5MUdmc2JzQmJ2YUJLaEkzSGJXNHc?oc=5",
       "source": "AP News",
       "date": "2026-11-27T06:51:32.000Z",
-      "simple_summary": "Los Angeles schools have turned off artificial intelligence features from Google and might stop using Google products altogether. They're concerned about how AI is being used with student information.",
-      "why_it_matters": "If you have kids or grandkids in Los Angeles schools, the district is being cautious about protecting their privacy with AI tools."
+      "simple_summary": "Schools in Los Angeles are turning off Google's AI features and thinking about switching away from Google's products altogether. They're worried about privacy and how the AI works.",
+      "why_it_matters": "If you have kids in LA schools this could affect their learning tools. For everyone else it shows schools are being careful about which AI companies to trust."
     },
     {
       "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
       "source": "The Motley Fool",
       "date": "2026-11-26T22:54:44.000Z",
-      "simple_summary": "An investor is recommending one particular AI chip company over famous ones like Nvidia or Micron. This is advice about which stock to buy if you're investing for the next six years.",
-      "why_it_matters": "This is for investors only. There's nothing you need to do."
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "date": "2026-11-26T20:03:54.000Z",
-      "simple_summary": "Nvidia, a big chip maker, has stopped sending computer chips to countries in Southeast Asia because the United States is trying to prevent those powerful chips from reaching China. This is a trade restriction.",
-      "why_it_matters": "This mostly affects tech companies and world trade. It won't change what you can buy in stores."
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "date": "2026-11-26T16:00:00.000Z",
-      "simple_summary": "A new Grand Theft Auto video game became hugely popular by using real humans to create it instead of relying completely on AI to make the game. The game was made the hard way, with lots of careful work by people.",
-      "why_it_matters": "This shows that human creativity still matters and can create something better than rushing AI to do everything fast."
+      "simple_summary": "An investor is saying one semiconductor stock is a better choice than others if you want to bet on AI for the next ten years. This is an opinion about which stock to buy.",
+      "why_it_matters": "This is only for people who invest in stocks. If you're not a stock trader, this article is just noise you can ignore."
     }
   ]
 }
