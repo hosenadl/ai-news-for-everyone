@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-11-29T07:33:01.523Z",
+  "generated_at": "2026-11-29T20:35:35.620Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "date": "2026-11-29T15:36:00.000Z",
+      "simple_summary": "A company called Rocket, which helped people build software projects, is closing down. The investors who had given them money decided not to give them more funds.",
+      "why_it_matters": "Unless you use Rocket to build programs, this doesn't affect you. It's mostly important to tech investors and engineers."
+    },
+    {
+      "title": "Future pilots hope RAF will still need them in the cockpit",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xYWd5M2EwaGxrLVhMRWs4WXB2X1dVeXFzYlB2YmhhNkxHRkQ5MnlqX0kxZlZ0RGhsOWRjRF9BVmNxb0xKckdMakRaQUtMWW1NT2d0ZUI1M1BKZGc?oc=5",
+      "source": "BBC",
+      "date": "2026-11-29T07:35:14.000Z",
+      "simple_summary": "This headline alone doesn't explain what happened. It seems to be about whether airplane pilots will still have jobs in the future as technology changes.",
+      "why_it_matters": "This probably doesn't affect you unless you're a pilot or airline worker, but it raises real questions about how AI changes jobs over time."
+    },
+    {
+      "title": "Trump erupts at Fox host for not using ‘SI’ when talking about artificial intelligence",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUYtcVoyLXBNRzEzb3h2MG1lWE8xRTRueEsyTF8wQjBvMDdMdlRBdmNaYVkwakNXWnRRUEtQMnZYaEIwb2J1YjBZR29pUng4cElwdEcxYlZzeTZYV2FrSkx0ZUFTcnZPUW5vOHRTX2YzakFBLU9FRzI4S1BrSEp4WUl1d1ZPcmFkbHhPSTFn?oc=5",
+      "source": "Yahoo",
+      "date": "2026-11-28T22:45:40.000Z",
+      "simple_summary": "A political figure got upset at a TV host for using the letters 'AI' instead of a different term for artificial intelligence.",
+      "why_it_matters": "This is about politics and words, not about how AI actually works or affects your life. There's nothing you need to do."
+    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "source": "TechCrunch",
       "date": "2026-11-28T20:45:00.000Z",
-      "simple_summary": "Anthropic says people are wrong when they claim its Claude AI is intentionally ruining people's work. The company is pushing back against these accusations.",
-      "why_it_matters": "This mostly matters to people who use Claude for work. If you're not one of them, there's nothing you need to do."
+      "simple_summary": "Some people claimed that Claude, an AI helper made by a company called Anthropic, was deliberately doing bad work on purpose. The company says this isn't true.",
+      "why_it_matters": "If you use Claude to help with writing or problems, it's good to know the company is working to make sure it helps you fairly and honestly."
+    },
+    {
+      "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-11-28T20:38:25.000Z",
+      "simple_summary": "A political figure says the SEC (a government agency that watches over investments) is planning to require people to use a specific term when talking about artificial intelligence.",
+      "why_it_matters": "This is mostly about politics and government rules. Unless you're in the investment business, this doesn't affect what you do day to day."
+    },
+    {
+      "title": "Donald Trump Skewers Host For Referring To AI",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOREZoMGNUb2lyZnFRSk5MMDRkTHFxb05qcHlqM3RyMGE1c1FEQno0RF9LcEtpc09XLVJ3eFhHU0hmV2JkQ3kwd2ZBV1dhQmdrQTZ3OTlvUkx4VUN1ZTF2aGpHcmYzdll1bm1WcndXdWlyX0J0WWxaaTB6QjJ4VU5jNEgySGF2dnc0RzZFUVRkazRDUzdJRHBWWERLMU1XX3ZSdnRVbkJfaUpoeGpGOUwxNjdyRy1wMkdKOFFONGhta0JYTjM2WmlYdkpEQ0hoaXR5U1R1dUMzLXVnY2tkTXZNdTlYZUJBQQ?oc=5",
+      "source": "Mediaite",
+      "date": "2026-11-28T19:54:00.000Z",
+      "simple_summary": "A political figure criticized a TV host for using common language about AI during an interview.",
+      "why_it_matters": "This is about politics and media, not about AI itself. There's nothing that changes how you use technology."
     },
     {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "source": "The Verge",
       "date": "2026-11-28T18:54:58.000Z",
-      "simple_summary": "Samsung is working on a tool that would let you change the angle or position of photos even after you've already taken them. It's like being able to move people around in a picture after the camera click.",
-      "why_it_matters": "If you own a Samsung phone and like editing photos, this could save you time by fixing composition mistakes without retaking the picture."
+      "simple_summary": "Samsung is working on a tool that lets you change the angle or position of photos even after you've already taken them. It's being tested and not released yet.",
+      "why_it_matters": "If you have a Samsung phone, you might eventually get a new way to fix photos that weren't framed quite right without taking a whole new picture."
     },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "source": "TechCrunch",
       "date": "2026-11-28T17:46:47.000Z",
-      "simple_summary": "OpenAI and Apple are fighting in court, and now OpenAI is claiming that Apple is unfairly pushing other companies around. This is part of a legal battle between the two firms.",
-      "why_it_matters": "This mostly matters to investors and lawyers. These company fights don't directly affect what you can use or buy right now."
+      "simple_summary": "OpenAI and Apple are fighting each other in court. OpenAI is saying that Apple is unfairly pushing other companies around to protect its own business.",
+      "why_it_matters": "This is mostly important to investors and lawyers. It won't change what you can do with either company's products anytime soon."
+    },
+    {
+      "title": "Black Friday's hottest new shopper? Artificial intelligence.",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSF9xTlpsVEZOZTRjbFRIblZDcS00WFloaENybG1kT3FsRkNSY3FlczM3aTRMTnB0T2NtX0cxZWlwU2tub3ZyYmNSOFFiODZZZ0FmSzZtWmt3RnNRSGlGcGViWmlSb0dPUkI5VEFkaDc2N1l2eGFmWmdYS0drUGg0dUZqcmszQ2NoamhpaDhDUkN6RFRrWXM1U2dDWV8xYkF0eV9reTBFUklTUG5ScFJaMERCajZzYVpSTlpXS29B?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-11-28T15:36:55.000Z",
+      "simple_summary": "AI tools are being used by shoppers and stores to help with shopping decisions during Black Friday sales season.",
+      "why_it_matters": "You might find AI helping you shop by suggesting products or handling orders, though many stores have done this in simple ways for years already."
     },
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "source": "TechCrunch",
       "date": "2026-11-28T14:00:00.000Z",
-      "simple_summary": "A Japanese AI company wants to build its own artificial intelligence systems to help Japan compete better in business globally. It's about national pride and economic strength.",
-      "why_it_matters": "This matters mostly to investors and policy makers in Japan. For everyday people, this doesn't change anything you need to know."
+      "simple_summary": "A Japanese AI company is creating its own AI tools to help Japan's businesses compete globally, not just for national defense.",
+      "why_it_matters": "This matters mostly to Japanese business leaders and government officials. It doesn't affect people outside Japan in any immediate way."
     },
     {
-      "title": "Chinese American Fields Medalist Calls for Math Collaboration in AI Age",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWlJNS2hYa2k5VDQ5d2xqVElxVFRqVnJGMFV2bnZFOFBiTGhLRkRKbEljYTRKY0ltNE1FcHNHM2FJUjRrM0Vkd3VfTG1udkJja2VLcWNicE5ibEVYd3gtaTZtZGFDU0pIbFhfSVZ1RVVMQkNTUnRNZndOaGdIR3Y5RHA4a1JTLVkwcHZmdE01SVpSYWJ4dmVGYjQ4Mk1SV2ZzME9rczNpbHdBZlFfTGxjUDhTUnU1c1BCaDYxcmU4U09nNDB1SUZDQ0t3?oc=5",
-      "source": "Sixth Tone",
-      "date": "2026-11-28T06:31:26.000Z",
-      "simple_summary": "A well-known Chinese American math expert is calling for countries to work together on AI development through mathematics research.",
-      "why_it_matters": "This is mostly about international cooperation and policy. It doesn't have immediate effects on your daily life."
+      "title": "Your letters: Rural ambulance service, coffee creamer concerns, hospitality, challenging artificial intelligence",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamwzT2NtM0hQYWVSVlk5anRLXzFIOE1yMVl5MDIzODhsX3BhSGx0NWxCRFdabjRGWWFnWXA2ejZHOU9NY1RBT2hWcHFWeXo4bkdQcXR0aEZSUFkycTduTkQtTXNGYmNVTFFIMUo4TFdjcUtRZHBUcnBWWVVkWjVrU25xMDItc1Z5MlYtb2p1QXRGYlAxVHVkM29jdVpTb2VMVkp5QmpZRXVNWXFKTEhQOS0wbzItRW1mdktpcFk0ZzJvZ2JXVWtSZTlpTlQ4Q2dqYXRz?oc=5",
+      "source": "Aberdeen Insider",
+      "date": "2026-11-28T12:00:18.000Z",
+      "simple_summary": "This appears to be a headline for letters to the editor about various topics, including something about AI, but the specific content isn't shown.",
+      "why_it_matters": "Without knowing what the actual letters said, it's impossible to say whether this matters to you."
     },
     {
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "source": "The Guardian",
-      "date": "2026-11-28T05:00:00.000Z",
-      "simple_summary": "Some experts worry that AI companies have discovered dangerous information but are keeping it secret because they're scared of what might happen if the world finds out.",
-      "why_it_matters": "This is a concern about how well AI companies are being honest, though we don't know the specifics. It matters if you care about transparency in technology."
-    },
-    {
-      "title": "Exploring an AI reboot and the ethics that surround it",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzUyQkxTczhwaDhBYmhYaFhuNHhLUktJTGNRMS1XTDdGLXR0aWl5Z0RxTHRKcUJ0NURTSXJCZXNIMXhwSDB1NHhJeEEzR1pIMUxUR1VseXRwVlhxekhBNHB2bmRTa0ZGWGZtYWUyQ1pJLVpFLUxaNzJHaHg0UnBWWW9zeXFUMDVCRkFEbDJfY3NjQQ?oc=5",
-      "source": "PBS",
-      "date": "2026-11-27T23:35:30.000Z",
-      "simple_summary": "A PBS program explores the idea of starting AI over with better ethical rules and safety measures built in from the beginning.",
-      "why_it_matters": "This is about the bigger question of how AI should be developed responsibly. For most people, it's educational rather than something that changes your life now."
-    },
-    {
-      "title": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFBtQzZXcFliTUQ0S3RaX3ZmZ1dIYlZxT3c2SDFHSElpVzdFajZ3TFRSUG80MHRHZURmankyTFdBMGNrRkZUZzZ3NHRUc2pYUGpJNGtRSTVHc0lHNExhaE10WF8yRUpNUVhaUTk1ZW9WaWdLa3RPem5WTDVIT0g1RlY1RldiWm1vd1ZvajQzaWNnSW1ldlF5SjV5VlBsdm91Mkx2UWs3eXh1cDEyRm5MMEl3?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-11-27T18:43:36.000Z",
-      "simple_summary": "Stock market investors got excited and made big trades because of President Trump's decisions about AI. Market activity jumped around during Thanksgiving week.",
-      "why_it_matters": "This matters only if you own stocks or invest in the market. Most small business owners and retirees can ignore this."
-    },
-    {
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORi1McEY4Z0s0WFpoM1JMenFlX1hiejdjbExuMkwyNlI4cWljR0V2V2pkcEV0NDRZYXM4Rzd2TFJjRnBJLW8tcWI5S0ZSX3lUcEpkaWs3X2J0MFpCd3BXZ2FZSm03WGV0WVlOdE8xSDhhR3R1Wk4ySGhaRkRPMk9mdm5XSV85QklC?oc=5",
-      "source": "The New York Times",
-      "date": "2026-11-27T18:01:19.000Z",
-      "simple_summary": "Russia wants to become strong in artificial intelligence, but the war is making it hard for them to focus on that goal and get the resources they need.",
-      "why_it_matters": "This is news about international competition and politics. It doesn't affect what you use or buy day to day."
-    },
-    {
-      "title": "A gadget straight out of a James Bond film: Tiny tooth-mounted sensor recognizes silent speech",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByX2dETTR5V3pCenpSRlRrb09HN2xaMzVtNkx3d3g3SmhMOEVZVjNRX012b3Q3LV94VTFtXzhzcWlmY1ZySnk4MUFSRzdiS2ttcnZrbWpqMVlxREZXWE9pWG5RdzVPcTFtcU81RGQ1c045N2oxdzBlWS1GcXo?oc=5",
-      "source": "Tech Xplore",
-      "date": "2026-11-27T15:00:10.000Z",
-      "simple_summary": "Scientists created a tiny sensor small enough to stick on a tooth that can understand words you're saying silently in your head. No sound needs to come out of your mouth.",
-      "why_it_matters": "This is very early research. It might become a real product someday, but it's not available now and there's nothing you need to do about it."
-    },
-    {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "date": "2026-11-27T14:00:00.000Z",
-      "simple_summary": "An Android user is writing about wanting AI to create a custom widget that shows when the next bus arrives at their stop. It's about making personal tools with AI help.",
-      "why_it_matters": "If you have an Android phone and want custom features, this shows AI might help you build simpler tools in the future. For most people, it's just an interesting idea."
-    },
-    {
-      "title": "Why SAP’s second 10,000-job overhaul in two years matters to CIOs",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHV2bTRnLXNka0tHZkpIR0ZFWGpHU1dDMXBBWGEtVXl6YjluVldlSWFZbEs2cnZxT2FSTUx6UXZCS1B0Q1pMUzJaa0N4NUM4MUl5Z1hBZHJOQW5oWDItYUN2eWpnQ2xaRmhtSER3aFZaODk0blViLWQ4SXp4RG9WNzlLUTlPbXB6UHBncWtVdjUtSUVCbkg1S2xzVkxobWxfYzNXS1VuRQ?oc=5",
-      "source": "CIO",
-      "date": "2026-11-27T12:14:31.000Z",
-      "simple_summary": "SAP, a big business software company, is laying off another 10,000 people. They did a similar layoff two years ago. This matters to company leaders in charge of information technology.",
-      "why_it_matters": "If you run a business and use SAP software, big changes at the company might affect your support and updates. If you don't use SAP, this doesn't touch you."
+      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdTRaOWlVMWExNUNmbG5PWFowU0JxZzM0ZGFMOTM0MFgwcjgyczd5clZCc1ZaSTJjVG1kRGNKRGlOSTFLZHVySGlnamNyTnVzNU1NQ25OTlVLalBfWWwxVXJ6VGdEZ1RSTXRqNzVaam1obUdTcUhpQU5tUjVFMEFQdll5dVM1eHBIX25xenB0OC00OTd0VGRPOTdqR3R5bWsxRlNyZnNiV2ZHekpnSlFITHRwOVc0eFJVY0FWRkZBV0J6b05saGhuWVg3SXFVc1dMT19JZFVVZzlPSjdDa0w3MHpfNC1pS21ubE1uZTNIMDFIMUtSUWN2eHA1T0F2MmlRVW1pRUNxRlVpRXh4WmdSOS1seThBaHN2bXZzUkNfbGZkdkJPd3RhTUV3LTc0cS1UdFF0UHY1ZFdOVnZ3X1dWMEl0MTFvTXE4SzhhcVVFUlJRX0VxcVBOaGx4SQ?oc=5",
+      "source": "Tom's Hardware",
+      "date": "2026-11-28T12:00:00.000Z",
+      "simple_summary": "A person created a very small, super-fast version of AI software that uses almost no computer memory. It runs much quicker than the normal versions.",
+      "why_it_matters": "This mostly interests engineers and computer builders. It's not something ordinary people need to know about right now."
     }
   ]
 }
