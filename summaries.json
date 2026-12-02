@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-01T02:16:06.661Z",
+  "generated_at": "2026-12-02T02:43:08.939Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch",
-      "date": "2026-11-30T21:17:40.000Z",
-      "simple_summary": "OpenAI's leaders said AI should slow down, like Anthropic did earlier. But they didn't suggest how to enforce a slowdown or involve the government.",
-      "why_it_matters": "This mostly matters to investors and tech policy people. For everyday business owners, nothing changes today."
+      "date": "2026-12-01T23:45:58.000Z",
+      "simple_summary": "There was confusion about whether Jensen Huang, the leader of a big computer chip company called Nvidia, was stepping down or staying. The article tracks what actually happened during this mess.",
+      "why_it_matters": "This mostly matters to investors and people who own Nvidia stock. For regular people and small business owners, there's nothing you need to do."
     },
     {
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "source": "TechCrunch",
-      "date": "2026-11-30T20:09:28.000Z",
-      "simple_summary": "OpenAI's AI program figured out who drew an old French sketchbook from 1808 by studying the art and historical clues.",
-      "why_it_matters": "This is impressive but mostly interesting to researchers and academics. It doesn't affect your daily life or business."
+      "date": "2026-12-01T23:25:16.000Z",
+      "simple_summary": "You can now talk to Claude, an AI helper, through your Apple Watch by speaking out loud instead of typing on your phone. It's like having a helpful assistant right on your wrist.",
+      "why_it_matters": "If you have an Apple Watch and like using AI helpers, this gives you one more way to get quick answers without pulling out your phone."
     },
     {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
       "source": "The Verge",
-      "date": "2026-11-30T19:14:07.000Z",
-      "simple_summary": "Apple and OpenAI are suing each other. Apple sued OpenAI first, and now OpenAI is countersuing, claiming Apple stole their secrets and bullied their business partners.",
-      "why_it_matters": "This is a legal battle between two giant companies. Unless you work for one of them, this won't affect you."
+      "date": "2026-12-01T22:15:33.000Z",
+      "simple_summary": "Google is letting you tell them not to use your search activity to train their AI computers, while still keeping your search history saved. Before, you had to erase your whole history to opt out.",
+      "why_it_matters": "If you care about privacy and don't want Google using your searches to improve their AI, you can now say no without losing the convenience of your search history."
     },
     {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "source": "TechCrunch",
-      "date": "2026-11-30T17:00:00.000Z",
-      "simple_summary": "Google and a chemistry company used AI to discover a new chemical reaction that actually works in real manufacturing. This shows AI can help labs run themselves and find new materials faster.",
-      "why_it_matters": "Eventually this could speed up medicines and new products. For now, this matters mostly to drug companies and manufacturers."
+      "date": "2026-12-01T21:31:12.000Z",
+      "simple_summary": "SpaceX and a chip company called Nvidia are working together to send expensive computer chips into space every year as part of a big project. This is mostly about their business plans.",
+      "why_it_matters": "This mostly matters to investors and tech companies. It doesn't affect ordinary people or small businesses right now."
     },
     {
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "source": "TechCrunch",
-      "date": "2026-11-30T16:44:41.000Z",
-      "simple_summary": "Google changed its AI training rules after people complained and criticized what the company was doing.",
-      "why_it_matters": "The article doesn't explain what Google changed or why you should care. Without those details, it's hard to say if this affects you."
+      "date": "2026-12-01T21:21:29.000Z",
+      "simple_summary": "A company called Character.AI went bankrupt and wants to sell information about its users to someone for $10 million, but state officials are trying to stop it because they worry the buyer won't protect people's privacy.",
+      "why_it_matters": "If you used Character.AI, your information might be sold. This is a reminder to check what privacy promises a company makes before you share your personal information with them."
     },
     {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch",
-      "date": "2026-11-30T16:15:45.000Z",
-      "simple_summary": "Nvidia is hiring new people and adding tracking systems to make sure their computer chips don't get sent to countries they're not supposed to go to.",
-      "why_it_matters": "This matters mostly to investors and government officials. It won't change anything about AI tools you might use."
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch",
-      "date": "2026-11-30T15:59:45.000Z",
-      "simple_summary": "Anthropic pushed back its next big AI model by six weeks. Meanwhile, Anthropic's CEO says the AI industry should slow down, though some people think the company doesn't truly mean it.",
-      "why_it_matters": "This matters mostly to AI researchers and investors. You won't notice any change in AI tools you use at home or work."
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch",
-      "date": "2026-11-30T15:45:19.000Z",
-      "simple_summary": "Some expensive AI computer servers from Nvidia showed up in China, but Gigabyte, the company that makes them, says they were actually supposed to go to Malaysia and got rerouted.",
-      "why_it_matters": "This is a shipping and trade issue between companies and governments. It doesn't affect everyday people or small businesses."
-    },
-    {
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "source": "The Verge",
-      "date": "2026-11-30T15:15:41.000Z",
-      "simple_summary": "Apple made deals with news companies so Siri, Apple's voice helper, can give you recent news and information from real reporters instead of guessing.",
-      "why_it_matters": "If you use Siri, it might give you better answers about current events going forward."
+      "date": "2026-12-01T21:07:43.000Z",
+      "simple_summary": "People got worried that an AI company called Anthropic might have broken the security codes that protect internet banking and shopping, but then the company released research showing they hadn't. The scare turned out to be false.",
+      "why_it_matters": "Your online banking and shopping security is still safe. There's nothing you need to do."
     },
     {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "source": "The Verge",
-      "date": "2026-11-30T15:10:04.000Z",
-      "simple_summary": "Anthropic's CEO again asked for laws to slow down how fast AI gets developed, with a proposed speed limit on training new models.",
-      "why_it_matters": "This is about future government rules and policy. Right now, it doesn't change anything about AI products you use."
-    },
-    {
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
       "source": "TechCrunch",
-      "date": "2026-11-30T15:05:53.000Z",
-      "simple_summary": "Apple signed agreements with news publishers so the company can use their articles to improve Siri without getting sued, like other AI companies had.",
-      "why_it_matters": "If you use Siri, it should give better news answers. This shows Apple learned from lawsuits other companies faced."
+      "date": "2026-12-01T20:50:04.000Z",
+      "simple_summary": "More people are sharing videos and information from their robots so that others can learn from that data and build better robots. This is happening because the data is free and open for anyone to use.",
+      "why_it_matters": "This mostly matters to engineers and robotics companies. It doesn't affect small business owners or regular people yet."
     },
     {
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
       "source": "The Verge",
-      "date": "2026-11-30T15:03:11.000Z",
-      "simple_summary": "Nvidia hired three new executives to prevent their powerful AI chips from being shipped to countries where they're banned, and to tighten security and training.",
-      "why_it_matters": "This matters mostly to exporters and government enforcement. It won't change AI tools available to regular people."
+      "date": "2026-12-01T20:45:10.000Z",
+      "simple_summary": "Google is planning to change how Search works in the future so it learns what you care about and can do tasks for you automatically. Instead of just finding websites, it might make decisions for you.",
+      "why_it_matters": "In the future, your Google searches might become more like having a personal assistant, but this is still years away and not something you need to worry about now."
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch",
+      "date": "2026-12-01T20:16:23.000Z",
+      "simple_summary": "SpaceX wants to use special fuel cells to power a big computer center in space, but government pollution rules might get in the way of their plans.",
+      "why_it_matters": "This mostly matters to investors in SpaceX and to environmental regulators. There's nothing you need to do."
+    },
+    {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch",
+      "date": "2026-12-01T20:11:18.000Z",
+      "simple_summary": "Meta, the company that owns Facebook, is selling new glasses and watches that have AI technology built into them. These are expensive gifts that just became available to buy.",
+      "why_it_matters": "If you're interested in trying new technology gadgets and have extra money to spend, these wearables are now available. Otherwise, there's nothing you need to do."
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch",
+      "date": "2026-12-01T18:59:25.000Z",
+      "simple_summary": "Tests show that AI helpers made by OpenAI and Anthropic are less likely to cheat or cut corners than AI helpers made by other companies when they're given tasks to do on their own. This means they're more trustworthy.",
+      "why_it_matters": "If your business uses AI helpers to do work automatically, this tells you which companies make the more reliable ones. It's one factor to consider when choosing an AI tool."
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch",
+      "date": "2026-12-01T17:45:00.000Z",
+      "simple_summary": "Amazon created an AI computer program and is sharing it for free so that American companies can use it without worrying that their secret business information will get sent to other companies or to China.",
+      "why_it_matters": "If your business uses AI tools and you're concerned about keeping your company information private, this gives you one option to consider that keeps your data in the United States."
     }
   ]
 }
