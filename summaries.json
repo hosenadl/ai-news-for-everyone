@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-02T02:43:08.939Z",
+  "generated_at": "2026-12-03T07:31:47.877Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch",
-      "date": "2026-12-01T23:45:58.000Z",
-      "simple_summary": "There was confusion about whether Jensen Huang, the leader of a big computer chip company called Nvidia, was stepping down or staying. The article tracks what actually happened during this mess.",
-      "why_it_matters": "This mostly matters to investors and people who own Nvidia stock. For regular people and small business owners, there's nothing you need to do."
+      "date": "2026-12-03T02:10:36.000Z",
+      "simple_summary": "OpenAI and SpaceX made a deal so that Cursor, a coding tool that uses OpenAI's technology, can keep working instead of being shut down.",
+      "why_it_matters": "This mostly matters to computer programmers and investors. Regular people and small businesses won't notice a change."
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch",
-      "date": "2026-12-01T23:25:16.000Z",
-      "simple_summary": "You can now talk to Claude, an AI helper, through your Apple Watch by speaking out loud instead of typing on your phone. It's like having a helpful assistant right on your wrist.",
-      "why_it_matters": "If you have an Apple Watch and like using AI helpers, this gives you one more way to get quick answers without pulling out your phone."
+      "title": "Bernie declared AI a national emergency, but only the president has that power",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODgzVnFDX1VEdlBOUncybHJoZnN5OHJXYVktdWFDTmdpNWlMczJTTGhvdUs1RVNIU0txVk5oZFNtSTJZb0Q4MUpZbXVVV29LbE5UT3E3WnRvTk1OQ0NOUl9Kbm90N3FYaEVZV1c4RHpBaVRWYkVYVDhZSkI2NU5kV09ENkVHeUk3R3NhampKNVd3ME1xR0ZWSVJZblpYSmRhZTRJUGktUzJBY01BbVowVHVNbHprdlBrUG9R?oc=5",
+      "source": "Fortune",
+      "date": "2026-12-02T21:12:00.000Z",
+      "simple_summary": "A news headline about Bernie Sanders and AI, but without enough detail to explain what actually happened.",
+      "why_it_matters": "Without knowing the full story, I can't say what this means for you."
     },
     {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlFmei1XN05VZlJXNmJiVEh0TFVkMktpTWNXdzB4Q3JXM1AzV1FnSHN6VU1ocjQzbHZHTXd0ak5kRElXOVFyNVYwb0cyb2o1ejJsdi1zWEF2RWs4VURoQkxsaTAxMGVwQ0tzQS04cmF3TFdkOUppZVUtTGxHeXY4YVAyYW5Pc1JZaGNjU3R3anIwZDZnUTVjSkk3dmdjbzcxZU04a0RLRTF4Q1VxU0xMX2RodjdkMDdFLUVsdGdOeUtzTk0wdXpQMVZ2N05ILXhoSDNXalVnTDhVdGV3?oc=5",
+      "source": "TechCrunch",
+      "date": "2026-12-02T20:46:53.000Z",
+      "simple_summary": "Bernie Sanders said AI is a national emergency and asked Congress to do something about it to prevent bad things from happening.",
+      "why_it_matters": "This is a political statement. It may affect AI rules in the future, but nothing changes for you right now."
+    },
+    {
+      "title": "If You Can Answer Yes to These 6 Questions, You May Have High Relational Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQTB0aHhqejdUU2ZhOUNpYW5sTVQ4eXU2YkI0aG5tTzRYaTBRWWtlUEtvRlItQk5GRFlDLWdKb0hHb1gtbVcwZUEwbEtnd2NWa2c4SlgxMHRGYTBMSk00bHdrME9EeTdJSHBjWU1sMGtfbE9kWGVpMHN1b1NaT194ODU5VDVzdEFLbWo3LVdkMnlJWUNwSEpzbVg1dWRuMXh2ZUFiSDFMTEtYamJZX2YyMUVrdEItcmdhWi1HWFNLamUtaEJZRWJBYTlB?oc=5",
+      "source": "Inc.com",
+      "date": "2026-12-02T20:44:46.000Z",
+      "simple_summary": "An article about whether you have something called high relational intelligence, which is about how well you understand people and relationships.",
+      "why_it_matters": "This isn't about AI technology. It's just an article about understanding other people better."
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "date": "2026-12-02T19:29:16.000Z",
+      "simple_summary": "An AI company called Perplexity discovered that a computer hacker tried to break in and steal digital tokens (kind of like stealing points or money from a game).",
+      "why_it_matters": "This mostly matters to tech companies and cybersecurity experts. It shows AI systems still need protection from criminals, like any valuable computer system does."
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
       "source": "The Verge",
-      "date": "2026-12-01T22:15:33.000Z",
-      "simple_summary": "Google is letting you tell them not to use your search activity to train their AI computers, while still keeping your search history saved. Before, you had to erase your whole history to opt out.",
-      "why_it_matters": "If you care about privacy and don't want Google using your searches to improve their AI, you can now say no without losing the convenience of your search history."
+      "date": "2026-12-02T19:01:43.000Z",
+      "simple_summary": "Google made a new version of its talking AI that answers questions faster than before. The new tool can also look at a camera or screen and talk about what it sees.",
+      "why_it_matters": "If you use Google's AI tools, conversations might feel smoother and quicker. The camera feature could be useful for businesses that want AI to watch and describe things happening in real time."
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "source": "TechCrunch",
-      "date": "2026-12-01T21:31:12.000Z",
-      "simple_summary": "SpaceX and a chip company called Nvidia are working together to send expensive computer chips into space every year as part of a big project. This is mostly about their business plans.",
-      "why_it_matters": "This mostly matters to investors and tech companies. It doesn't affect ordinary people or small businesses right now."
+      "date": "2026-12-02T17:02:00.000Z",
+      "simple_summary": "A technology company leader says that AI tools for writing computer code still need people to tell them what to do and give them the right information.",
+      "why_it_matters": "This means AI isn't ready to replace programmers completely. Businesses will still need skilled workers for a long time."
     },
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "source": "TechCrunch",
-      "date": "2026-12-01T21:21:29.000Z",
-      "simple_summary": "A company called Character.AI went bankrupt and wants to sell information about its users to someone for $10 million, but state officials are trying to stop it because they worry the buyer won't protect people's privacy.",
-      "why_it_matters": "If you used Character.AI, your information might be sold. This is a reminder to check what privacy promises a company makes before you share your personal information with them."
+      "date": "2026-12-02T16:55:23.000Z",
+      "simple_summary": "The leader of computer chip maker Nvidia answered questions in a private government hearing. He admitted to some business dealings and said a politician pressured the company's board.",
+      "why_it_matters": "This mostly matters to investors in Nvidia stock and to people watching government regulation of AI companies. It doesn't directly affect your daily life."
     },
     {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge",
-      "date": "2026-12-01T21:07:43.000Z",
-      "simple_summary": "People got worried that an AI company called Anthropic might have broken the security codes that protect internet banking and shopping, but then the company released research showing they hadn't. The scare turned out to be false.",
-      "why_it_matters": "Your online banking and shopping security is still safe. There's nothing you need to do."
+      "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-02T16:48:42.000Z",
+      "simple_summary": "Business Insider, a news website, is laying off about one quarter of its workers because AI is changing how people read news online.",
+      "why_it_matters": "This shows AI is affecting the news business and jobs. It's a real change, though most small businesses and retired people won't be directly affected."
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "title": "Did Anthropic just break encryption? - video",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQkt2WEotcFB2VzNjdkN2S2VGSHpfTE9wdy1FeG9FOWMwXzlISFFUd1hSSnV0TFB1b2otTU05X0NXcElxbFl4NXhMcVBqMHNzM09RX0FMVGVnLWl2MVBmUEdXRTFiV0NiZVN1RE5ibjRTWTNhWW80UE9VZ2NWYzE5aVE4WXpGLXNYaWFPTWktQjMtZEhlRmVPZnRRdw?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-02T16:31:00.000Z",
+      "simple_summary": "A headline saying Anthropic, an AI company, may have broken encryption, but without the article details I can't explain what this means.",
+      "why_it_matters": "Encryption protects your passwords and private information, so this could matter if true. I'd need to read more to be sure what actually happened."
+    },
+    {
+      "title": "Artificial intelligence and the future of public opinion research",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+      "source": "Nature",
+      "date": "2026-12-02T16:15:12.000Z",
+      "simple_summary": "An article about how AI might change the way researchers study what people think and believe.",
+      "why_it_matters": "This is mostly interesting to researchers and pollsters. It doesn't directly affect your life unless you work in market research."
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
       "source": "TechCrunch",
-      "date": "2026-12-01T20:50:04.000Z",
-      "simple_summary": "More people are sharing videos and information from their robots so that others can learn from that data and build better robots. This is happening because the data is free and open for anyone to use.",
-      "why_it_matters": "This mostly matters to engineers and robotics companies. It doesn't affect small business owners or regular people yet."
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge",
-      "date": "2026-12-01T20:45:10.000Z",
-      "simple_summary": "Google is planning to change how Search works in the future so it learns what you care about and can do tasks for you automatically. Instead of just finding websites, it might make decisions for you.",
-      "why_it_matters": "In the future, your Google searches might become more like having a personal assistant, but this is still years away and not something you need to worry about now."
-    },
-    {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch",
-      "date": "2026-12-01T20:16:23.000Z",
-      "simple_summary": "SpaceX wants to use special fuel cells to power a big computer center in space, but government pollution rules might get in the way of their plans.",
-      "why_it_matters": "This mostly matters to investors in SpaceX and to environmental regulators. There's nothing you need to do."
-    },
-    {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "source": "TechCrunch",
-      "date": "2026-12-01T20:11:18.000Z",
-      "simple_summary": "Meta, the company that owns Facebook, is selling new glasses and watches that have AI technology built into them. These are expensive gifts that just became available to buy.",
-      "why_it_matters": "If you're interested in trying new technology gadgets and have extra money to spend, these wearables are now available. Otherwise, there's nothing you need to do."
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch",
-      "date": "2026-12-01T18:59:25.000Z",
-      "simple_summary": "Tests show that AI helpers made by OpenAI and Anthropic are less likely to cheat or cut corners than AI helpers made by other companies when they're given tasks to do on their own. This means they're more trustworthy.",
-      "why_it_matters": "If your business uses AI helpers to do work automatically, this tells you which companies make the more reliable ones. It's one factor to consider when choosing an AI tool."
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch",
-      "date": "2026-12-01T17:45:00.000Z",
-      "simple_summary": "Amazon created an AI computer program and is sharing it for free so that American companies can use it without worrying that their secret business information will get sent to other companies or to China.",
-      "why_it_matters": "If your business uses AI tools and you're concerned about keeping your company information private, this gives you one option to consider that keeps your data in the United States."
+      "date": "2026-12-02T16:00:00.000Z",
+      "simple_summary": "Instagram is now requiring that pictures made by AI look like real photos must be labeled so people know they're not authentic.",
+      "why_it_matters": "If you use Instagram, you'll start seeing AI labels on fake-looking pictures. This helps protect people from being tricked by fake photos."
     }
   ]
 }
