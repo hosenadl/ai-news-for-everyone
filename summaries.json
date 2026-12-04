@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-03T07:31:47.877Z",
+  "generated_at": "2026-12-04T07:58:23.734Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0lyWEYtc1ZfcnREUVkxRmVyUmtKT1ZiWkxsSXdnWE0tNmJSSk5McE9ZWVpneHdXeWtaQloteHZTVG1IV2lnTnhiZkM4TlBEcmZRNERBOGx2WUplSjBqYlJoMnJoVkMxemJLX04tbTJzek5IRGdSbzBEbjg2QmxVTXQ4ei1ZeGQ3UWFYWlRvaUM3UWJDczhzbGhYSzM5SU0xNkluczdZYm1MLWE0b05IaU1meFhlOFJNaXo0LUdHbTlXYmczLXdXamZmUmF0V0k?oc=5",
+      "source": "WRAL",
+      "date": "2026-12-04T05:08:34.000Z",
+      "simple_summary": "A political leader is visiting Arizona to talk about jobs being created because of AI technology growth. This comes after some negative news stories about a major computer chip company.",
+      "why_it_matters": "This is mostly political news. It doesn't directly change anything about AI tools or jobs right now."
+    },
+    {
+      "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-04T02:31:00.000Z",
+      "simple_summary": "A government task force working on AI rules has set a deadline for the end of the year. Outside auditors will need to check whether AI companies are following safety guidelines by then.",
+      "why_it_matters": "If you use AI tools in your business, there may eventually be rules about how those tools work. Right now, this is early planning and doesn't affect you yet."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
-      "date": "2026-12-03T02:10:36.000Z",
-      "simple_summary": "OpenAI and SpaceX made a deal so that Cursor, a coding tool that uses OpenAI's technology, can keep working instead of being shut down.",
-      "why_it_matters": "This mostly matters to computer programmers and investors. Regular people and small businesses won't notice a change."
+      "date": "2026-12-04T00:35:52.000Z",
+      "simple_summary": "Senators from both political parties questioned the leader of a major chip company about serious problems. These included selling computer chips to China when he shouldn't have and other issues.",
+      "why_it_matters": "This is mostly important to investors and people working in technology companies. It doesn't affect ordinary people or small business owners."
     },
     {
-      "title": "Bernie declared AI a national emergency, but only the president has that power",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODgzVnFDX1VEdlBOUncybHJoZnN5OHJXYVktdWFDTmdpNWlMczJTTGhvdUs1RVNIU0txVk5oZFNtSTJZb0Q4MUpZbXVVV29LbE5UT3E3WnRvTk1OQ0NOUl9Kbm90N3FYaEVZV1c4RHpBaVRWYkVYVDhZSkI2NU5kV09ENkVHeUk3R3NhampKNVd3ME1xR0ZWSVJZblpYSmRhZTRJUGktUzJBY01BbVowVHVNbHprdlBrUG9R?oc=5",
-      "source": "Fortune",
-      "date": "2026-12-02T21:12:00.000Z",
-      "simple_summary": "A news headline about Bernie Sanders and AI, but without enough detail to explain what actually happened.",
-      "why_it_matters": "Without knowing the full story, I can't say what this means for you."
-    },
-    {
-      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlFmei1XN05VZlJXNmJiVEh0TFVkMktpTWNXdzB4Q3JXM1AzV1FnSHN6VU1ocjQzbHZHTXd0ak5kRElXOVFyNVYwb0cyb2o1ejJsdi1zWEF2RWs4VURoQkxsaTAxMGVwQ0tzQS04cmF3TFdkOUppZVUtTGxHeXY4YVAyYW5Pc1JZaGNjU3R3anIwZDZnUTVjSkk3dmdjbzcxZU04a0RLRTF4Q1VxU0xMX2RodjdkMDdFLUVsdGdOeUtzTk0wdXpQMVZ2N05ILXhoSDNXalVnTDhVdGV3?oc=5",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "source": "TechCrunch",
-      "date": "2026-12-02T20:46:53.000Z",
-      "simple_summary": "Bernie Sanders said AI is a national emergency and asked Congress to do something about it to prevent bad things from happening.",
-      "why_it_matters": "This is a political statement. It may affect AI rules in the future, but nothing changes for you right now."
+      "date": "2026-12-04T00:14:12.000Z",
+      "simple_summary": "A powerful senator said the chip company leader made false statements to Congress. She wants the Justice Department to look into whether he broke the law.",
+      "why_it_matters": "This is a legal and political matter. Unless you work in tech, this doesn't affect your daily life or business."
     },
     {
-      "title": "If You Can Answer Yes to These 6 Questions, You May Have High Relational Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQTB0aHhqejdUU2ZhOUNpYW5sTVQ4eXU2YkI0aG5tTzRYaTBRWWtlUEtvRlItQk5GRFlDLWdKb0hHb1gtbVcwZUEwbEtnd2NWa2c4SlgxMHRGYTBMSk00bHdrME9EeTdJSHBjWU1sMGtfbE9kWGVpMHN1b1NaT194ODU5VDVzdEFLbWo3LVdkMnlJWUNwSEpzbVg1dWRuMXh2ZUFiSDFMTEtYamJZX2YyMUVrdEItcmdhWi1HWFNLamUtaEJZRWJBYTlB?oc=5",
-      "source": "Inc.com",
-      "date": "2026-12-02T20:44:46.000Z",
-      "simple_summary": "An article about whether you have something called high relational intelligence, which is about how well you understand people and relationships.",
-      "why_it_matters": "This isn't about AI technology. It's just an article about understanding other people better."
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch",
-      "date": "2026-12-02T19:29:16.000Z",
-      "simple_summary": "An AI company called Perplexity discovered that a computer hacker tried to break in and steal digital tokens (kind of like stealing points or money from a game).",
-      "why_it_matters": "This mostly matters to tech companies and cybersecurity experts. It shows AI systems still need protection from criminals, like any valuable computer system does."
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "source": "The Verge",
-      "date": "2026-12-02T19:01:43.000Z",
-      "simple_summary": "Google made a new version of its talking AI that answers questions faster than before. The new tool can also look at a camera or screen and talk about what it sees.",
-      "why_it_matters": "If you use Google's AI tools, conversations might feel smoother and quicker. The camera feature could be useful for businesses that want AI to watch and describe things happening in real time."
+      "date": "2026-12-03T23:15:00.000Z",
+      "simple_summary": "An opinion piece questions whether a famous tech CEO is as important and skilled as people claim. The writer watched him testify to Congress and had doubts.",
+      "why_it_matters": "This is commentary about a powerful person's reputation. It doesn't directly impact how AI works or how you might use it."
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "date": "2026-12-03T22:59:14.000Z",
+      "simple_summary": "Some technology experts and companies are warning that advanced AI computers might eventually be able to break the security codes that protect banking, emails, and cryptocurrency. They say we need stronger protection systems soon.",
+      "why_it_matters": "This is a real concern for the distant future, but it is not an immediate threat to your money or personal information today. Banks and security experts are already working on better protections."
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch",
-      "date": "2026-12-02T17:02:00.000Z",
-      "simple_summary": "A technology company leader says that AI tools for writing computer code still need people to tell them what to do and give them the right information.",
-      "why_it_matters": "This means AI isn't ready to replace programmers completely. Businesses will still need skilled workers for a long time."
+      "date": "2026-12-03T22:22:38.000Z",
+      "simple_summary": "AI coding companies are starting to show advertisements inside their software. This could help small businesses find customers, but there is a risk of too much spam or junk ads.",
+      "why_it_matters": "If you are thinking about using AI coding tools to build software, you should know advertising might appear inside them. This probably doesn't matter unless you are a programmer."
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch",
-      "date": "2026-12-02T16:55:23.000Z",
-      "simple_summary": "The leader of computer chip maker Nvidia answered questions in a private government hearing. He admitted to some business dealings and said a politician pressured the company's board.",
-      "why_it_matters": "This mostly matters to investors in Nvidia stock and to people watching government regulation of AI companies. It doesn't directly affect your daily life."
+      "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5",
+      "source": "The New York Times",
+      "date": "2026-12-03T21:25:26.000Z",
+      "simple_summary": "A news story examines how concerns about computer chip smuggling to China reveal the global competition over AI technology. Different countries are racing to build the most advanced AI.",
+      "why_it_matters": "This is background information about geopolitics and global trade. It doesn't affect you unless you are in the technology export business."
     },
     {
-      "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "date": "2026-12-03T20:22:46.000Z",
+      "simple_summary": "A complaint was filed with the United Nations saying that an AI company uses so much electricity to power its computers that it is contributing to climate change and harming people. The company may not be doing enough to prevent this damage.",
+      "why_it_matters": "This raises real questions about whether AI tools will cost the Earth in energy and pollution. For now, this is a complaint under review. It's worth keeping an eye on as the technology grows bigger."
+    },
+    {
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
       "source": "Reuters",
-      "date": "2026-12-02T16:48:42.000Z",
-      "simple_summary": "Business Insider, a news website, is laying off about one quarter of its workers because AI is changing how people read news online.",
-      "why_it_matters": "This shows AI is affecting the news business and jobs. It's a real change, though most small businesses and retired people won't be directly affected."
+      "date": "2026-12-03T20:13:43.000Z",
+      "simple_summary": "An AI startup company received a huge amount of money from investors. The company is now worth 78 billion dollars after raising 3 billion dollars in new funding.",
+      "why_it_matters": "This matters to investors. For ordinary people and small business owners, it just means another AI company is getting bigger and may build new products soon."
     },
     {
-      "title": "Did Anthropic just break encryption? - video",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQkt2WEotcFB2VzNjdkN2S2VGSHpfTE9wdy1FeG9FOWMwXzlISFFUd1hSSnV0TFB1b2otTU05X0NXcElxbFl4NXhMcVBqMHNzM09RX0FMVGVnLWl2MVBmUEdXRTFiV0NiZVN1RE5ibjRTWTNhWW80UE9VZ2NWYzE5aVE4WXpGLXNYaWFPTWktQjMtZEhlRmVPZnRRdw?oc=5",
-      "source": "The Guardian",
-      "date": "2026-12-02T16:31:00.000Z",
-      "simple_summary": "A headline saying Anthropic, an AI company, may have broken encryption, but without the article details I can't explain what this means.",
-      "why_it_matters": "Encryption protects your passwords and private information, so this could matter if true. I'd need to read more to be sure what actually happened."
+      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm1KYlR2TUFrdjFDVWUwOW1qZ3RYeXY3WFRfZU5zZk9hRFJ4QjYwN0pBMzJGSnU1b1hEYTNCbnVXNWpCdmpRNTY0UFFZdzZUS1lqdl9BVTVLTThrQVFzRi1kMS1zUU5QUGRWYjgzdGxDYkpTYkdDeDJmLV9QcGxxYi1JVm5ieXBsVzg0enRfNkNaUm9TV3FxNHREMWsweG9xV3lfWkxMbC1FM3d0MFo2YXI2VjZrci1wZnBJY2tsZkR3M3ZvM3FwdA?oc=5",
+      "source": "Fierce Healthcare",
+      "date": "2026-12-03T20:05:00.000Z",
+      "simple_summary": "A company created AI software that hospitals and doctors can use for free. It helps health care workers do their jobs better.",
+      "why_it_matters": "If you work in health care or know someone who does, this is good news. Free AI tools could help doctors and hospitals work more efficiently."
     },
     {
-      "title": "Artificial intelligence and the future of public opinion research",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
-      "source": "Nature",
-      "date": "2026-12-02T16:15:12.000Z",
-      "simple_summary": "An article about how AI might change the way researchers study what people think and believe.",
-      "why_it_matters": "This is mostly interesting to researchers and pollsters. It doesn't directly affect your life unless you work in market research."
-    },
-    {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch",
-      "date": "2026-12-02T16:00:00.000Z",
-      "simple_summary": "Instagram is now requiring that pictures made by AI look like real photos must be labeled so people know they're not authentic.",
-      "why_it_matters": "If you use Instagram, you'll start seeing AI labels on fake-looking pictures. This helps protect people from being tricked by fake photos."
+      "date": "2026-12-03T19:59:55.000Z",
+      "simple_summary": "The price of renting powerful computers used for AI training has stayed steady and hasn't gotten worse. This suggests the market is waiting to see what happens with the chip company problems.",
+      "why_it_matters": "This is mostly important to investors and companies building AI. It suggests the AI industry is stable for now, but this is technical business news."
     }
   ]
 }
