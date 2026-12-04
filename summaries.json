@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-04T07:58:23.734Z",
+  "generated_at": "2026-12-04T20:54:37.110Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "date": "2026-12-04T18:52:15.000Z",
+      "simple_summary": "Nvidia's CEO Jensen Huang testified before Congress about claims that the company's computer chips were being smuggled to China. His testimony actually made the situation look worse rather than better.",
+      "why_it_matters": "This is mostly important to investors and people who own Nvidia stock. For small business owners and regular people, there's nothing you need to do right now."
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "date": "2026-12-04T18:45:03.000Z",
+      "simple_summary": "President Trump said he thinks Nvidia's CEO did nothing wrong after the Senate hearings, though Trump had suggested something different the day before.",
+      "why_it_matters": "This is mostly political news for investors watching Nvidia. It doesn't affect your business or daily life."
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "date": "2026-12-04T13:57:34.000Z",
+      "simple_summary": "DoorDash, the food delivery service, was broken into by hackers who used AI tools to attack their computer systems. The hackers stole addresses and phone numbers from some customers.",
+      "why_it_matters": "If you use DoorDash, check if they contacted you about the breach. If you run a small restaurant using their service, this shows you should make sure your own passwords are strong and your business data is protected."
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "date": "2026-12-04T13:00:00.000Z",
+      "simple_summary": "The biggest thing stopping AI from becoming too powerful and spreading everywhere is simply that it costs enormous amounts of money to run. These computer systems are expensive to operate.",
+      "why_it_matters": "This means AI development will likely slow down naturally because of costs, so there's less reason to panic about AI immediately taking over everything."
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "date": "2026-12-04T12:00:00.000Z",
+      "simple_summary": "New AI video tools can now take real video footage you actually filmed and change the camera angles and perspectives to show you something that looks real but wasn't shot that way. This makes it even harder to know what videos are genuine.",
+      "why_it_matters": "Soon you should be extra careful about believing videos you see online, especially if something important or shocking is shown. Ask yourself where the video came from before you share it."
+    },
     {
       "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0lyWEYtc1ZfcnREUVkxRmVyUmtKT1ZiWkxsSXdnWE0tNmJSSk5McE9ZWVpneHdXeWtaQloteHZTVG1IV2lnTnhiZkM4TlBEcmZRNERBOGx2WUplSjBqYlJoMnJoVkMxemJLX04tbTJzek5IRGdSbzBEbjg2QmxVTXQ4ei1ZeGQ3UWFYWlRvaUM3UWJDczhzbGhYSzM5SU0xNkluczdZYm1MLWE0b05IaU1meFhlOFJNaXo0LUdHbTlXYmczLXdXamZmUmF0V0k?oc=5",
       "source": "WRAL",
       "date": "2026-12-04T05:08:34.000Z",
-      "simple_summary": "A political leader is visiting Arizona to talk about jobs being created because of AI technology growth. This comes after some negative news stories about a major computer chip company.",
-      "why_it_matters": "This is mostly political news. It doesn't directly change anything about AI tools or jobs right now."
+      "simple_summary": "President Trump visited Arizona to talk about jobs being created because of artificial intelligence development.",
+      "why_it_matters": "This is political news. If you're looking for work, AI-related jobs are growing in some areas, though most of these jobs require technical training."
     },
     {
       "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw?oc=5",
       "source": "Bloomberg.com",
       "date": "2026-12-04T02:31:00.000Z",
-      "simple_summary": "A government task force working on AI rules has set a deadline for the end of the year. Outside auditors will need to check whether AI companies are following safety guidelines by then.",
-      "why_it_matters": "If you use AI tools in your business, there may eventually be rules about how those tools work. Right now, this is early planning and doesn't affect you yet."
+      "simple_summary": "Trump's new AI Task Force is setting a deadline for the end of the year for independent auditors to review AI systems.",
+      "why_it_matters": "This is mostly for investors and engineers. Regular people don't need to take action about this."
     },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
       "date": "2026-12-04T00:35:52.000Z",
-      "simple_summary": "Senators from both political parties questioned the leader of a major chip company about serious problems. These included selling computer chips to China when he shouldn't have and other issues.",
-      "why_it_matters": "This is mostly important to investors and people working in technology companies. It doesn't affect ordinary people or small business owners."
+      "simple_summary": "Senate members from both political parties questioned Nvidia's CEO about whether he was being truthful during his testimony. They asked him about chip smuggling, his connections to President Trump, and his personal relationships.",
+      "why_it_matters": "This is investor news about whether Nvidia leadership is trustworthy. It doesn't directly affect your business or household right now."
     },
     {
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
       "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "source": "TechCrunch",
       "date": "2026-12-04T00:14:12.000Z",
-      "simple_summary": "A powerful senator said the chip company leader made false statements to Congress. She wants the Justice Department to look into whether he broke the law.",
-      "why_it_matters": "This is a legal and political matter. Unless you work in tech, this doesn't affect your daily life or business."
+      "simple_summary": "A top Democratic senator said she thinks Nvidia's CEO lied to Congress and might ask the Justice Department to prosecute him.",
+      "why_it_matters": "This is mostly important to investors in Nvidia. For you, it's just politics and legal drama."
     },
     {
       "title": "Silicon Valley, is this your king?",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "source": "The Verge",
       "date": "2026-12-03T23:15:00.000Z",
-      "simple_summary": "An opinion piece questions whether a famous tech CEO is as important and skilled as people claim. The writer watched him testify to Congress and had doubts.",
-      "why_it_matters": "This is commentary about a powerful person's reputation. It doesn't directly impact how AI works or how you might use it."
+      "simple_summary": "An opinion article questions whether Nvidia's CEO is really as brilliant and essential as people in Silicon Valley claim, based on his testimony to Congress.",
+      "why_it_matters": "This is an opinion piece about tech industry leadership. It doesn't affect your life or business."
     },
     {
       "title": "Rumors of the encryption AI apocalypse keep coming",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "source": "The Verge",
       "date": "2026-12-03T22:59:14.000Z",
-      "simple_summary": "Some technology experts and companies are warning that advanced AI computers might eventually be able to break the security codes that protect banking, emails, and cryptocurrency. They say we need stronger protection systems soon.",
-      "why_it_matters": "This is a real concern for the distant future, but it is not an immediate threat to your money or personal information today. Banks and security experts are already working on better protections."
+      "simple_summary": "Tech leaders and companies are warning that if AI becomes too advanced, it could break the encryption we use to keep data safe online. They say this threat is serious and urgent.",
+      "why_it_matters": "This is a real concern about internet security that could matter to you in the future. For now, keep your passwords strong and be cautious with personal information online."
     },
     {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch",
       "date": "2026-12-03T22:22:38.000Z",
-      "simple_summary": "AI coding companies are starting to show advertisements inside their software. This could help small businesses find customers, but there is a risk of too much spam or junk ads.",
-      "why_it_matters": "If you are thinking about using AI coding tools to build software, you should know advertising might appear inside them. This probably doesn't matter unless you are a programmer."
-    },
-    {
-      "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-03T21:25:26.000Z",
-      "simple_summary": "A news story examines how concerns about computer chip smuggling to China reveal the global competition over AI technology. Different countries are racing to build the most advanced AI.",
-      "why_it_matters": "This is background information about geopolitics and global trade. It doesn't affect you unless you are in the technology export business."
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "date": "2026-12-03T20:22:46.000Z",
-      "simple_summary": "A complaint was filed with the United Nations saying that an AI company uses so much electricity to power its computers that it is contributing to climate change and harming people. The company may not be doing enough to prevent this damage.",
-      "why_it_matters": "This raises real questions about whether AI tools will cost the Earth in energy and pollution. For now, this is a complaint under review. It's worth keeping an eye on as the technology grows bigger."
-    },
-    {
-      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-03T20:13:43.000Z",
-      "simple_summary": "An AI startup company received a huge amount of money from investors. The company is now worth 78 billion dollars after raising 3 billion dollars in new funding.",
-      "why_it_matters": "This matters to investors. For ordinary people and small business owners, it just means another AI company is getting bigger and may build new products soon."
-    },
-    {
-      "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm1KYlR2TUFrdjFDVWUwOW1qZ3RYeXY3WFRfZU5zZk9hRFJ4QjYwN0pBMzJGSnU1b1hEYTNCbnVXNWpCdmpRNTY0UFFZdzZUS1lqdl9BVTVLTThrQVFzRi1kMS1zUU5QUGRWYjgzdGxDYkpTYkdDeDJmLV9QcGxxYi1JVm5ieXBsVzg0enRfNkNaUm9TV3FxNHREMWsweG9xV3lfWkxMbC1FM3d0MFo2YXI2VjZrci1wZnBJY2tsZkR3M3ZvM3FwdA?oc=5",
-      "source": "Fierce Healthcare",
-      "date": "2026-12-03T20:05:00.000Z",
-      "simple_summary": "A company created AI software that hospitals and doctors can use for free. It helps health care workers do their jobs better.",
-      "why_it_matters": "If you work in health care or know someone who does, this is good news. Free AI tools could help doctors and hospitals work more efficiently."
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "date": "2026-12-03T19:59:55.000Z",
-      "simple_summary": "The price of renting powerful computers used for AI training has stayed steady and hasn't gotten worse. This suggests the market is waiting to see what happens with the chip company problems.",
-      "why_it_matters": "This is mostly important to investors and companies building AI. It suggests the AI industry is stable for now, but this is technical business news."
+      "simple_summary": "AI coding companies are starting to show advertisements to their users to make money and grow their business.",
+      "why_it_matters": "If you use AI coding tools for a small business, you'll start seeing more ads on these platforms. This is mostly important to investors and developers."
     }
   ]
 }
