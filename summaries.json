@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-05T07:54:33.299Z",
+  "generated_at": "2026-12-05T20:33:58.220Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "date": "2026-12-05T18:51:03.000Z",
+      "simple_summary": "YouTube is reducing payments to artists when their music is made entirely by AI. The company isn't taking down the music or completely stopping payments, just reducing how much money creators earn from it.",
+      "why_it_matters": "If you use YouTube Music or upload music there, AI-generated songs will make less money. For small business owners, this means AI music might be cheaper to license but musicians relying on YouTube income could earn less."
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "date": "2026-12-05T16:45:11.000Z",
+      "simple_summary": "Nvidia's CEO Jensen Huang answered questions from Congress about company practices. He said he couldn't remember things or didn't know the answer over 260 times combined during his testimony.",
+      "why_it_matters": "This mostly matters to investors and those following a government investigation. For everyday people and small business owners, there's nothing you need to do right now."
+    },
+    {
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
+      "source": "BBC",
+      "date": "2026-12-05T06:01:17.000Z",
+      "simple_summary": "An investor in Anthropic, an AI company, is warning that the world needs strong AI rules to prevent serious problems. They're concerned things could go badly without worldwide regulations.",
+      "why_it_matters": "This is mostly discussion among investors and AI experts about the future. It doesn't directly affect what you can do or buy today."
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch",
       "date": "2026-12-05T01:29:08.000Z",
-      "simple_summary": "Nvidia's quarterly report came in late because the company said there was a problem with leadership behavior and company culture. The company is under investigation involving its CEO Jensen Huang.",
-      "why_it_matters": "This mostly matters to investors and Nvidia employees. It doesn't directly affect your everyday use of technology or your small business."
+      "simple_summary": "Nvidia says its quarterly report is late because of problems with management and leadership at the company. This comes while the CEO is being investigated.",
+      "why_it_matters": "This mostly matters to Nvidia investors. If you're not invested in the company, there's nothing you need to know about this internal issue."
     },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch",
       "date": "2026-12-05T00:14:47.000Z",
-      "simple_summary": "OpenAI makes about $50 billion per year in revenue. The company said some recent new features had billing problems, but overall money coming in stayed flat.",
-      "why_it_matters": "This matters mostly to investors and OpenAI employees. It tells you the company is still bringing in a lot of money, but doesn't directly change what small businesses pay for AI tools right now."
+      "simple_summary": "OpenAI is making about $50 billion per year in revenue, though earnings didn't grow much recently. The company had some billing problems with new software tools and is testing ad revenue.",
+      "why_it_matters": "This mostly matters to investors betting on OpenAI's growth. It shows the company is making money but hasn't grown as fast as some expected."
+    },
+    {
+      "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5",
+      "source": "NBC News",
+      "date": "2026-12-05T00:01:00.000Z",
+      "simple_summary": "This headline refers to details from Jensen Huang's testimony to Congress, including technical discussions and phone calls about his role at Nvidia.",
+      "why_it_matters": "This is a news recap of a government hearing. Unless you own Nvidia stock, there's nothing here you need to act on."
     },
     {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch",
       "date": "2026-12-04T22:07:35.000Z",
-      "simple_summary": "TSMC is a company that makes computer chips. They're building a new factory in Arizona and just announced they'll spend another $100 billion on it because so many companies want chips right now.",
-      "why_it_matters": "This is good news for anyone using computer technology. When chip makers expand, it eventually means more supplies, lower prices, and better products over time."
+      "simple_summary": "TSMC, a major computer chip maker, is investing another $100 billion in its Arizona factory. Companies worldwide want more computer chips so TSMC is expanding to supply them.",
+      "why_it_matters": "This matters because more computer chip production in America could mean better availability and prices for tech products. It's also good for Arizona jobs and the local economy."
+    },
+    {
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hR0NncHFCQlBWdzNvVk44S1Q0ME40MnlBV1JvR1UyZjdTejMyLXFvVmtxSVc5R2swaDdIdXdaNEJtLW5LakZ0cjVsc2tnQVVQUFNra1JCdzJzbzgwakFQRGk0bTZIRFZWYUHSAW9BVV95cUxQdE5PNDcxVGNfWUN5MnNhUEJxWnFNTVVHZFFDclYwVmEzcmQ4eU5GRzZTNEVIVjRUU1BROVJsRkpKbmRqQ1JmNjE5b1paWVVORVplTUxsa2g5d0RVZ0RPUDZxbWotX29ZVjBqWDRqb3c?oc=5",
+      "source": "CNBC",
+      "date": "2026-12-04T21:09:01.000Z",
+      "simple_summary": "Business leaders are concerned that the AI boom might not be creating equal opportunities for Black Americans. They worry about who gets hired and trained for new AI jobs.",
+      "why_it_matters": "If you're involved in hiring or workforce training, this is a reminder to actively seek diverse candidates for AI and tech roles. It's about fairness in economic opportunity."
     },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "source": "TechCrunch",
       "date": "2026-12-04T21:02:42.000Z",
-      "simple_summary": "OpenAI promised independent experts could come into their lab to check if the AI is safe and honest. But those experts say OpenAI is limiting what they can actually check.",
-      "why_it_matters": "This matters if you care about whether AI tools are trustworthy. It suggests OpenAI may not want outside eyes on everything their AI does."
+      "simple_summary": "OpenAI invited outside experts to test its AI systems to check for safety problems, but those experts are complaining about how the program is run. There are limits on what they can study.",
+      "why_it_matters": "This matters mostly to people who care about AI safety. For average users, it suggests some people are working to test whether AI systems are safe, though there's debate about how well that's working."
+    },
+    {
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVhFc3pYa2VIbFBTbEZDcm14dzBjZC1haDBGMGZpLWZnWkN3dFBDc21Vb1p4aEJnUlZ2T19LUnVXd2JCVm92N1FIdFFGMS10S1RkVmxzdHZycHNSY1VqdDVwT1l4T2V3SXpLa1RuZWJaOU9ZRm5aaUxmNjRVaG1aZzdHTWU?oc=5",
+      "source": "The New York Times",
+      "date": "2026-12-04T20:22:25.000Z",
+      "simple_summary": "According to reports, China used AI technology to break into computer systems at several U.S. government agencies. This is part of ongoing hacking efforts between nations.",
+      "why_it_matters": "This is a serious cybersecurity issue for the government, though it doesn't directly change what you do as a small business owner. It's a reminder to keep your own business passwords and systems secure."
     },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch",
       "date": "2026-12-04T18:52:15.000Z",
-      "simple_summary": "Nvidia CEO Jensen Huang went before Congress to answer questions about selling chips to China and other problems. His testimony actually made the situation worse for him and his company.",
-      "why_it_matters": "This is mostly important to investors and people following company scandals. It tells you there are serious questions about Nvidia's leadership, but it won't immediately change what you pay for products."
+      "simple_summary": "Jensen Huang's testimony to Congress about Nvidia has made the company's problems worse, not better. His appearance was supposed to explain one issue but instead created bigger questions.",
+      "why_it_matters": "This mostly matters to Nvidia investors. If you own the stock, the situation appears to have gotten more complicated."
     },
     {
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
       "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "source": "The Verge",
       "date": "2026-12-04T18:45:03.000Z",
-      "simple_summary": "President Trump said Jensen Huang probably didn't do anything criminal after Huang's Senate hearing. But the day before, Trump had suggested Republicans should think differently about Huang.",
-      "why_it_matters": "This is about politics and what politicians say. It doesn't directly affect your life or your small business right now."
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "date": "2026-12-04T13:57:34.000Z",
-      "simple_summary": "DoorDash got hacked in November and customer addresses and phone numbers were stolen. The hackers used automated AI tools to break in.",
-      "why_it_matters": "If you use DoorDash, check if the company contacted you about this breach. Change your password and watch for suspicious activity on your account."
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "date": "2026-12-04T13:00:00.000Z",
-      "simple_summary": "AI systems need a lot of computer power to run. The biggest thing stopping AI from growing too fast is simply that companies can't afford enough computers and electricity.",
-      "why_it_matters": "This is mostly interesting to engineers and investors. It means AI probably won't take over the world overnight because it's very expensive to run."
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "date": "2026-12-04T12:00:00.000Z",
-      "simple_summary": "New AI tools can now take real video footage you actually shot and use it to create fake camera angles and viewpoints. The video looks real but parts of it were created by AI.",
-      "why_it_matters": "In the coming years, it will get harder to trust videos you see online. You should start being skeptical about video evidence and look for independent confirmation before believing dramatic footage."
-    },
-    {
-      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0lyWEYtc1ZfcnREUVkxRmVyUmtKT1ZiWkxsSXdnWE0tNmJSSk5McE9ZWVpneHdXeWtaQloteHZTVG1IV2lnTnhiZkM4TlBEcmZRNERBOGx2WUplSjBqYlJoMnJoVkMxemJLX04tbTJzek5IRGdSbzBEbjg2QmxVTXQ4ei1ZeGQ3UWFYWlRvaUM3UWJDczhzbGhYSzM5SU0xNkluczdZYm1MLWE0b05IaU1meFhlOFJNaXo0LUdHbTlXYmczLXdXamZmUmF0V0k?oc=5",
-      "source": "WRAL",
-      "date": "2026-12-04T05:08:34.000Z",
-      "simple_summary": "President Trump visited Arizona to talk about jobs being created by artificial intelligence companies. This comes after a difficult week of news stories about Nvidia's CEO.",
-      "why_it_matters": "This is about political messaging. If your area is growing AI-related jobs, it could mean local employment opportunities, but this headline doesn't have enough details to know more."
-    },
-    {
-      "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-04T02:31:00.000Z",
-      "simple_summary": "The Trump administration created a task force for AI and set a deadline for the end of the year for outside auditors to check AI systems.",
-      "why_it_matters": "This is mostly about government planning. It suggests there may be more official rules coming for AI companies, which could eventually affect what tools you can use and how much they cost."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "date": "2026-12-04T00:35:52.000Z",
-      "simple_summary": "During a Senate hearing, lawmakers from both Republican and Democratic parties questioned Jensen Huang about chip sales to China, his relationship with Trump, and his personal life. Senators said his answers made them doubt whether they could trust him.",
-      "why_it_matters": "This is mostly about politics and company leadership scandals. It doesn't directly affect what you buy or use, but it does suggest serious questions about Nvidia's honesty and leadership."
+      "simple_summary": "President Trump is saying good things about Nvidia's CEO Jensen Huang after his congressional hearings. Trump said he saw nothing criminal, though his position seemed different just a day before.",
+      "why_it_matters": "This is a political development that affects Nvidia's reputation and stock price. For small business owners not invested in Nvidia, this doesn't change how AI tools work or how much they cost."
     }
   ]
 }
