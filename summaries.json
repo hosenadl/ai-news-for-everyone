@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-06T07:40:15.263Z",
+  "generated_at": "2026-12-06T20:36:07.879Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T16:32:36.000Z",
+      "simple_summary": "The company that made a tool to detect AI-generated content says people should not trust it completely. Even the company's leader admits the tool can make mistakes.",
+      "why_it_matters": "If you use AI detection tools to check whether something was written by a computer or a person, remember they are not perfect and can be wrong."
+    },
+    {
+      "title": "Trump’s Super Intelligence Rebrand Causes Confusion Among Federal Agencies",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2J4NUo1Skxkb1dVRzBIdHpKWjhwbUJvT01iX001VHY0VDAtZi0yNGJYQm1aenNJTjJFeEZrVGVHOEhuTlVrS1BxM3VFT0NucnZaMUFYbFhaaGRSRkozTnFGY25IZVZDYmpURnpqMTZGamdzT2t2cWlTaHlQZUc3ZkEyR2FZRm1PSDZPUTZMRHlnVWNHaW9yeS02QWd2dmk0TkVEeUVsd01KQUU?oc=5",
+      "source": "Newsweek",
+      "date": "2026-12-06T09:20:00.000Z",
+      "simple_summary": "President Trump's administration changed the name of something related to AI, and this name change confused people working in government agencies.",
+      "why_it_matters": "This mostly matters to government workers. There is nothing you need to do about it."
+    },
+    {
+      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-06T08:50:02.000Z",
+      "simple_summary": "An article suggests buying stocks in two companies that make AI computer chips might make you wealthy.",
+      "why_it_matters": "This is an investment tip for people with money to invest in the stock market. If you are not an investor, this does not affect you."
+    },
+    {
+      "title": "MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2xsbHVlNjN5dndwdkItOXpYZ0wzWmI0VDd4ZzZabTQtbzBlenBYQ2pSSUkzV2JFMFd1REJ3QTFVdDdJdzZhY0VLTWU1NjVnN1pmRFY4Q0VzRl9ZbnpHTjNtZWctc181NzBSdjNUMmZZc3JCdmd0dDk4c3lmSVVKMGxfSVoydWd4X3RXSjdFeXN6a3ZuUzBRVGpUQzJmZw?oc=5",
+      "source": "Yahoo",
+      "date": "2026-12-06T06:03:00.000Z",
+      "simple_summary": "Britain's top spy warned that AI and cyber attacks could cause very serious problems in the future.",
+      "why_it_matters": "This is a warning from security experts that AI technology and computer attacks are becoming more dangerous over time."
+    },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "source": "The Verge",
       "date": "2026-12-05T22:46:47.000Z",
-      "simple_summary": "An art space in Brooklyn hosted a holiday party for a tech company called Palantir. Many artists who use the space got angry and stopped supporting the venue because of Palantir's business practices.",
-      "why_it_matters": "This mostly matters to people involved in the art world. If you run a small business, it shows how customers can reject you if they don't like who you work with."
+      "simple_summary": "An art museum in Brooklyn hosted a party for a company called Palantir, and many artists complained because they disagree with what the company does.",
+      "why_it_matters": "This is mostly about politics and art world disputes. Unless you are an artist or involved with that museum, there is nothing you need to do."
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch",
       "date": "2026-12-05T20:22:40.000Z",
-      "simple_summary": "Two AI companies found weak spots in the secret codes that protect internet banking and shopping. They told the government right away and say the problem is not dangerous yet.",
-      "why_it_matters": "If you do online banking or shopping, you should know that security experts are watching for problems. There is nothing you need to do right now."
+      "simple_summary": "Two AI companies discovered problems in the secret codes that protect Internet safety and told the government about them. They say these problems are not dangerous right now.",
+      "why_it_matters": "This matters for Internet security experts and government officials to fix. You do not need to take action today, but this is something being watched."
     },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "source": "The Verge",
       "date": "2026-12-05T19:49:32.000Z",
-      "simple_summary": "OpenAI and Anthropic discovered flaws in the mathematical system that protects internet privacy and security. The companies reported this to the government immediately.",
-      "why_it_matters": "The companies and government are aware of these problems. For now, your online banking and shopping should stay safe, but this is something security experts will watch closely."
+      "simple_summary": "OpenAI and Anthropic found weak spots in the mathematics that keeps Internet information safe and secret. They reported this to the government.",
+      "why_it_matters": "This is about Internet security and mostly matters to tech experts and government agencies working to protect everyone's information online."
     },
     {
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch",
       "date": "2026-12-05T18:51:03.000Z",
-      "simple_summary": "YouTube announced it will pay musicians less money if their songs were made entirely by AI with no human artist involved. The platform is not removing AI music, just paying less for it.",
-      "why_it_matters": "If you are a musician, AI music might take some of your earnings. For regular listeners, you will still see AI-generated music on YouTube."
+      "simple_summary": "YouTube decided that music made entirely by artificial intelligence will not earn as much money from subscribers. It is not removing the music completely.",
+      "why_it_matters": "If you are a musician using AI to make music, YouTube will pay you less. Regular musicians are unlikely to be affected."
+    },
+    {
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
+      "source": "Breaking News, Latest News and Videos",
+      "date": "2026-12-05T17:39:18.000Z",
+      "simple_summary": "A British security leader warned that AI could cause very serious damage and problems with computer networks.",
+      "why_it_matters": "This is a security warning from government experts about AI risks in the future."
     },
     {
       "title": "Jensen Huang does not recall",
       "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "source": "TechCrunch",
       "date": "2026-12-05T16:45:11.000Z",
-      "simple_summary": "The CEO of Nvidia answered questions from Congress but said he could not remember things 138 times and did not know the answers 260 times total. This is part of an investigation into the company.",
-      "why_it_matters": "This mostly matters to people who invest in Nvidia stock. For regular computer users, Nvidia makes chips inside computers, but this legal issue should not affect your computer's performance."
+      "simple_summary": "The leader of Nvidia, a major computer chip company, said he could not remember things or did not know the answer over 260 times during questioning by Congress.",
+      "why_it_matters": "This mostly matters to investors and people interested in business and politics. There is nothing you need to do."
     },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "source": "The Verge",
       "date": "2026-12-05T15:00:00.000Z",
-      "simple_summary": "A company called Odyssey is building AI that can teach robots how to move and do tasks in the real world. They learned some techniques from self-driving car research.",
-      "why_it_matters": "This is mostly interesting to engineers and technology companies. For now, it does not affect your daily life or small business."
+      "simple_summary": "An AI company is building technology to teach robots how to move and work in the real world using something called world models.",
+      "why_it_matters": "This is news about advanced robot technology being developed. It does not affect most people right now."
     },
     {
-      "title": "Anthropic investor calls for global AI regulations or risk extinction",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
-      "source": "BBC",
-      "date": "2026-12-05T06:01:17.000Z",
-      "simple_summary": "An investor in Anthropic says the world needs strict rules for AI companies or risks very serious problems. The investor is calling for governments to act.",
-      "why_it_matters": "This is a warning from someone with money invested in AI. It shows some business leaders think AI needs careful control, but the rules are still being decided."
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T01:29:08.000Z",
-      "simple_summary": "Nvidia says its financial report is late because there is a problem with leadership and decision-making at the top of the company. This is happening while the CEO is being investigated.",
-      "why_it_matters": "This mostly matters to investors in Nvidia stock. It suggests the company may have internal problems, but it should not change your use of computers with Nvidia chips."
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T00:14:47.000Z",
-      "simple_summary": "OpenAI is now making about $50 billion per year in money from customers. The company made the same amount last quarter and had some billing problems with new products.",
-      "why_it_matters": "This shows OpenAI is very successful financially. For people who pay for ChatGPT, it means the company has money to keep improving the service."
-    },
-    {
-      "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5",
-      "source": "NBC News",
-      "date": "2026-12-05T00:01:00.000Z",
-      "simple_summary": "Congress questioned the Nvidia CEO about his business practices. The headlines mention deleted messages and meetings that government officials were interested in.",
-      "why_it_matters": "This is part of a legal investigation into Nvidia leadership. For customers and employees, it should not change how the company operates."
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "date": "2026-12-04T22:07:35.000Z",
-      "simple_summary": "A major chip maker called TSMC is spending $100 billion more to build computer chips in Arizona. This is because every tech company needs more chips than the factories can make.",
-      "why_it_matters": "More chip factories means more computer chips available. If you want to buy a new computer or phone, prices might start coming down as supply improves."
-    },
-    {
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hR0NncHFCQlBWdzNvVk44S1Q0ME40MnlBV1JvR1UyZjdTejMyLXFvVmtxSVc5R2swaDdIdXdaNEJtLW5LakZ0cjVsc2tnQVVQUFNra1JCdzJzbzgwakFQRGk0bTZIRFZWYUHSAW9BVV95cUxQdE5PNDcxVGNfWUN5MnNhUEJxWnFNTVVHZFFDclYwVmEzcmQ4eU5GRzZTNEVIVjRUU1BROVJsRkpKbmRqQ1JmNjE5b1paWVVORVplTUxsa2g5d0RVZ0RPUDZxbWotX29ZVjBqWDRqb3c?oc=5",
-      "source": "CNBC",
-      "date": "2026-12-04T21:09:01.000Z",
-      "simple_summary": "Business leaders are worried that the AI boom is creating good jobs and opportunities mostly for white workers and not enough for Black Americans.",
-      "why_it_matters": "This is a warning about fairness in AI jobs. It matters to job seekers and to business leaders who want to hire from all communities."
+      "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
+      "source": "The Motley Fool",
+      "date": "2026-12-05T12:15:02.000Z",
+      "simple_summary": "An article suggests that investing $10,000 in two computer memory chip stocks could lead to big growth.",
+      "why_it_matters": "This is an investment tip for people with money to put in the stock market. If you are not an investor, this article is not for you."
     }
   ]
 }
