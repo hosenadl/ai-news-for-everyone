@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-06T20:36:07.879Z",
+  "generated_at": "2026-12-07T08:21:12.475Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T21:42:49.000Z",
+      "simple_summary": "A company called Anything that helped people build apps using AI has shut down its service. It is telling its customers to use a different company called Replit instead.",
+      "why_it_matters": "If you were using Anything to build an app, you need to move to another tool. Most small business owners were not using this service, so this probably does not affect you."
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T21:03:40.000Z",
+      "simple_summary": "A TV show called Saturday Night Live made jokes about a hearing where the CEO of a big chip company was questioned by Congress.",
+      "why_it_matters": "This is just entertainment. There is nothing you need to do or know about this."
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T20:29:22.000Z",
+      "simple_summary": "The top law enforcement official in the U.S. government said he does not think Nvidia, a large computer chip company, broke any laws.",
+      "why_it_matters": "This mostly matters to investors and people interested in whether big tech companies will face punishment. It does not directly affect your everyday use of technology."
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "date": "2026-12-06T19:11:59.000Z",
+      "simple_summary": "Apple is considering creating a special section in its App Store where you could find and download AI assistants that do tasks for you. These would work alongside Apple's Siri voice assistant.",
+      "why_it_matters": "If you use an iPhone or iPad, you might eventually have an easier way to find and use AI helpers for your daily tasks, similar to how you download regular apps today."
+    },
     {
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "source": "TechCrunch",
       "date": "2026-12-06T16:32:36.000Z",
-      "simple_summary": "The company that made a tool to detect AI-generated content says people should not trust it completely. Even the company's leader admits the tool can make mistakes.",
-      "why_it_matters": "If you use AI detection tools to check whether something was written by a computer or a person, remember they are not perfect and can be wrong."
+      "simple_summary": "A company that claims to detect writing made by AI says people should not trust its tool completely. Even the company's own leader admits it can make mistakes.",
+      "why_it_matters": "If you use a tool to check whether something was written by AI, remember that these tools are not perfect. They can be wrong sometimes."
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "date": "2026-12-06T16:21:15.000Z",
+      "simple_summary": "YouTube will stop paying money to creators who upload songs made entirely by AI. It is also building a tool to catch when AI pretends to sound like a real singer.",
+      "why_it_matters": "If you make music using AI and post it on YouTube, you will not earn money from it. If you are a real musician, this protects your voice and your earnings."
     },
     {
       "title": "Trump’s Super Intelligence Rebrand Causes Confusion Among Federal Agencies",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2J4NUo1Skxkb1dVRzBIdHpKWjhwbUJvT01iX001VHY0VDAtZi0yNGJYQm1aenNJTjJFeEZrVGVHOEhuTlVrS1BxM3VFT0NucnZaMUFYbFhaaGRSRkozTnFGY25IZVZDYmpURnpqMTZGamdzT2t2cWlTaHlQZUc3ZkEyR2FZRm1PSDZPUTZMRHlnVWNHaW9yeS02QWd2dmk0TkVEeUVsd01KQUU?oc=5",
       "source": "Newsweek",
       "date": "2026-12-06T09:20:00.000Z",
-      "simple_summary": "President Trump's administration changed the name of something related to AI, and this name change confused people working in government agencies.",
-      "why_it_matters": "This mostly matters to government workers. There is nothing you need to do about it."
+      "simple_summary": "The Trump administration renamed or rebranded something related to AI as Super Intelligence, and this has confused people working in federal government agencies.",
+      "why_it_matters": "This is a government reorganization issue. It does not affect most ordinary people or small business owners."
     },
     {
       "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
       "source": "Yahoo Finance",
       "date": "2026-12-06T08:50:02.000Z",
-      "simple_summary": "An article suggests buying stocks in two companies that make AI computer chips might make you wealthy.",
-      "why_it_matters": "This is an investment tip for people with money to invest in the stock market. If you are not an investor, this does not affect you."
+      "simple_summary": "An article suggests investing in companies that make AI chips might help you become wealthy.",
+      "why_it_matters": "This is an article about investing money in stocks. It does not affect how you use AI or run a small business."
     },
     {
       "title": "MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2xsbHVlNjN5dndwdkItOXpYZ0wzWmI0VDd4ZzZabTQtbzBlenBYQ2pSSUkzV2JFMFd1REJ3QTFVdDdJdzZhY0VLTWU1NjVnN1pmRFY4Q0VzRl9ZbnpHTjNtZWctc181NzBSdjNUMmZZc3JCdmd0dDk4c3lmSVVKMGxfSVoydWd4X3RXSjdFeXN6a3ZuUzBRVGpUQzJmZw?oc=5",
       "source": "Yahoo",
       "date": "2026-12-06T06:03:00.000Z",
-      "simple_summary": "Britain's top spy warned that AI and cyber attacks could cause very serious problems in the future.",
-      "why_it_matters": "This is a warning from security experts that AI technology and computer attacks are becoming more dangerous over time."
+      "simple_summary": "A leader of British intelligence warned that AI could cause very serious problems and that computer attacks are becoming worse.",
+      "why_it_matters": "This is a general warning about AI risks from a government official. It does not announce any immediate threat to your personal security."
     },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "source": "The Verge",
       "date": "2026-12-05T22:46:47.000Z",
-      "simple_summary": "An art museum in Brooklyn hosted a party for a company called Palantir, and many artists complained because they disagree with what the company does.",
-      "why_it_matters": "This is mostly about politics and art world disputes. Unless you are an artist or involved with that museum, there is nothing you need to do."
+      "simple_summary": "An arts organization in Brooklyn hosted a party for a data analysis company and artists who work there got very upset about it. The organization cancelled some of its events afterward.",
+      "why_it_matters": "This is a local community issue in Brooklyn. Unless you are involved with that arts space, this does not affect you."
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch",
       "date": "2026-12-05T20:22:40.000Z",
-      "simple_summary": "Two AI companies discovered problems in the secret codes that protect Internet safety and told the government about them. They say these problems are not dangerous right now.",
-      "why_it_matters": "This matters for Internet security experts and government officials to fix. You do not need to take action today, but this is something being watched."
+      "simple_summary": "OpenAI and Anthropic, two major AI companies, say they found some weak spots in the security codes that protect internet information. They told the government about it but say it is not a danger right now.",
+      "why_it_matters": "This is technical news mostly for security experts and government officials. You do not need to change anything about how you use the internet today."
     },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "source": "The Verge",
       "date": "2026-12-05T19:49:32.000Z",
-      "simple_summary": "OpenAI and Anthropic found weak spots in the mathematics that keeps Internet information safe and secret. They reported this to the government.",
-      "why_it_matters": "This is about Internet security and mostly matters to tech experts and government agencies working to protect everyone's information online."
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T18:51:03.000Z",
-      "simple_summary": "YouTube decided that music made entirely by artificial intelligence will not earn as much money from subscribers. It is not removing the music completely.",
-      "why_it_matters": "If you are a musician using AI to make music, YouTube will pay you less. Regular musicians are unlikely to be affected."
-    },
-    {
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - ABC News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
-      "source": "Breaking News, Latest News and Videos",
-      "date": "2026-12-05T17:39:18.000Z",
-      "simple_summary": "A British security leader warned that AI could cause very serious damage and problems with computer networks.",
-      "why_it_matters": "This is a security warning from government experts about AI risks in the future."
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T16:45:11.000Z",
-      "simple_summary": "The leader of Nvidia, a major computer chip company, said he could not remember things or did not know the answer over 260 times during questioning by Congress.",
-      "why_it_matters": "This mostly matters to investors and people interested in business and politics. There is nothing you need to do."
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "date": "2026-12-05T15:00:00.000Z",
-      "simple_summary": "An AI company is building technology to teach robots how to move and work in the real world using something called world models.",
-      "why_it_matters": "This is news about advanced robot technology being developed. It does not affect most people right now."
-    },
-    {
-      "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
-      "source": "The Motley Fool",
-      "date": "2026-12-05T12:15:02.000Z",
-      "simple_summary": "An article suggests that investing $10,000 in two computer memory chip stocks could lead to big growth.",
-      "why_it_matters": "This is an investment tip for people with money to put in the stock market. If you are not an investor, this article is not for you."
+      "simple_summary": "OpenAI and Anthropic discovered problems in the mathematical codes that protect information sent over the internet. They quickly reported it to the U.S. government.",
+      "why_it_matters": "This is important for protecting future internet security, but there is no action you need to take right now. Experts and government are already working on this."
     }
   ]
 }
