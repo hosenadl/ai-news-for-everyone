@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-08T02:07:15.074Z",
+  "generated_at": "2026-12-08T18:35:51.330Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
       "source": "TechCrunch",
-      "date": "2026-12-07T23:21:34.000Z",
-      "simple_summary": "A company called Instinct is working with DoorDash to let AI order food for you instead of you having to place the order yourself. It is similar to having someone else make phone calls on your behalf.",
-      "why_it_matters": "If this works well, you could save time ordering meals. However, this is still being tested and may not be available to most people yet."
+      "date": "2026-12-08T18:04:02.000Z",
+      "simple_summary": "A new app called Quiver uses AI to gather news, podcasts, videos, and social media into one place and automatically organize them by topic. It works on your phone without needing to send data to the internet.",
+      "why_it_matters": "If you like to stay informed but hate digging through multiple apps, this could save you time finding the news you care about."
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
       "source": "TechCrunch",
-      "date": "2026-12-07T21:23:35.000Z",
-      "simple_summary": "Nvidia made a secret deal with the Chinese government that allowed Chinese AI companies to get advanced technology. A Chinese company called DeepSeek used this to build powerful AI tools faster than expected.",
-      "why_it_matters": "This is mostly important to investors and tech companies competing for AI leadership. There is nothing you need to do about this."
+      "date": "2026-12-08T18:00:00.000Z",
+      "simple_summary": "Canva, a popular design tool company, is creating a new AI assistant called Cora to help more people use their service. The company has slowed down in growth recently.",
+      "why_it_matters": "This mostly matters to investors. If you already use Canva, you might get a helpful assistant, but nothing you need to do right now."
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
       "source": "TechCrunch",
-      "date": "2026-12-07T20:00:00.000Z",
-      "simple_summary": "A music creation company called Suno is creating a label for music that uses AI to help make it. The label does not say how much AI was actually used in making each song.",
-      "why_it_matters": "If you buy music or listen to streaming services, you may start hearing more AI-made music. It is good to know when this happens, but Suno's current label does not clearly tell you that."
+      "date": "2026-12-08T17:00:38.000Z",
+      "simple_summary": "Three men were charged with stealing computer chips from Nvidia and selling them to a company called Megaspeed. This breaks laws about what can be exported from the United States.",
+      "why_it_matters": "This is a criminal case. It doesn't affect you unless you buy computer chips, but it shows that valuable technology is worth stealing."
     },
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T17:00:00.000Z",
+      "simple_summary": "Google created a new AI tool called Nano Banana 3 that can edit photos better than before. It can break pictures into separate layers and make changes like a professional photo editor does.",
+      "why_it_matters": "This matters mostly to people who edit photos professionally. For casual photo editing, your current tools probably work fine."
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T16:00:00.000Z",
+      "simple_summary": "A company called Nothing made earbuds that can record notes and use AI to help you manage tasks. They cost $199.",
+      "why_it_matters": "If you already wear earbuds, this could be a way to capture notes without taking out your phone, but regular earbuds and a notebook work just fine too."
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T16:00:00.000Z",
+      "simple_summary": "A new AI service called SuperNori can help families by planning meals, ordering groceries, making phone calls, and organizing documents. It acts like a helpful household assistant.",
+      "why_it_matters": "If you struggle to keep track of household tasks and meal planning, this could save you time, though you'd need to feel comfortable using this type of service."
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T15:47:40.000Z",
+      "simple_summary": "High-ranking people at Nvidia found out about stolen computer chips being sold by reading a newspaper article. They didn't learn about it from their own company's security first.",
+      "why_it_matters": "This is mostly interesting as a news story. It suggests big companies sometimes don't know about their own problems until reporters find out."
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T15:41:08.000Z",
+      "simple_summary": "Roblox, a game platform, is now letting American players use an AI tool called Build to create their own games more easily. Over a million people have already used it to make games.",
+      "why_it_matters": "If you have grandchildren interested in making games, this tool is becoming more available and might help them create without needing to learn coding first."
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T15:01:22.000Z",
+      "simple_summary": "The New York Times sued SpaceX and its AI chatbot company for using the newspaper's articles to train their AI without permission. They've filed similar lawsuits against other AI companies too.",
+      "why_it_matters": "This is a legal case about whether news organizations should be paid when their work trains AI. This might eventually affect what AI companies can do, but you don't need to do anything now."
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch",
+      "date": "2026-12-08T14:00:00.000Z",
+      "simple_summary": "A new food delivery app called Bites raised $6 million. It was started by someone who co-founded Grubhub and uses AI to connect restaurants directly to customers instead of going through Uber Eats or DoorDash.",
+      "why_it_matters": "If you order food delivery, you might eventually see another option, but it's not available yet and other services still work fine."
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
       "source": "The Verge",
-      "date": "2026-12-07T18:26:12.000Z",
-      "simple_summary": "Several big tech companies including Nvidia, Microsoft, and OpenAI agreed to work together so their AI helpers can share information and skills with each other. Think of it like different stores using the same payment system so customers can shop anywhere.",
-      "why_it_matters": "Eventually this could make AI tools work better and be easier to use, though this mainly benefits tech companies and engineers working on AI right now."
+      "date": "2026-12-08T13:35:49.000Z",
+      "simple_summary": "The Verge magazine is publishing a year-in-review for 2026 looking back at technology changes and trends that happened. They note it's been hard to keep track of all the AI breakthroughs and problems.",
+      "why_it_matters": "This is just a preview of upcoming articles. There's nothing you need to do unless you want to read their year-end review when it comes out."
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch",
-      "date": "2026-12-07T15:47:33.000Z",
-      "simple_summary": "OpenAI is trying to dismiss lawsuits related to a school shooting. A judge said that conversations from ChatGPT cannot be kept secret during this case.",
-      "why_it_matters": "This is a legal matter that does not directly affect most people's daily use of AI tools."
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch",
-      "date": "2026-12-07T14:09:15.000Z",
-      "simple_summary": "Tesla and SpaceX decided not to merge into one company because they could not agree on what each company was worth.",
-      "why_it_matters": "This mostly matters to investors and people who own stock in these companies. There is nothing you need to do about this."
-    },
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch",
-      "date": "2026-12-07T14:00:00.000Z",
-      "simple_summary": "A company called Cohere improved its software that turns spoken words into written text. They also made a smaller version that works on basic computers.",
-      "why_it_matters": "This matters mostly to engineers and businesses building their own AI tools. Regular people will not notice much change."
-    },
-    {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "source": "TechCrunch",
-      "date": "2026-12-07T13:00:00.000Z",
-      "simple_summary": "A cybersecurity company called QIZ Security raised 19 million dollars to build better encryption, which scrambles your data so hackers cannot read it.",
-      "why_it_matters": "This is mostly important to investors. Better encryption tools will eventually help protect everyone's information, but this is still development work."
-    },
-    {
-      "title": "Welcome to the age of AI paranoia",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
       "source": "The Verge",
-      "date": "2026-12-07T12:30:00.000Z",
-      "simple_summary": "Hollywood is using more AI in entertainment, but many studios hide when they use it. This secrecy is making people worried that AI is being used even when it is not.",
-      "why_it_matters": "If you watch movies or TV shows, you may wonder if AI was used to create them. It would help if studios were honest about this instead of keeping it secret."
-    },
-    {
-      "title": "Anthropic boss backs global AI pause if China included",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qNGZxR2lSLWoxMWZjUWJOLXFaR2xTSloxMy1SblVyQk8zemlJMldybUlFaGpOTnc4UUdya0RMNjY4ZG55eFAtRTFTd3ZtcGFRNWxLdVdtVW1JanBEUWYwRUxWUXdOUHVwdkl0NGNlR2JXZk85bGttbTJ5Zw?oc=5",
-      "source": "Tech Xplore",
-      "date": "2026-12-07T09:40:01.000Z",
-      "simple_summary": "A leader from a company called Anthropic said the world should pause all major AI development, but only if China also agrees to pause theirs. This headline is incomplete so the full details are unclear.",
-      "why_it_matters": "This is a discussion among tech experts and world leaders. What it means for ordinary people depends on decisions made by governments and companies."
-    },
-    {
-      "title": "Defining The AI Grand Convergence Of Recursive Self-Improvement, Intelligence Explosion, And Singularity",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeFRiMDQzODZGWm56MjdhM2pxdDhtbkpmQmNKZVdpMXlSUDFXdVIzRm9WWUswS202UVdhTGlzQWxhdk0tOWEwNGdzVGZSa01SdzRla3VIX0FKOGs5YnlJN3pZc2xlRmM2cHBRYnFTYW5tOGcxSVVaZVBSMVlZNHAzYlVTa1lNOTV1UmFJMmhuaHFwSEczUFFtZzRPNXhPMXVWcmNKY2lwTjVlZURLLXNuTlFGeTlzaldLeVV0Mm9BQi1ia3lRRy1JS2RlekRfWVdqejJzRVQydXJTanA3ZzYxamxpWlNoS0xWV3c?oc=5",
-      "source": "Forbes",
-      "date": "2026-12-07T08:15:00.000Z",
-      "simple_summary": "An article discusses ideas about AI becoming incredibly powerful through a process of self-improvement and what might happen then. This headline does not give enough information to explain the actual story.",
-      "why_it_matters": "This is mostly theory and discussion among AI researchers. There is nothing specific you need to know or do based on this headline alone."
-    },
-    {
-      "title": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEdqbGdZT2gwZE50QWxOS3JJaWh4MXFuODZpWkstWFQ3aVVxSnRLMmRIb1ZfN1FmTW50ZnhINFE5YWNTRUEwQnJscXZzMFpoazhVMWNEcjNwZnJIcFBwUExLMnVnZFdQUTNZc2wtSEZxMTVWTlhuamUzMlNVSUxqS1pRQ3F1c0Y1cW5EblJkRnpYc2FJQ1U0WXhrdXpOcGFSZ1A2eFlMSWhGVkpWR3YtTw?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-07T04:27:00.000Z",
-      "simple_summary": "Nvidia's leader Jensen Huang may face more questions about a scandal that is becoming more serious. The headline does not explain what the scandal is about.",
-      "why_it_matters": "This is a legal or business problem for Nvidia leaders. It may affect Nvidia's reputation but does not change how their products work for ordinary users."
+      "date": "2026-12-08T11:35:34.000Z",
+      "simple_summary": "The New York Times sued SpaceX in federal court for using the newspaper's articles to train their AI chatbot called Grok without permission. The lawsuit says Grok copies or closely repeats news articles.",
+      "why_it_matters": "This is a legal case about whether companies can use newspaper articles to teach AI. The outcome might eventually matter to how AI works, but for now it's a court decision being fought out."
     }
   ]
 }
