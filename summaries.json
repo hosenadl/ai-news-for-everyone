@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-10T03:10:44.122Z",
+  "generated_at": "2026-12-10T22:53:26.353Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch",
-      "date": "2026-12-10T00:38:14.000Z",
-      "simple_summary": "Nvidia, a big computer chip company, admitted in official paperwork that it has serious business problems. These include trouble selling to China and issues with something called neocloud.",
-      "why_it_matters": "This mostly matters to investors and people who own Nvidia stock. For small business owners, there's nothing you need to do right now, though if Nvidia struggles it could eventually affect tech prices."
+      "date": "2026-12-10T21:20:03.000Z",
+      "simple_summary": "Nvidia's CEO is talking to Congress about preventing customers from illegally reselling the company's computer chips to countries where they're not supposed to go.",
+      "why_it_matters": "This mostly matters to investors and politicians. There's nothing you need to do."
     },
     {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "date": "2026-12-10T21:14:59.000Z",
+      "simple_summary": "A long-time Google engineer quit his job publicly because he thinks Google is moving too fast with AI and broke its promise not to help build AI for weapons.",
+      "why_it_matters": "This matters for understanding which companies take safety seriously, but it doesn't directly change what AI tools you can use."
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "source": "The Verge",
-      "date": "2026-12-09T23:19:04.000Z",
-      "simple_summary": "ChatGPT added new safety guards to stop people from using it to plan or talk about hurting others. When someone shows this pattern, the system warns them, stops the chat, or pauses their account.",
-      "why_it_matters": "This mainly protects society from misuse. If you use ChatGPT normally, you won't notice anything different."
+      "date": "2026-12-10T19:29:32.000Z",
+      "simple_summary": "Google added new AI features that can listen to spoken words and turn them into written text very accurately. You can also teach it special words unique to your business.",
+      "why_it_matters": "This could help small business owners save time turning meeting recordings or customer calls into written notes."
     },
     {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "source": "TechCrunch",
-      "date": "2026-12-09T22:26:39.000Z",
-      "simple_summary": "A new company called Foil is trying to help businesses tell the difference between helpful computer programs (good bots) and harmful ones (bad bots) that act on the internet.",
-      "why_it_matters": "This matters mostly to larger tech companies right now. Small business owners don't need to pay attention yet."
+      "date": "2026-12-10T18:49:39.000Z",
+      "simple_summary": "Google's web browser now lets you save shortcuts for things you do with AI, so you don't have to repeat the same instructions over and over.",
+      "why_it_matters": "If you use Google's AI helper regularly in your browser, this saves you time by remembering your preferred settings and instructions."
     },
     {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch",
-      "date": "2026-12-09T22:19:32.000Z",
-      "simple_summary": "A young startup called Valkai that uses AI to discover new medicines just received a large investment. Big investment firms now believe the company is worth 1.5 billion dollars.",
-      "why_it_matters": "This mostly matters to investors and people in the medical field. For regular people, there's nothing immediate to do, though better medicines from AI could help you eventually."
-    },
-    {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch",
-      "date": "2026-12-09T21:48:56.000Z",
-      "simple_summary": "Nvidia's CEO Jensen Huang cut his pay to just one dollar per year. He gave up his regular salary, probably as a show of confidence in the company during tough times.",
-      "why_it_matters": "This mostly signals something to investors about the company's confidence. It doesn't affect small business owners or regular customers."
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch",
-      "date": "2026-12-09T21:17:22.000Z",
-      "simple_summary": "A new research company called World Mechanics received 30 million dollars to study how AI brains work inside robots. They want to understand how these AI systems learn about the physical world.",
-      "why_it_matters": "This is technical research that matters mostly to engineers and scientists. You don't need to do anything about it."
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch",
-      "date": "2026-12-09T20:53:13.000Z",
-      "simple_summary": "A Republican senator introduced a bill to slow down or stop the building of new data centers (huge buildings full of computers). Voters in his district have complained about data centers for a while.",
-      "why_it_matters": "If this bill passes, it could affect where AI companies can build their computer farms, which might eventually change how much AI costs. For now, it's just a proposal being discussed."
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "source": "TechCrunch",
-      "date": "2026-12-09T20:04:30.000Z",
-      "simple_summary": "New research suggests that AI is not saving companies as much money as people once hoped. The cost savings that made companies eager to spend on AI infrastructure are becoming smaller.",
-      "why_it_matters": "This matters mostly to investors and big companies deciding whether to spend billions on AI. Small business owners don't need to change anything."
-    },
-    {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "source": "TechCrunch",
-      "date": "2026-12-09T19:00:00.000Z",
-      "simple_summary": "Claude, an AI chatbot made by Anthropic, added a new page where coworkers can find and share work files or notes that they created together.",
-      "why_it_matters": "If your business already uses Claude, this could make teamwork slightly easier. Otherwise, there's nothing you need to do."
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "title": "Cryptography for normies",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
       "source": "The Verge",
-      "date": "2026-12-09T18:20:18.000Z",
-      "simple_summary": "A disagreement happened on X between the head of Cloudflare and people interested in Bitcoin over whether Bitcoin has security problems. It turned into a public argument on social media.",
-      "why_it_matters": "This is mostly an argument between tech experts and crypto fans. It doesn't affect your daily life or small business."
+      "date": "2026-12-10T17:37:01.000Z",
+      "simple_summary": "The government warned that AI might be able to break some of the secret codes that protect information on the internet, though details are still unclear.",
+      "why_it_matters": "This is a serious long-term concern for everyone's online security, but there's nothing specific you need to do right now."
     },
     {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "source": "TechCrunch",
-      "date": "2026-12-09T17:50:19.000Z",
-      "simple_summary": "Google and Meta both are putting their AI helpers into popular places like messaging apps instead of making people download new separate apps. This makes their AI assistants easier for more people to use.",
-      "why_it_matters": "If you use Messenger or Google's products, you'll start seeing these AI tools show up. You don't have to use them if you don't want to."
+      "date": "2026-12-10T16:39:55.000Z",
+      "simple_summary": "An AI assistant can now work inside Google's text messaging app without needing you to download anything new.",
+      "why_it_matters": "If you text a lot, you can now use AI help without leaving your regular messaging app."
     },
     {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
       "source": "TechCrunch",
-      "date": "2026-12-09T17:47:47.000Z",
-      "simple_summary": "ChatGPT became the most downloaded free app on iPhones in America again. More people are downloading it than other popular apps like TikTok and Instagram.",
-      "why_it_matters": "This shows ChatGPT is growing in popularity. If you're curious about AI, it's one of the easiest places to try it out for free."
+      "date": "2026-12-10T16:00:00.000Z",
+      "simple_summary": "An AI tool called Muse now connects to many popular business software systems like Adobe, HubSpot, and Shopify so they can all work together better.",
+      "why_it_matters": "If your small business uses these software tools, this could make your work easier by letting them share information and automate tasks."
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "date": "2026-12-10T15:20:13.000Z",
+      "simple_summary": "A new AI-powered email app is being created to organize your inbox, remove clutter, and help you write replies that sound like you.",
+      "why_it_matters": "This could save someone spending hours sorting through email, though it's a new product that may take time to prove it really works."
+    },
+    {
+      "title": "How Maryland wants schools to change AI use for your kids",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOE1oYXZ1Vm1BMDJPSXpkbEN5T1FTSTE1VVZDZFhFMFBUX1E2WTYzZHZvQ0FXSGFfNG5JUHhHelctNUhIanY2djZvaDhfWE9GcnRpTDBxeTZmdFFVTTBxcmpFZnVuTVA3ZGdEUTlEalRnQVVyTWxFM3NpT19lWmkxSEE5LVpjRlhVa1lnRXJxeVZzSTZnVGVJeXlBSGhpRFJqUm1Mb0Jad0pPOVpvV1d1bDQ4RUNkbWV2SWZCX3pPbHdvN29GSkpta2Q2aXNRU2NidloyXzFYdXBtNjk2OVNz?oc=5",
+      "source": "USA Today",
+      "date": "2026-12-10T15:16:00.000Z",
+      "simple_summary": "Maryland is thinking about new rules for how schools should use AI with students.",
+      "why_it_matters": "If you have grandchildren or know about local schools, this affects what AI tools kids will use in the classroom."
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "source": "The Verge",
+      "date": "2026-12-10T15:00:00.000Z",
+      "simple_summary": "A Harvard law professor explains how he created an unusual company structure for Anthropic, an AI company, that makes certain safety decisions harder to override.",
+      "why_it_matters": "This mostly matters to business lawyers and investors interested in how AI companies are organized. There's nothing you need to do."
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "date": "2026-12-10T14:58:02.000Z",
+      "simple_summary": "A company building a data center for AI work has paused its project because computer chip maker Nvidia is cutting costs and may not have enough supply.",
+      "why_it_matters": "This mostly matters to investors and tech companies. It doesn't affect regular people's everyday use of AI."
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge",
+      "date": "2026-12-10T14:00:00.000Z",
+      "simple_summary": "A reporter tried out Google's new eyeglasses that show information and let you talk to AI while wearing them. The AI gave her suggestions about nearby coffee shops.",
+      "why_it_matters": "These are experimental glasses still being tested. If they become popular and affordable, they could change how people get information while out and about, but that's still years away."
     }
   ]
 }
