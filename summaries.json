@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-10T22:53:26.353Z",
+  "generated_at": "2026-12-11T15:13:37.376Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge",
+      "date": "2026-12-11T15:00:00.000Z",
+      "simple_summary": "A company called Light Phone has been slowly adding features to their simple phones. For years, customers kept asking for one more thing before they would buy, and Light kept listening and adding those features.",
+      "why_it_matters": "This doesn't affect most people right now. It's mostly interesting to people who specifically want phones with very few features."
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge",
+      "date": "2026-12-11T13:00:00.000Z",
+      "simple_summary": "Meta created a small cute device called Muse Charm, but a reviewer tested it for a week and couldn't figure out who would actually want to use it.",
+      "why_it_matters": "This mostly matters to investors and tech enthusiasts. Unless you're interested in trying new gadgets from Meta, there's nothing you need to do."
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge",
+      "date": "2026-12-11T13:00:00.000Z",
+      "simple_summary": "Senator Elizabeth Warren is planning to use her new position on the Senate Banking Committee to create stricter rules for AI companies. She says companies and their leaders should face prison time if their AI systems cause harm.",
+      "why_it_matters": "This could matter to you eventually if new laws change how AI companies operate, but no changes have happened yet."
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge",
+      "date": "2026-12-11T09:07:13.000Z",
+      "simple_summary": "Chamberlain, the company that makes garage door openers, tried to claim ownership of customer data to train AI systems. After people complained, the company changed its mind and said it doesn't own your data.",
+      "why_it_matters": "If you own a Chamberlain or Liftmaster garage door opener, your data won't be used to train AI without your permission."
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "date": "2026-12-11T07:41:20.000Z",
+      "simple_summary": "An AI program called Instinct is creating its own app to use instead of WhatsApp, since WhatsApp is removing certain AI tools from its platform.",
+      "why_it_matters": "This mostly matters to people who use AI agents on their phones. Most small business owners don't need to pay attention to this."
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "date": "2026-12-11T00:55:42.000Z",
+      "simple_summary": "Nvidia's stock price rose when the CEO gave a speech, but the gains disappeared after a few weeks.",
+      "why_it_matters": "This mostly matters to investors who own Nvidia stock. There's nothing you need to do."
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "date": "2026-12-10T21:59:56.000Z",
+      "simple_summary": "Apple updated its HomeView smart display so you can now talk to AI assistants like ChatGPT and Claude through it.",
+      "why_it_matters": "If you own an Apple HomeView display, you can now use popular AI chatbots directly on that device without switching to your phone."
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "date": "2026-12-10T21:28:16.000Z",
+      "simple_summary": "Nvidia CEO Jensen Huang told Congress that his company will keep ownership of its computer systems instead of selling them outright. This is meant to stop stolen chips from going to countries where they shouldn't go.",
+      "why_it_matters": "This is mostly a political and business story. It doesn't affect everyday people or small business owners."
+    },
     {
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch",
       "date": "2026-12-10T21:20:03.000Z",
-      "simple_summary": "Nvidia's CEO is talking to Congress about preventing customers from illegally reselling the company's computer chips to countries where they're not supposed to go.",
-      "why_it_matters": "This mostly matters to investors and politicians. There's nothing you need to do."
+      "simple_summary": "Nvidia CEO Jensen Huang went before Congress again to explain his plan to prevent their computer chips from being illegally diverted to other countries.",
+      "why_it_matters": "This is mainly important to investors and policy makers. There's nothing you need to do about this."
     },
     {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "source": "TechCrunch",
       "date": "2026-12-10T21:14:59.000Z",
-      "simple_summary": "A long-time Google engineer quit his job publicly because he thinks Google is moving too fast with AI and broke its promise not to help build AI for weapons.",
-      "why_it_matters": "This matters for understanding which companies take safety seriously, but it doesn't directly change what AI tools you can use."
+      "simple_summary": "An engineer at Google quit his job after 14 years because he disagreed with how fast Google is developing AI and because the company changed its rules about not building AI for weapons.",
+      "why_it_matters": "This shows some people inside big tech companies worry about the speed and direction of AI development, but it doesn't directly affect your daily life."
     },
     {
       "title": "Google’s new Gemini transcription models are built right into the app",
       "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "source": "The Verge",
       "date": "2026-12-10T19:29:32.000Z",
-      "simple_summary": "Google added new AI features that can listen to spoken words and turn them into written text very accurately. You can also teach it special words unique to your business.",
-      "why_it_matters": "This could help small business owners save time turning meeting recordings or customer calls into written notes."
+      "simple_summary": "Google created new AI models that can convert spoken words to written text more accurately than before, and they put these tools right into the Gemini app.",
+      "why_it_matters": "If you use Google Gemini, you can now have it transcribe voice recordings to text with better accuracy and can teach it special words you use often."
     },
     {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "source": "TechCrunch",
       "date": "2026-12-10T18:49:39.000Z",
-      "simple_summary": "Google's web browser now lets you save shortcuts for things you do with AI, so you don't have to repeat the same instructions over and over.",
-      "why_it_matters": "If you use Google's AI helper regularly in your browser, this saves you time by remembering your preferred settings and instructions."
-    },
-    {
-      "title": "Cryptography for normies",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge",
-      "date": "2026-12-10T17:37:01.000Z",
-      "simple_summary": "The government warned that AI might be able to break some of the secret codes that protect information on the internet, though details are still unclear.",
-      "why_it_matters": "This is a serious long-term concern for everyone's online security, but there's nothing specific you need to do right now."
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T16:39:55.000Z",
-      "simple_summary": "An AI assistant can now work inside Google's text messaging app without needing you to download anything new.",
-      "why_it_matters": "If you text a lot, you can now use AI help without leaving your regular messaging app."
-    },
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T16:00:00.000Z",
-      "simple_summary": "An AI tool called Muse now connects to many popular business software systems like Adobe, HubSpot, and Shopify so they can all work together better.",
-      "why_it_matters": "If your small business uses these software tools, this could make your work easier by letting them share information and automate tasks."
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T15:20:13.000Z",
-      "simple_summary": "A new AI-powered email app is being created to organize your inbox, remove clutter, and help you write replies that sound like you.",
-      "why_it_matters": "This could save someone spending hours sorting through email, though it's a new product that may take time to prove it really works."
-    },
-    {
-      "title": "How Maryland wants schools to change AI use for your kids",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOE1oYXZ1Vm1BMDJPSXpkbEN5T1FTSTE1VVZDZFhFMFBUX1E2WTYzZHZvQ0FXSGFfNG5JUHhHelctNUhIanY2djZvaDhfWE9GcnRpTDBxeTZmdFFVTTBxcmpFZnVuTVA3ZGdEUTlEalRnQVVyTWxFM3NpT19lWmkxSEE5LVpjRlhVa1lnRXJxeVZzSTZnVGVJeXlBSGhpRFJqUm1Mb0Jad0pPOVpvV1d1bDQ4RUNkbWV2SWZCX3pPbHdvN29GSkpta2Q2aXNRU2NidloyXzFYdXBtNjk2OVNz?oc=5",
-      "source": "USA Today",
-      "date": "2026-12-10T15:16:00.000Z",
-      "simple_summary": "Maryland is thinking about new rules for how schools should use AI with students.",
-      "why_it_matters": "If you have grandchildren or know about local schools, this affects what AI tools kids will use in the classroom."
-    },
-    {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge",
-      "date": "2026-12-10T15:00:00.000Z",
-      "simple_summary": "A Harvard law professor explains how he created an unusual company structure for Anthropic, an AI company, that makes certain safety decisions harder to override.",
-      "why_it_matters": "This mostly matters to business lawyers and investors interested in how AI companies are organized. There's nothing you need to do."
-    },
-    {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T14:58:02.000Z",
-      "simple_summary": "A company building a data center for AI work has paused its project because computer chip maker Nvidia is cutting costs and may not have enough supply.",
-      "why_it_matters": "This mostly matters to investors and tech companies. It doesn't affect regular people's everyday use of AI."
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "source": "The Verge",
-      "date": "2026-12-10T14:00:00.000Z",
-      "simple_summary": "A reporter tried out Google's new eyeglasses that show information and let you talk to AI while wearing them. The AI gave her suggestions about nearby coffee shops.",
-      "why_it_matters": "These are experimental glasses still being tested. If they become popular and affordable, they could change how people get information while out and about, but that's still years away."
+      "simple_summary": "Google added a new feature to Chrome so that Gemini can automatically save and reuse AI skills and instructions you give it.",
+      "why_it_matters": "If you use Google Chrome and Gemini, you can set up AI instructions once and have Chrome apply them automatically without having to repeat yourself."
     }
   ]
 }
