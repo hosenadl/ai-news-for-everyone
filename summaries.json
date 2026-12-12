@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-11T15:13:37.376Z",
+  "generated_at": "2026-12-12T09:39:02.124Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch",
+      "date": "2026-12-12T00:11:21.000Z",
+      "simple_summary": "A new company called Hyprlabs is building a robot that can change its shape to deliver packages and aims to deliver items without charging customers delivery fees.",
+      "why_it_matters": "This is very early stage and mostly relevant to investors. For now, there's nothing you need to do or expect to see in your area."
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge",
+      "date": "2026-12-11T23:13:05.000Z",
+      "simple_summary": "Google created a tool that can detect whether images or videos were made or changed by artificial intelligence by looking for hidden markers that AI programs leave behind.",
+      "why_it_matters": "This matters if you need to know whether pictures online are real or AI-made. It helps protect people from fake images and misleading content."
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "date": "2026-12-11T20:57:05.000Z",
+      "simple_summary": "SpaceX is building a 64-foot-tall wall around one of its computer buildings because neighbors have complained about noise from the facility.",
+      "why_it_matters": "This mostly matters to people who live near SpaceX facilities. It doesn't affect most small business owners or retirees."
+    },
+    {
+      "title": "Palantir Partners With Thinking Machines Lab to Promote Open-Weight Models",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdEpPYmRNQ0M5b09vcXFKZWJPbXBDM21jRVJYS1hPYTgwYTNVNktsby1zajBDYlJPNjRZYVFnb09SNGdSakJFaFlabHpyWU9GY09scnhOSTNLWVg2NExtQWVGVWlWZzZJY0U1TUlyVzNPejdxa1dwamU1RVhlMFdNelowZzVGWTRqZjEyQnhsNUVodWhpTk5DLWNPQmRzd2dzNjJoa01lUTdpV1p5aUJOdGJhd3ptYmhHbEZJNXdyZ1BDNERFbUtzeS1LVVY?oc=5",
+      "source": "PYMNTS.com",
+      "date": "2026-12-11T19:22:18.000Z",
+      "simple_summary": "A company called Palantir is working with another organization on AI models that are open to the public instead of kept secret.",
+      "why_it_matters": "This matters mostly to tech companies and engineers. It doesn't require any action from ordinary people or small business owners."
+    },
+    {
+      "title": "Can cryptography keep pace with AI?",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnNWk4bU41TklVVmpveG9TTGNjRWdYVlNOUWd6SDFWbmZrV1hoUlRIU2drREctMGppWlBRSVF2WVFKbWZ6OVduTkhOazlJNDhGakt5T1l6OWhYZGIxMHF3a0dwMGdROVR5RnE1S2pn?oc=5",
+      "source": "Tech Xplore",
+      "date": "2026-12-11T19:20:53.000Z",
+      "simple_summary": "This headline asks whether the codes that protect secrets online can stay safe as artificial intelligence becomes more powerful.",
+      "why_it_matters": "This matters for data security experts and large companies. For small businesses and individuals, focus on strong passwords and regular backups instead."
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "date": "2026-12-11T19:00:00.000Z",
+      "simple_summary": "OpenAI released a new artificial intelligence called GPT-6.3 Astra that can now understand videos and audio directly without having to convert them to text or pictures first.",
+      "why_it_matters": "This makes AI tools faster and more capable at understanding what's in videos and recordings. It could make customer service tools and security cameras smarter."
+    },
+    {
+      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE0yd0VqdmFZb19VczhGcWJFdG9ycEVFR0c0Qm51amZKRzlRdzRRQ2FLWGhYbTF3SXplTUw5dlFneEZPWEZHOG1vNlJXNmZCNEZ5b2ZHSEZKeDg2WlFXMjRrQW9TYS1VVWVFTnN1MXFaUW1Rcnc2TjJlM25UalN4YXBwM1V1RHVxcFBuekFVNklYZnM4?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T18:20:01.000Z",
+      "simple_summary": "An article discusses which Elon Musk company would be a better stock investment by the year 2027.",
+      "why_it_matters": "This is an investment opinion piece. It doesn't affect your daily life or small business unless you're actively picking stocks."
+    },
+    {
+      "title": "Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBsSVN3V0s2WE5lM2d5ZUNWNFAybkRQb2dmZDg5NHVjV3NPWVBKZkRPRXdmTTRlSTNkclVOOUNuanNZUU5uY2t4dlF0Rnl2X2FoZHFtaXpfN0tjdkhRNklUeUpma0I4c25sWUhVSjdrNHFvSDJhVnltQmpOT28wazZkSW1Xbk1rRmFha1ZLX0tNRGkyU3IwRndPU0RIQThZTkRQVEZlcGZEcnZFdUFtUTBEQkg?oc=5",
+      "source": "NBC News",
+      "date": "2026-12-11T18:00:00.000Z",
+      "simple_summary": "China's artificial intelligence companies are labeling their products as 'Made in China' because American government restrictions are blocking some of their sales.",
+      "why_it_matters": "This mostly matters to investors and people tracking international business. For small businesses here, there's no immediate impact."
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch",
+      "date": "2026-12-11T16:10:27.000Z",
+      "simple_summary": "A startup company created a new type of cooling machine that uses 10% less electricity than traditional coolers while removing heat from large computer data centers.",
+      "why_it_matters": "This matters mostly to companies with large computer operations. Regular small businesses won't notice a difference."
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-11T16:05:06.000Z",
+      "simple_summary": "U.S. government leaders are thinking about bringing more artificial intelligence development under government control, but security rules about background checks could prevent some talented AI researchers from working on these projects.",
+      "why_it_matters": "This is mostly a government and policy issue. It won't directly affect small business owners or retirees."
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch",
+      "date": "2026-12-11T15:59:27.000Z",
+      "simple_summary": "Jensen Huang, the leader of a major computer chip company, faced tough questioning from Congress about issues with his company.",
+      "why_it_matters": "This is news for investors and tech industry watchers. It doesn't change anything for everyday people or small businesses."
+    },
     {
       "title": "The minimalist phones are starting to figure it out",
       "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
       "source": "The Verge",
       "date": "2026-12-11T15:00:00.000Z",
-      "simple_summary": "A company called Light Phone has been slowly adding features to their simple phones. For years, customers kept asking for one more thing before they would buy, and Light kept listening and adding those features.",
-      "why_it_matters": "This doesn't affect most people right now. It's mostly interesting to people who specifically want phones with very few features."
-    },
-    {
-      "title": "Meta’s Muse Charm is a little too cute",
-      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge",
-      "date": "2026-12-11T13:00:00.000Z",
-      "simple_summary": "Meta created a small cute device called Muse Charm, but a reviewer tested it for a week and couldn't figure out who would actually want to use it.",
-      "why_it_matters": "This mostly matters to investors and tech enthusiasts. Unless you're interested in trying new gadgets from Meta, there's nothing you need to do."
-    },
-    {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge",
-      "date": "2026-12-11T13:00:00.000Z",
-      "simple_summary": "Senator Elizabeth Warren is planning to use her new position on the Senate Banking Committee to create stricter rules for AI companies. She says companies and their leaders should face prison time if their AI systems cause harm.",
-      "why_it_matters": "This could matter to you eventually if new laws change how AI companies operate, but no changes have happened yet."
-    },
-    {
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge",
-      "date": "2026-12-11T09:07:13.000Z",
-      "simple_summary": "Chamberlain, the company that makes garage door openers, tried to claim ownership of customer data to train AI systems. After people complained, the company changed its mind and said it doesn't own your data.",
-      "why_it_matters": "If you own a Chamberlain or Liftmaster garage door opener, your data won't be used to train AI without your permission."
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "date": "2026-12-11T07:41:20.000Z",
-      "simple_summary": "An AI program called Instinct is creating its own app to use instead of WhatsApp, since WhatsApp is removing certain AI tools from its platform.",
-      "why_it_matters": "This mostly matters to people who use AI agents on their phones. Most small business owners don't need to pay attention to this."
-    },
-    {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch",
-      "date": "2026-12-11T00:55:42.000Z",
-      "simple_summary": "Nvidia's stock price rose when the CEO gave a speech, but the gains disappeared after a few weeks.",
-      "why_it_matters": "This mostly matters to investors who own Nvidia stock. There's nothing you need to do."
-    },
-    {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "date": "2026-12-10T21:59:56.000Z",
-      "simple_summary": "Apple updated its HomeView smart display so you can now talk to AI assistants like ChatGPT and Claude through it.",
-      "why_it_matters": "If you own an Apple HomeView display, you can now use popular AI chatbots directly on that device without switching to your phone."
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "date": "2026-12-10T21:28:16.000Z",
-      "simple_summary": "Nvidia CEO Jensen Huang told Congress that his company will keep ownership of its computer systems instead of selling them outright. This is meant to stop stolen chips from going to countries where they shouldn't go.",
-      "why_it_matters": "This is mostly a political and business story. It doesn't affect everyday people or small business owners."
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T21:20:03.000Z",
-      "simple_summary": "Nvidia CEO Jensen Huang went before Congress again to explain his plan to prevent their computer chips from being illegally diverted to other countries.",
-      "why_it_matters": "This is mainly important to investors and policy makers. There's nothing you need to do about this."
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T21:14:59.000Z",
-      "simple_summary": "An engineer at Google quit his job after 14 years because he disagreed with how fast Google is developing AI and because the company changed its rules about not building AI for weapons.",
-      "why_it_matters": "This shows some people inside big tech companies worry about the speed and direction of AI development, but it doesn't directly affect your daily life."
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "date": "2026-12-10T19:29:32.000Z",
-      "simple_summary": "Google created new AI models that can convert spoken words to written text more accurately than before, and they put these tools right into the Gemini app.",
-      "why_it_matters": "If you use Google Gemini, you can now have it transcribe voice recordings to text with better accuracy and can teach it special words you use often."
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch",
-      "date": "2026-12-10T18:49:39.000Z",
-      "simple_summary": "Google added a new feature to Chrome so that Gemini can automatically save and reuse AI skills and instructions you give it.",
-      "why_it_matters": "If you use Google Chrome and Gemini, you can set up AI instructions once and have Chrome apply them automatically without having to repeat yourself."
+      "simple_summary": "Companies making simple phones without many features are adding more capabilities because customers kept asking for certain functions.",
+      "why_it_matters": "If you prefer a simpler phone without lots of apps, you might eventually have more options that balance simplicity with the features you actually want."
     }
   ]
 }
