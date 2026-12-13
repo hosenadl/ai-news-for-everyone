@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-13T04:31:55.614Z",
+  "generated_at": "2026-12-13T21:44:46.296Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T19:33:17.000Z",
+      "simple_summary": "Anthropic asked nearly half a million people who use Claude AI what they think about it. The most common request was making sure AI stays safe and doesn't cause harm.",
+      "why_it_matters": "This shows that many people care about AI safety. It's a sign that companies are listening to what everyday users worry about."
+    },
+    {
+      "title": "The British-funded AI brain maximising Russian losses on the battlefield",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXg5cXZpNHEzRVhodVpsamFwWkFnT1JOZDVjUVVQSy12SFp3Zlh0azVrV015NFZLOEtnNnAtQWlFNVc4OEEzMTRuN1FjZ3lHMGNzS3FmSW5JR3FMLTVmazBuQktCWlB3Yy1hcW9tWld6SEtadUV2aU5uNkpHRXkyTW5zclhBVkgyYW94Y1VYUklMWUFZSGdCbnRUcTlEUk5ZZGZfMExRa3J4Y29B?oc=5",
+      "source": "The Times",
+      "date": "2026-12-13T18:45:47.000Z",
+      "simple_summary": "Britain is funding an AI system being used in Ukraine's military efforts against Russia. This AI helps figure out how well the military strategy is working.",
+      "why_it_matters": "This mostly matters to people following international news and military strategy. It doesn't affect your daily life or business."
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T16:00:00.000Z",
+      "simple_summary": "AI-generated videos with Viking themes and symbols are spreading online. These videos connect to far-right political groups.",
+      "why_it_matters": "Be cautious about videos that look strange or seem designed to push extreme political ideas. It's another reason to think before sharing content online."
+    },
+    {
+      "title": "When will AI start improving itself recursively?",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
+      "source": "The Economist",
+      "date": "2026-12-13T15:50:43.000Z",
+      "simple_summary": "This headline asks a technical question about whether AI could improve itself without human help in the future. We cannot tell you more from just the headline.",
+      "why_it_matters": "This is mostly a question for engineers and AI experts to debate. For now, AI systems still need human direction to work."
+    },
+    {
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+      "source": "CNBC",
+      "date": "2026-12-13T15:46:31.000Z",
+      "simple_summary": "The leader of a major AI company said that AI is unpredictable right now and industry leaders should take this problem seriously.",
+      "why_it_matters": "This is an honest warning that AI technology has limits and surprises. It suggests people should be careful about depending too much on AI for important decisions."
+    },
+    {
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWG5laXFmekdjSzduVFRkNXhpTmpXOFE1VlV4c2NLOHRaUXJsSEd3MWNIT2xXVTEtaGg2SWU1TkVJRmNwLUZqM1ZhU3ZRS3ZVMUpORm5hTzFmZVhXNlJtNUNscldxdFFxRFM4c2JYcmRxSmluSUxjdXdfVDQ3WlJ5OHB3OA?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-13T15:03:00.000Z",
+      "simple_summary": "AI-powered maps and hiking apps have given wrong directions to hikers, causing them to get lost in wilderness areas. Experts say people should check with real people before trusting AI directions in remote areas.",
+      "why_it_matters": "If you use AI or GPS for directions, especially outdoors or in unfamiliar places, ask someone local or call ahead rather than trusting an app completely."
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T15:00:00.000Z",
+      "simple_summary": "Scientists found that simple video games like Tetris can confuse AI programs that are trying to break into computer systems. The games act like roadblocks that distract the AI.",
+      "why_it_matters": "This is mostly interesting to computer security experts. The takeaway for you is that there are new ways to defend against AI-based attacks."
+    },
+    {
+      "title": "How AI deepfakes are being used against Arab women",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWcwQU42LUVnVWFzdTZ0bjJyUmhCZllINnpMMXBKUnVDZFlER3I4OGtXV1VQc205SDFrY1EzYmlyNW0yOXFBcDdyc3ExaVJqU1RzU3RKTS1GaExyc3Y4X3UzbUhkdlRFTzlLX1hpREl4SmNoOW4yTDg3d1BaVWxYcmJHaVpTTk9mMXlXa0pSYlhvX1BBVVFZ0gGcAUFVX3lxTE55VkY1bHAtSGJKUnJnSHdkUzJiTHlLLUtuSTlJY05hYXhiSldxd3FtVVAweEhUQ0tZb0xGbWkzR2RrcndJTWt2OFIxd0dsNHMxT3VUZ1NUWktET2ctVTlzc2pzTkE3NG9CV0hfRlpHQUVBMHd4T3pnakNHQzQ0V0RKVkZaLTN0WFNiWm1jNkhvSmpUQ3dKMFQ0UUduLQ?oc=5",
+      "source": "Al Jazeera",
+      "date": "2026-12-13T12:23:57.000Z",
+      "simple_summary": "Fake videos made by AI are being created to harm Arab women. These deepfakes spread lies and damage reputations.",
+      "why_it_matters": "Be suspicious of surprising or damaging videos of anyone you know. Ask for confirmation from trusted sources before believing what you see online."
+    },
+    {
+      "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11WDRpTVM1bGI1c200c3c3b1FxSm9KS1dXd1oyT3B3b3Y1bkFvWm05a0s0NXd3RlZTNHhSOTdIZ1RzRG1XVUU0czVlZTFVMXZ4YkItcG05UDRoUDBtMHo4dTJvNU0wbkJaVVF4MnVJdExZOGxTWUN4NXFWMkFlRnc?oc=5",
+      "source": "The New York Times",
+      "date": "2026-12-13T10:00:29.000Z",
+      "simple_summary": "Scammers are using AI to fool shoppers during the holiday season. They create fake stores, fake customer service, and fake messages to steal money.",
+      "why_it_matters": "Be extra careful when shopping online this season. Verify websites are real, never give payment info to unexpected messages, and check that stores have real phone numbers you can call."
+    },
+    {
+      "title": "Opinion | Can Artificial Intelligence Write Good Novels?",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0NZbGVmZlNZajRlTHpoR3NsUWpNUDhKajRWN1l1SXVuS3Y2aWVTSXItczNhLVZ4UmFuRkpwd2N3emI2T0d1YVNmSFA1WS1XSFlwS3Z5Z1k4NkVJbVVMMHR2UnZxZXl6ZHUyWUl2ZWc2dVF0MlQzaXNtazdBVW5fdVZNWEZ0a2FJeVE?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-13T01:55:19.000Z",
+      "simple_summary": "This is an opinion piece asking whether AI can write good novels. The headline alone does not tell us the author's answer.",
+      "why_it_matters": "This is a question for book lovers and writers. For most people, it doesn't matter yet whether AI writes novels. You can still read whatever you enjoy."
+    },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch",
       "date": "2026-12-12T20:50:56.000Z",
-      "simple_summary": "Google may have stopped working with a company called Mercor that helps label data for AI systems. The exact reasons are unclear.",
-      "why_it_matters": "This mostly matters to investors and tech workers. It doesn't affect what you use or how much you pay for services."
+      "simple_summary": "Google may have stopped working with a startup company called Mercor. Reports suggest this pause might be unrelated to concerns about Mercor's work in China.",
+      "why_it_matters": "This mostly matters to investors and technology companies. There's nothing you need to do."
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge",
       "date": "2026-12-12T19:13:02.000Z",
-      "simple_summary": "Scientists found that if you put simple video games in the way of an AI trying to hack into computer systems, the AI sometimes gets distracted and stops trying. It's like putting a candy bowl in front of a burglar.",
-      "why_it_matters": "This is early research that might help protect your computer systems in the future, though it's not something you need to worry about right now."
-    },
-    {
-      "title": "California’s Catholics huddle in the shadows of Silicon Valley to ponder pope’s AI manifesto",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRoSlBVQWp6VXlwd1N0Uy1udUJteG9ZbXkyZjJzMV9BbGhMaWlOTlJCdDRMdDc5M2F1T2dVcVJHcDk2RkVOQ0dlVTZWTVpnQUVfZkh5cVpTa3Nwblp5SFRzSmNlUWE1YW9zc2J5b0RQUTlqYVhPeUhxZ2hBaEo5S1J3d3FEZHJENjdIVXI5R2w3M0F4Vl9kZTh3RmJLckJzdDM1LXlGUlRNZXRkb1lJNTlLX2FldFVDZ1JfcFNTdzg3dDA?oc=5",
-      "source": "Los Angeles Times",
-      "date": "2026-12-12T18:18:00.000Z",
-      "simple_summary": "Catholic leaders in California are meeting to discuss what the Pope has said about AI and what it means for people and society.",
-      "why_it_matters": "This is about religious and moral questions rather than practical technology. It won't directly change how AI works or how you use it."
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "date": "2026-12-12T18:00:00.000Z",
-      "simple_summary": "Former employees from AI companies OpenAI and Anthropic are asking lawmakers to pass laws that would slow down how fast AI is being developed. They say their old employers were cutting corners on safety to move faster than competitors.",
-      "why_it_matters": "This matters if you care about whether AI companies are being careful about how they build their products. The outcome could affect what rules AI companies have to follow."
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "date": "2026-12-12T17:27:55.000Z",
-      "simple_summary": "OpenAI, the company that makes ChatGPT, made significantly less money than it expected in November.",
-      "why_it_matters": "This mostly matters to investors. It doesn't change how ChatGPT works or what you pay to use it."
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "date": "2026-12-12T17:24:57.000Z",
-      "simple_summary": "OpenAI says using ChatGPT uses very little electricity, but critics say the company isn't measuring or reporting the full environmental cost of their data centers properly.",
-      "why_it_matters": "This is about whether big AI companies are being honest about their environmental impact. It matters if you care about climate and energy use."
-    },
-    {
-      "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5",
-      "source": "Fortune",
-      "date": "2026-12-12T13:00:00.000Z",
-      "simple_summary": "This headline is too vague to explain confidently based on what's provided.",
-      "why_it_matters": "Without more details, it's hard to say what this means. It seems to involve cryptocurrency, AI, quantum computers, and government policy all together."
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge",
-      "date": "2026-12-12T12:00:00.000Z",
-      "simple_summary": "Movies made entirely by AI don't have the charm and creativity of movies made by people, even low-budget ones. They tend to look like sloppy copies of Hollywood films.",
-      "why_it_matters": "If you watch movies or care about entertainment, this tells you that AI-made films probably won't be as good as human-made ones for a while. It's just for entertainment interest though."
-    },
-    {
-      "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5",
-      "source": "Yahoo Finance",
-      "date": "2026-12-12T11:56:02.000Z",
-      "simple_summary": "An investor is recommending a cheap AI-related stock to buy, but the article doesn't give enough information to know what company it is.",
-      "why_it_matters": "This is investment advice only. You should never make stock decisions based on a headline alone, and you might want to talk to a financial advisor."
-    },
-    {
-      "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMEk5TTNZOENxTm9oWEF5OG03a29mNjVOX2lpU3IyVkNTQW5nNEJDWDV5WHd2OVNXV21Yc1ZsR3BhblFwdS1WaGFCQm9kcWtfYS04UzNjV216ZG9lWEUzTnhzWHdDRTVmYzBjTVVoVHplNXR4NGlsbk9abjR6d2FVNERscjB1T1g4c3UtNG8wNFEyRTExbTB5LVcxMDJBcktDSE40cXNPSEJEOTdCWEhvVmJFTzQxNlBITFlRajR3?oc=5",
-      "source": "The Washington Post",
-      "date": "2026-12-12T10:03:32.000Z",
-      "simple_summary": "Experts are warning parents and gift-buyers about AI-powered toys that will be sold during the holiday season, raising concerns about safety and privacy.",
-      "why_it_matters": "If you're buying toys for children this holiday, you should know that AI toys might have privacy or safety issues. Reading product details and reviews before buying is a good idea."
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch",
-      "date": "2026-12-12T00:11:21.000Z",
-      "simple_summary": "A former robot company leader is starting a new company that builds delivery robots that change shape to fit different packages. They want to deliver things without charging customers delivery fees.",
-      "why_it_matters": "This is a new business idea that probably won't affect you for many years, if ever. It's mostly interesting to investors and people in the delivery business."
-    },
-    {
-      "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5",
-      "source": "PBS",
-      "date": "2026-12-11T23:50:54.000Z",
-      "simple_summary": "Microsoft's president says that the safety of AI systems is falling behind how fast they are being built, and something needs to be done about it.",
-      "why_it_matters": "This suggests that AI companies may need to slow down and test their products more carefully. It supports the idea that there should be more safety rules for AI development."
+      "simple_summary": "In a test, researchers found that AI agents trying to break into computer systems got stuck when they had to play video games like Tetris to get past security. The games distracted the AI from its mission.",
+      "why_it_matters": "This is mostly interesting to computer security professionals. It shows there may be new ways to protect your business systems from AI attacks."
     }
   ]
 }
