@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-15T13:59:24.978Z",
+  "generated_at": "2026-12-16T08:37:42.759Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch",
-      "date": "2026-12-15T12:41:58.000Z",
-      "simple_summary": "A UK government agency told Meta that other companies must be allowed to offer AI helpers on WhatsApp. Meta had blocked a rival AI service called Instinct.",
-      "why_it_matters": "This mostly matters to investors and tech companies. For regular users, it might eventually mean more choices for AI services on WhatsApp, but no immediate changes affect you."
+      "date": "2026-12-16T03:42:00.000Z",
+      "simple_summary": "Meta is launching a new app called Muse in India on iPhones. This app is a replacement for a feature that was removed from WhatsApp.",
+      "why_it_matters": "This mostly matters to people in India who use iPhones and want that feature back. Most small business owners won't be affected."
     },
     {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "source": "TechCrunch",
-      "date": "2026-12-15T12:24:20.000Z",
-      "simple_summary": "Claude, an AI assistant, now lets you create small custom programs called widgets for your phone. These mini-apps work right on your device without needing approval from Apple or Google.",
-      "why_it_matters": "If you use Claude on your phone, you might find it more useful for quick tasks. For most people, this doesn't change much in daily life."
+      "date": "2026-12-15T23:48:41.000Z",
+      "simple_summary": "An insurance company called Allstate had a major computer system failure. They now say AI-powered hackers caused it, but they don't think it will cost them much money.",
+      "why_it_matters": "If you have insurance with Allstate, this helps explain why their system was down, but they're saying customers won't see big problems from it."
     },
     {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "source": "TechCrunch",
-      "date": "2026-12-15T12:00:00.000Z",
-      "simple_summary": "A company called Neuralwatt built software that lets computers do twice as much AI work using the same amount of electricity. It's like getting two cars' worth of travel from one tank of gas.",
-      "why_it_matters": "This mostly matters to tech companies and their investors. If it works, AI services might eventually become cheaper and more available to everyday users."
+      "date": "2026-12-15T23:35:00.000Z",
+      "simple_summary": "A company called Goodfire that checks whether AI systems are safe and working properly just received a large investment. They were hired by OpenAI to watch over their AI tools.",
+      "why_it_matters": "This mostly matters to investors. For ordinary people and small businesses, it just means someone is working to keep AI safer."
     },
     {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "title": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "date": "2026-12-15T21:45:14.000Z",
+      "simple_summary": "Google's AI assistant Gemini can now do repetitive computer tasks for free on Apple computers. It can read documents, fill out forms, and handle other boring jobs automatically.",
+      "why_it_matters": "If you have a Mac and use Gemini, you can now have it handle tedious tasks like pulling information from files or filling out online forms, which could save you time."
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
       "source": "TechCrunch",
-      "date": "2026-12-15T00:46:47.000Z",
-      "simple_summary": "Oracle, a large software company, says it has enough money planned through 2030 to invest heavily in AI technology. The company is confident about its AI plans despite doubts from some investors.",
-      "why_it_matters": "This matters mostly to investors and competitors. It doesn't affect small businesses or retirees right now."
+      "date": "2026-12-15T21:34:10.000Z",
+      "simple_summary": "Computer chip maker Nvidia released a new type of AI tool that anyone can use and modify. This is different from AI tools that companies keep secret and tightly controlled.",
+      "why_it_matters": "This mostly matters to engineers and tech companies. It doesn't directly change what regular people or small business owners can do."
     },
     {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch",
-      "date": "2026-12-14T20:41:52.000Z",
-      "simple_summary": "Perplexity, an AI search company, raised money at a valuation of 35 billion dollars. The company Nvidia participated in this funding round.",
-      "why_it_matters": "This mostly matters to investors. It shows money is flowing into AI search tools, but it doesn't change what you can use today."
+      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkZVS0NYY3ROZEZpNG1ydURtdFZWdTduZ0FQZE5JQ1czT3hHQVBxb3F5SHBiWWdOMkJ6R3ROSHY0WU5wdktkMUREaU96VWpmamFUWl9GdldxbjA2WVp3Q0FhWmtVSlZHelYxX0FrM25rVTJYTDVBNDhMdjJGX09VMjdySTJneWdUcU1YVVpYendKRVYxMjZuYi1NcFRsUlI5VG1NYmhScWRZM21wZTdB?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "date": "2026-12-15T21:12:00.000Z",
+      "simple_summary": "President Trump said he would talk about AI safety rules but doesn't want one global set of rules that everyone has to follow.",
+      "why_it_matters": "This is about politics and government. It doesn't immediately affect what you can do with AI tools today."
     },
     {
-      "title": "Mark Carney’s AI minister is making a play on the global stage",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUC1xWHRtZTNnQXIwcWcyZmdZLXVsSzJqMk9rTldnNnFnVHRfVmdWbVRkQUxaMzFoRDVjdGVJeV90SFB1eXQyMTBvdUNDVmhuVzRiRnluTXl3N1pVekkyaEl4OGx3LXNmbFJrRWpiVk9XQmZCUnUyOE5iSi1KMVNYdkFINEtxclp0ckk4eEdRSXBPdmM1UWlicVdPSFlmMmxYOVViaEN2Q3ZpVkppREVQSA?oc=5",
-      "source": "Politico",
-      "date": "2026-12-14T20:30:00.000Z",
-      "simple_summary": "A UK government official named Mark Carney, who handles AI policy, is becoming more active on the world stage. The headline doesn't provide specific details about what he's doing.",
-      "why_it_matters": "This mostly affects policy and international relations. It doesn't directly impact your daily life or business right now."
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge",
+      "date": "2026-12-15T21:09:49.000Z",
+      "simple_summary": "The New York Times made a deal with Google. Google can now use New York Times articles to train its AI and include summaries of those articles in its products.",
+      "why_it_matters": "If you read New York Times articles through Google's AI tools, you might see more of them, but the Times is getting paid for this. If you're a small business that uses Google's AI, nothing changes for you."
     },
     {
-      "title": "Leaders Sound Alarm on AI At G20, Dancing Around Trump’s Rebrand",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ2w4ejdMUkxtQktET2ZMdjdZbDcyYTBVY0ZpNm5OVHZNSmdYQlRPa1VZd3RpeTN0ZmdHbkdoTTlyRHFYOWZZblp3X1h4NEhYaGpwNzBFY1hfRmpxQ1JfaVVfZURwUEpDN3dyVWNWU20xMDg4eHBMZTR3RlpNQmhKbDFieDh3U3F1b1llQlhUQ2c2ZzF6Z2FSSGVKclVSUWdyakM4ODlhUGtkRU5GMGNPNWEySVY?oc=5",
-      "source": "Bloomberg",
-      "date": "2026-12-14T20:11:05.000Z",
-      "simple_summary": "World leaders at the G20 meeting expressed concerns about AI risks. The discussions involved disagreement related to changes in how the US views AI policy.",
-      "why_it_matters": "World governments are working on AI rules, but nothing concrete affecting ordinary people has happened yet from this meeting."
+      "title": "Trump at G20 says US 'totally rejects' global AI oversight",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeExZSFVKSkZLb2pkYkF5MFZoVUV3dDRYUWh3WXAyc2ktYUFHQk56bDRSN2dHaVpyeVZ4OHRzcm1mYVdPYlZfM0UyQUkteU1sYVBoNnRJdGRNR21sRVpuYmNHaEdGS2dBZkp4azBFRXJJeXZQMmhZOU1wdUdrOGhTdVlFdWI2LVRJMHlZaUJ3QUt4ZTRZVU9wQUh1bHEzTXE3dWU5SGh0b2hkSldBcEJ5THVWNXJtWXYtbEVPOGtQV0QwRU9zelBVaENR?oc=5",
+      "source": "Le Monde.fr",
+      "date": "2026-12-15T21:08:28.000Z",
+      "simple_summary": "President Trump announced that the United States will not accept worldwide rules about how to control and manage AI.",
+      "why_it_matters": "This is government policy and doesn't immediately change how AI tools work for everyday people or small businesses."
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch",
-      "date": "2026-12-14T19:38:11.000Z",
-      "simple_summary": "OpenAI released a new tool called Skydive that lets you control your computer by talking to it. You speak commands and the AI understands and acts on them.",
-      "why_it_matters": "If you use OpenAI's services, this tool might make computers easier to use without typing. Most people won't see this benefit immediately."
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch",
-      "date": "2026-12-14T19:32:28.000Z",
-      "simple_summary": "Apple delayed two AI features called Siri Recap and Live Rewind that were supposed to arrive with the latest software. Apple is still working on making these features better.",
-      "why_it_matters": "If you own an Apple device, some AI features you were expecting won't arrive yet. This doesn't affect your phone or iPad unless you were specifically waiting for those two tools."
-    },
-    {
-      "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+      "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
       "source": "Reuters",
-      "date": "2026-12-14T19:29:57.000Z",
-      "simple_summary": "Several US government agencies focused on space, energy, and patents were affected by a new wave of AI-related hacking attacks. Data was at risk during these incidents.",
-      "why_it_matters": "This is a security concern for government operations. If you don't work for these agencies, this doesn't directly affect you, but it shows AI is being misused for hacking."
+      "date": "2026-12-15T21:04:11.000Z",
+      "simple_summary": "At a meeting of world leaders, President Trump said the US rejects global AI rules. Meanwhile, China and European countries are asking for countries to work together on AI safety.",
+      "why_it_matters": "This is about international politics. Right now it doesn't affect what tools you can use or how they work."
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "source": "The Verge",
-      "date": "2026-12-14T19:00:00.000Z",
-      "simple_summary": "OpenAI released an update to ChatGPT for Mac computers that can now control your computer to complete tasks. The company says it works faster than a person doing the same tasks.",
-      "why_it_matters": "If you have a Mac and use ChatGPT, this tool might save you time on some computer tasks. Most people without ChatGPT won't notice this change."
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-15T20:49:47.000Z",
+      "simple_summary": "Hackers have found a new way to attack AI tools that write computer code. They change settings that the AI reads when it starts up, which lets them control what the AI does.",
+      "why_it_matters": "This mostly matters to tech companies and people who create code. Unless you work in software development, this doesn't affect you."
     },
     {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge",
-      "date": "2026-12-14T18:32:19.000Z",
-      "simple_summary": "Apple released a software update that gives Siri, its voice assistant, more abilities. The update also improved Safari, Health, and Apple TV apps.",
-      "why_it_matters": "Apple is making Siri smarter on your iPhone. If you use Siri regularly, it may become more helpful over time, though the changes are gradual."
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "date": "2026-12-15T20:28:45.000Z",
+      "simple_summary": "A company is building a cute-looking robot instead of a scary-looking one. They hope people will want a friendly robot in their homes more than they'd want a frightening one.",
+      "why_it_matters": "This is still in development. It doesn't directly affect what small business owners or regular people can do right now."
+    },
+    {
+      "title": "New AI bill would boost NIST's expertise - Live Updates",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZUFOdk9ScmVFaUgydnJqWUJVWEJ6WGFFblVjOXpWRlRiMUdxMURjeTIwaUtWYllRY2RtT3h3ZzhpbEJRVm50bENqeEh6T3EwNXNIQ0FTSjBwak0yMVRiMDkwX1FzQ3YxRVpRUzYxNGJxYWV0VWRtenhfUjl1aV9Sa3RQdzlJZTlCWUJmekVrNHVwYmM?oc=5",
+      "source": "Politico",
+      "date": "2026-12-15T20:20:41.000Z",
+      "simple_summary": "A new bill in Congress would give more money and responsibility to NIST, a government agency, to build expertise in AI.",
+      "why_it_matters": "This is about how the government organizes itself. It doesn't immediately change AI tools available to you."
     }
   ]
 }
