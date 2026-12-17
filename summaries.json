@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-16T21:07:35.553Z",
+  "generated_at": "2026-12-17T05:57:49.055Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T04:53:24.000Z",
+      "simple_summary": "A company called Higgsfield is growing quickly by making AI tools that create videos. They're trying to beat other companies doing similar work.",
+      "why_it_matters": "This mostly matters to investors and people in the tech industry. There's nothing you need to do right now."
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T01:09:22.000Z",
+      "simple_summary": "Meta (which owns Facebook and Instagram) now lets people use AI to make pictures and videos. Around the holidays, you may see a lot of these AI-made images and videos spread online.",
+      "why_it_matters": "If you use Facebook or Instagram, you might see more fake-looking AI videos during the holidays. It can be harder to tell what's real."
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T00:21:58.000Z",
+      "simple_summary": "Some people who used to work at big AI companies say their employers rushed to release new AI tools without checking safety carefully enough. They claim companies wanted to win against each other so badly that safety took a back seat.",
+      "why_it_matters": "This suggests the companies making popular AI tools might not be testing them as carefully as they claim. It's worth being cautious about trusting these tools completely."
+    },
+    {
+      "title": "Kraft Heinz Uses AI to Recover $3 Million in Lost Sales",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlFKck5md21qMC1IXzhGcGdENF8tcXhXUXhVTjBMMk5ROC10N3hzc2p3cTg0MVFiNzBROEkwdHNTS09kZVpHM2RoUnlVT0lBWS1iOGFBQVI1Q1BnU190ZU1EeFdGdUVZV09XYm9nLXR1WVItVkJrTjNxNGRtek1iNnR6UURJbklzdXZwZVRCWFUtX3VJT1lkc2RVUWlUaGd2Q3ZyRWQ5MkZCUU80WFgwYmNB?oc=5",
+      "source": "PYMNTS.com",
+      "date": "2026-12-16T22:46:45.000Z",
+      "simple_summary": "Kraft Heinz, a large food company, used AI tools to find $3 million in sales they had lost track of. The AI helped them spot patterns they missed before.",
+      "why_it_matters": "If you run a business, AI might help you find money you're losing or missing without realizing it."
+    },
+    {
+      "title": "Trump admin launches AI workforce hub to track impacts on the labor market",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllOHNzSjZnMWRLWDlyWlU5VEE3NzVMajF5a1VQWVp5STB5eUpDejEwM0REdEEwMXI3UVJtVjRFRGRIWlhDMnhZbVRoZjJtU1RQM2R3cGNxbFhOTGwtNDdhUUpIdHYtSkprSjlZRjZ4ZDN1QlFPaWtrOVM5Mm4yalg3WGdENzVHWWhoekNkUmpRczZhb0dJYjRRTFJkcV82eExJWWxGRFJCRXJ6bVJKUWF1RndTeWpkRWw0Snd5VEtlNG1uVzV4TEticE1ITGpCaDg5dm1YM1FCZFJSbWhiaXdCb05ldw?oc=5",
+      "source": "Nextgov/FCW",
+      "date": "2026-12-16T22:39:00.000Z",
+      "simple_summary": "The Trump administration created a new office to watch how AI is affecting jobs and the job market. They want to track what's happening as AI becomes more common at work.",
+      "why_it_matters": "The government is now paying attention to how AI might change job opportunities. This could lead to new rules or programs later."
+    },
+    {
+      "title": "Allstate says 'almost continuous' AI cyberattacks caused recent outages",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXJhWVkzUTgtUk43MTg1RUVHb01IU0JCeC16M1VldXIxSV95LThRU2pkdU1IbGtKSElPdEVwTmxYb214aXBfcGpQOWdoZlpWOEI2Tmpham5XRzNTbENhaFZrcFo1SmVvcW9rbkxna05vOHctNXdhamJCS0QwVWhVRDZEN0NCYXJhVXpKeEJwQzBwUERGYXE2b2huREJCQlkweGo0dg?oc=5",
+      "source": "FOX 5 Atlanta",
+      "date": "2026-12-16T22:35:00.000Z",
+      "simple_summary": "Allstate, an insurance company, said that AI-powered hackers attacked their computer systems many times and caused outages. Customers couldn't reach the company for a while.",
+      "why_it_matters": "This shows AI is being used to attack companies in new ways. If you use Allstate, their service got disrupted. Any company online could face similar problems."
+    },
+    {
+      "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+      "source": "AP News",
+      "date": "2026-12-16T22:22:00.000Z",
+      "simple_summary": "Four states are suing AI companies to force them to add safety measures before releasing powerful new AI tools. The states want companies to prove their tools are safe first.",
+      "why_it_matters": "This is a sign that government is pushing back on AI companies. Stricter safety rules could change how quickly new AI tools come out."
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T22:01:11.000Z",
+      "simple_summary": "Google built a new AI tool designed specifically to find and fix computer security problems. They used it to discover dangerous flaws that hackers could have exploited.",
+      "why_it_matters": "This mostly matters to tech companies and security experts. It shows AI is becoming a tool to protect computers rather than just break into them."
+    },
     {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "date": "2026-12-16T20:48:54.000Z",
-      "simple_summary": "Four state officials say they can use old laws about negligence and harm to stop dangerous AI development. They don't want to wait for new laws to be written.",
-      "why_it_matters": "This mostly matters to investors and AI companies. As an ordinary person or business owner, there's nothing you need to do right now."
+      "simple_summary": "Four state attorneys general say they can use old laws about carelessness and public harm to stop dangerous AI, without waiting for new laws to be written. They're taking action now instead of waiting for lawmakers.",
+      "why_it_matters": "This means government officials believe they already have enough legal tools to slow down risky AI. Rules could come faster than you might think."
+    },
+    {
+      "title": "What does Trump's new power over the Copyright Office mean for AI?",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-16T20:44:26.000Z",
+      "simple_summary": "Trump's administration gained control over decisions at the U.S. Copyright Office. The headline asks how this might affect AI and copyright issues.",
+      "why_it_matters": "Without details, it's hard to say. This likely matters more to creators and tech companies than to ordinary people right now."
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch",
       "date": "2026-12-16T20:40:00.000Z",
-      "simple_summary": "There was some kind of situation with Jensen Huang, the leader of Nvidia, involving his resignation and coming back. TechCrunch has created a timeline of events.",
-      "why_it_matters": "This mostly matters to people who invest in technology companies. It doesn't affect your daily life or small business."
+      "simple_summary": "Jensen Huang, the leader of Nvidia (a big computer chip company), resigned and then returned to his job. The timeline covers what happened during this period.",
+      "why_it_matters": "This mostly matters to investors and Nvidia employees. Unless you own Nvidia stock, this doesn't affect your daily life."
     },
     {
       "title": "Muse arrives on Meta AI glasses in the US",
       "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "source": "TechCrunch",
       "date": "2026-12-16T20:38:07.000Z",
-      "simple_summary": "Meta's AI glasses now have a feature called Muse that lets you use more apps and continue conversations between your different devices. You can also set a custom word to wake up the glasses.",
-      "why_it_matters": "If you're not already using high-tech glasses, this doesn't affect you. If you have Meta glasses and like trying new features, you can explore this upgrade."
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T19:13:34.000Z",
-      "simple_summary": "A company called Cyera that helps businesses watch and control AI tools just raised a large amount of money and is now worth $20 billion.",
-      "why_it_matters": "This mostly matters to investors. Unless you work for a very large company that uses complex AI systems, this doesn't affect you."
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T18:00:00.000Z",
-      "simple_summary": "A company that makes AI tools for coding and cybersecurity has bought another company that specializes in cybersecurity. This is their second purchase like this in two months.",
-      "why_it_matters": "This mostly matters to investors and technology professionals. There's nothing you need to do."
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T17:39:53.000Z",
-      "simple_summary": "Google agreed to pay $1 billion and said schools can now turn off the AI features in Google Search if they want to. Google used to say the AI and Search were too connected to separate.",
-      "why_it_matters": "If you work in a school, this gives you more choice about which tools to use. Otherwise, this doesn't directly affect you."
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T15:54:58.000Z",
-      "simple_summary": "A company called Ramp that helps businesses manage their money and finances just raised $3 billion and is becoming much more valuable. They're adding more AI tools.",
-      "why_it_matters": "This mostly matters to investors. Unless you use Ramp for your business, this doesn't change anything for you."
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T15:34:04.000Z",
-      "simple_summary": "Meta (which owns Facebook and Instagram) will now remind teenagers to take 15-minute breaks and limit teen usage to two hours a day across both apps starting next year. This follows a large settlement.",
-      "why_it_matters": "If you have teenage children or grandchildren using these apps, the new limits and reminders might affect how much time they spend online."
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T14:00:00.000Z",
-      "simple_summary": "Adobe is adding a switch that lets users of Photoshop and Lightroom turn off the AI editing tools like Generative Fill. This happened after photographers complained about these features.",
-      "why_it_matters": "If you use Photoshop or Lightroom for photos, you'll have the choice to use or avoid the AI tools. If you don't use these programs, it doesn't affect you."
-    },
-    {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge",
-      "date": "2026-12-16T13:13:06.000Z",
-      "simple_summary": "Four states are suing major AI companies like OpenAI, Google, Meta, and others. They say these companies are developing dangerously powerful AI and want the courts to stop them.",
-      "why_it_matters": "This mostly matters to investors and AI company leaders. For ordinary people, the outcome could eventually affect what AI tools are available, but nothing changes for you right now."
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "The Verge",
-      "date": "2026-12-16T13:00:00.000Z",
-      "simple_summary": "ChatGPT has a voice control feature called Skydive that lets you talk to the AI instead of typing. The writer says it's very fast and surprisingly good at understanding what you want.",
-      "why_it_matters": "If you use ChatGPT and prefer speaking instead of typing, this new voice feature might be helpful and easier for you to use."
-    },
-    {
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "source": "The Verge",
-      "date": "2026-12-16T12:00:00.000Z",
-      "simple_summary": "A story comparing how AI is changing shopping online and in stores. The piece starts by explaining how grocery stores used to work very differently than they do today.",
-      "why_it_matters": "This is mostly a background article for investors and business thinkers. It doesn't require you to do anything, though it might be interesting if you're curious about how shopping is changing."
+      "simple_summary": "Meta is adding its AI tool called Muse to its smart glasses so people can use it hands-free. The glasses can now do more tasks when you're wearing them.",
+      "why_it_matters": "If you own Meta smart glasses, you'll have new features. If you don't, there's nothing you need to do."
     }
   ]
 }
