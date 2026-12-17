@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-17T13:13:35.433Z",
+  "generated_at": "2026-12-17T22:09:15.122Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "source": "TechCrunch",
-      "date": "2026-12-17T04:53:24.000Z",
-      "simple_summary": "A company called Higgsfield is growing quickly by building tools and services around AI video. The co-founder shared details about what's making their business successful.",
-      "why_it_matters": "This mostly matters to investors and other tech companies watching the AI market. Unless you work in video production, there's nothing you need to do."
+      "date": "2026-12-17T20:58:38.000Z",
+      "simple_summary": "A company called Mercor had a security problem that made some customers stop their work. Someone claimed on the internet that they found this problem, but then took back what they said.",
+      "why_it_matters": "If you use cloud-based tools for your business, this is a reminder to think about whether the company you trust keeps your data safe. Otherwise, this mostly doesn't affect you."
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch",
-      "date": "2026-12-17T01:09:22.000Z",
-      "simple_summary": "Meta's AI tool called Muse can now create images and videos. People will be able to make and share these AI-made pictures and videos on Facebook, Instagram, and other Meta apps.",
-      "why_it_matters": "If you use Meta's apps, you might see more AI-generated images and videos from other people, which could look realistic but won't be real photos."
+      "date": "2026-12-17T20:52:29.000Z",
+      "simple_summary": "A government official is defending the CEO of Nvidia, a major chip company, against claims that he did something that hurt national security.",
+      "why_it_matters": "This mostly matters to investors and politicians. There's nothing you need to do."
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch",
-      "date": "2026-12-17T00:21:58.000Z",
-      "simple_summary": "Some former employees at two big AI companies claim that the companies cut corners on safety rules to compete better. They say money pressure and competition made the companies less careful about checking if their AI was safe.",
-      "why_it_matters": "This suggests the AI tools you might use were developed faster than they should have been. It's worth being cautious about trusting AI for important decisions."
+      "date": "2026-12-17T19:55:41.000Z",
+      "simple_summary": "The government wants computer chip makers to add a hidden off-switch to their products so that if the chips get sneaked into China, they will stop working.",
+      "why_it_matters": "This is about trade rules between countries. It won't directly affect you or a small business."
     },
     {
-      "title": "Kraft Heinz Uses AI to Recover $3 Million in Lost Sales",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlFKck5md21qMC1IXzhGcGdENF8tcXhXUXhVTjBMMk5ROC10N3hzc2p3cTg0MVFiNzBROEkwdHNTS09kZVpHM2RoUnlVT0lBWS1iOGFBQVI1Q1BnU190ZU1EeFdGdUVZV09XYm9nLXR1WVItVkJrTjNxNGRtek1iNnR6UURJbklzdXZwZVRCWFUtX3VJT1lkc2RVUWlUaGd2Q3ZyRWQ5MkZCUU80WFgwYmNB?oc=5",
-      "source": "PYMNTS.com",
-      "date": "2026-12-16T22:46:45.000Z",
-      "simple_summary": "Kraft Heinz, the big food company, used AI tools to find $3 million in sales they had lost track of. The AI helped them spot money that wasn't being counted correctly.",
-      "why_it_matters": "If you run a business, this shows AI can help you find money or mistakes in your records. It might be worth exploring what AI could do for your accounting."
-    },
-    {
-      "title": "Trump admin launches AI workforce hub to track impacts on the labor market",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllOHNzSjZnMWRLWDlyWlU5VEE3NzVMajF5a1VQWVp5STB5eUpDejEwM0REdEEwMXI3UVJtVjRFRGRIWlhDMnhZbVRoZjJtU1RQM2R3cGNxbFhOTGwtNDdhUUpIdHYtSkprSjlZRjZ4ZDN1QlFPaWtrOVM5Mm4yalg3WGdENzVHWWhoekNkUmpRczZhb0dJYjRRTFJkcV82eExJWWxGRFJCRXJ6bVJKUWF1RndTeWpkRWw0Snd5VEtlNG1uVzV4TEticE1ITGpCaDg5dm1YM1FCZFJSbWhiaXdCb05ldw?oc=5",
-      "source": "Nextgov/FCW",
-      "date": "2026-12-16T22:39:00.000Z",
-      "simple_summary": "The Trump administration created a new office to watch how AI is affecting jobs and the job market. They want to track what's happening to workers as AI becomes more common.",
-      "why_it_matters": "If you're worried about AI taking jobs, the government is now paying attention and gathering information about this problem."
-    },
-    {
-      "title": "Allstate says 'almost continuous' AI cyberattacks caused recent outages",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXJhWVkzUTgtUk43MTg1RUVHb01IU0JCeC16M1VldXIxSV95LThRU2pkdU1IbGtKSElPdEVwTmxYb214aXBfcGpQOWdoZlpWOEI2Tmpham5XRzNTbENhaFZrcFo1SmVvcW9rbkxna05vOHctNXdhamJCS0QwVWhVRDZEN0NCYXJhVXpKeEJwQzBwUERGYXE2b2huREJCQlkweGo0dg?oc=5",
-      "source": "FOX 5 Atlanta",
-      "date": "2026-12-16T22:35:00.000Z",
-      "simple_summary": "Insurance company Allstate experienced computer outages because they were attacked repeatedly with AI-powered hacking attempts. These attacks happened almost constantly and caused their systems to go down.",
-      "why_it_matters": "This shows that hackers are using AI to attack companies more effectively. If you have insurance with Allstate or similar companies, outages could delay your claims."
-    },
-    {
-      "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
-      "source": "AP News",
-      "date": "2026-12-16T22:22:00.000Z",
-      "simple_summary": "Four states are suing AI companies to force them to test powerful new AI systems for safety before they release them to the public. The states want safety standards in place first.",
-      "why_it_matters": "This legal action might slow down how fast AI companies release new tools, which could make AI safer for everyone to use."
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TechCrunch",
-      "date": "2026-12-16T22:01:11.000Z",
-      "simple_summary": "Google built a special AI tool designed to find computer security holes and weak spots. They used it to discover dangerous flaws in important computer systems that hackers could have exploited.",
-      "why_it_matters": "This is mostly important for large technology companies and cybersecurity experts. It doesn't directly affect small business owners unless you use Google's services heavily."
+      "date": "2026-12-17T19:30:32.000Z",
+      "simple_summary": "A startup called Autofac wants to use robots to make metal pipes and tubes more efficiently and affordably than people can today.",
+      "why_it_matters": "If you run a business that uses metal piping, prices might drop in the future. For most small businesses, this won't matter right away."
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "date": "2026-12-17T18:53:08.000Z",
+      "simple_summary": "Videos online show that OpenAI's new AI tool can do surprising things like read lips, guess passwords, and read handwriting from a pen's movement. Many of these videos might be exaggerated or tricks.",
+      "why_it_matters": "Before sharing sensitive information like passwords or personal letters near your camera, remember that AI is getting better at seeing and understanding things. Be cautious but don't panic."
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch",
-      "date": "2026-12-16T20:48:54.000Z",
-      "simple_summary": "Four state attorneys general say they can use old existing laws to stop dangerous AI development. They don't want to wait for new laws to be written to address AI risks.",
-      "why_it_matters": "This means states might be able to control risky AI faster by using laws that already exist instead of waiting for new ones."
+      "date": "2026-12-17T18:29:37.000Z",
+      "simple_summary": "A French AI company released new artificial intelligence tools that work as well as AI tools made by Chinese companies.",
+      "why_it_matters": "This mostly matters to investors and engineers building AI systems. It doesn't affect everyday users."
     },
     {
-      "title": "What does Trump's new power over the Copyright Office mean for AI?",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-16T20:44:26.000Z",
-      "simple_summary": "The Trump administration now has power over the Copyright Office, which handles who owns creative work. This could affect how AI companies can use copyrighted material to train their systems.",
-      "why_it_matters": "If this changes copyright rules, it could affect whether AI companies can freely use writers', artists', and photographers' work without permission."
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "date": "2026-12-17T18:12:25.000Z",
+      "simple_summary": "Claude, an AI assistant, can now listen to you speak and type out what you say directly into other programs on your computer or phone, instead of you having to copy and paste.",
+      "why_it_matters": "If you dictate text a lot, this could save you time. Otherwise, it's just a convenience feature for people who already use Claude."
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "source": "TechCrunch",
-      "date": "2026-12-16T20:40:00.000Z",
-      "simple_summary": "Nvidia's CEO Jensen Huang resigned from his job, then returned to it. The article is tracking the details and timeline of what happened.",
-      "why_it_matters": "This mostly matters to Nvidia investors. Unless you own Nvidia stock, there's nothing you need to do."
+      "date": "2026-12-17T18:09:35.000Z",
+      "simple_summary": "An AI tool called Lovable, which helps people build apps using plain English, can now create apps that work on iPhones and Android phones, not just websites.",
+      "why_it_matters": "If you've wanted to create a phone app but don't know coding, this tool makes it easier. For most small business owners, this is just a nice option to know about."
     },
     {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
       "source": "TechCrunch",
-      "date": "2026-12-16T20:38:07.000Z",
-      "simple_summary": "Meta is adding its AI tool called Muse to their smart glasses that people wear. Users will be able to generate images and videos directly through the glasses.",
-      "why_it_matters": "If you own Meta's smart glasses, you'll soon be able to create AI images and videos hands-free while wearing them."
+      "date": "2026-12-17T18:00:31.000Z",
+      "simple_summary": "Meta released a tool that companies can use to add voice conversations to their apps, powered by the same AI technology Meta created.",
+      "why_it_matters": "If you're building an app or website and want to add voice features, this is now easier. Most small businesses don't need this right now."
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T18:00:08.000Z",
+      "simple_summary": "Claude, an AI assistant, can now listen to you speak and do tasks like writing emails. It can also translate conversations between two people in real time.",
+      "why_it_matters": "If you work with people who speak different languages, real-time translation could be handy. The voice features save you typing."
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T17:42:57.000Z",
+      "simple_summary": "Congress wants Nvidia's leaders to answer questions in public about whether the company did enough to stop its computer chips from being smuggled to China.",
+      "why_it_matters": "This is a political and legal matter between a company and the government. It won't affect your daily life."
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T17:00:00.000Z",
+      "simple_summary": "A company called Pocket, which makes devices that automate repetitive work tasks, says it's growing fast and plans to release a new AI tool soon.",
+      "why_it_matters": "This mostly matters to investors. For small businesses, watch this space if you spend time on boring repetitive tasks, but nothing has changed yet."
     }
   ]
 }
