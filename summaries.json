@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:57:49.055Z",
+  "generated_at": "2026-12-17T13:13:35.433Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
@@ -7,96 +7,96 @@
       "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "source": "TechCrunch",
       "date": "2026-12-17T04:53:24.000Z",
-      "simple_summary": "A company called Higgsfield is growing quickly by making AI tools that create videos. They're trying to beat other companies doing similar work.",
-      "why_it_matters": "This mostly matters to investors and people in the tech industry. There's nothing you need to do right now."
+      "simple_summary": "A company called Higgsfield is growing quickly by building tools and services around AI video. The co-founder shared details about what's making their business successful.",
+      "why_it_matters": "This mostly matters to investors and other tech companies watching the AI market. Unless you work in video production, there's nothing you need to do."
     },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
       "date": "2026-12-17T01:09:22.000Z",
-      "simple_summary": "Meta (which owns Facebook and Instagram) now lets people use AI to make pictures and videos. Around the holidays, you may see a lot of these AI-made images and videos spread online.",
-      "why_it_matters": "If you use Facebook or Instagram, you might see more fake-looking AI videos during the holidays. It can be harder to tell what's real."
+      "simple_summary": "Meta's AI tool called Muse can now create images and videos. People will be able to make and share these AI-made pictures and videos on Facebook, Instagram, and other Meta apps.",
+      "why_it_matters": "If you use Meta's apps, you might see more AI-generated images and videos from other people, which could look realistic but won't be real photos."
     },
     {
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
       "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "TechCrunch",
       "date": "2026-12-17T00:21:58.000Z",
-      "simple_summary": "Some people who used to work at big AI companies say their employers rushed to release new AI tools without checking safety carefully enough. They claim companies wanted to win against each other so badly that safety took a back seat.",
-      "why_it_matters": "This suggests the companies making popular AI tools might not be testing them as carefully as they claim. It's worth being cautious about trusting these tools completely."
+      "simple_summary": "Some former employees at two big AI companies claim that the companies cut corners on safety rules to compete better. They say money pressure and competition made the companies less careful about checking if their AI was safe.",
+      "why_it_matters": "This suggests the AI tools you might use were developed faster than they should have been. It's worth being cautious about trusting AI for important decisions."
     },
     {
       "title": "Kraft Heinz Uses AI to Recover $3 Million in Lost Sales",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlFKck5md21qMC1IXzhGcGdENF8tcXhXUXhVTjBMMk5ROC10N3hzc2p3cTg0MVFiNzBROEkwdHNTS09kZVpHM2RoUnlVT0lBWS1iOGFBQVI1Q1BnU190ZU1EeFdGdUVZV09XYm9nLXR1WVItVkJrTjNxNGRtek1iNnR6UURJbklzdXZwZVRCWFUtX3VJT1lkc2RVUWlUaGd2Q3ZyRWQ5MkZCUU80WFgwYmNB?oc=5",
       "source": "PYMNTS.com",
       "date": "2026-12-16T22:46:45.000Z",
-      "simple_summary": "Kraft Heinz, a large food company, used AI tools to find $3 million in sales they had lost track of. The AI helped them spot patterns they missed before.",
-      "why_it_matters": "If you run a business, AI might help you find money you're losing or missing without realizing it."
+      "simple_summary": "Kraft Heinz, the big food company, used AI tools to find $3 million in sales they had lost track of. The AI helped them spot money that wasn't being counted correctly.",
+      "why_it_matters": "If you run a business, this shows AI can help you find money or mistakes in your records. It might be worth exploring what AI could do for your accounting."
     },
     {
       "title": "Trump admin launches AI workforce hub to track impacts on the labor market",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllOHNzSjZnMWRLWDlyWlU5VEE3NzVMajF5a1VQWVp5STB5eUpDejEwM0REdEEwMXI3UVJtVjRFRGRIWlhDMnhZbVRoZjJtU1RQM2R3cGNxbFhOTGwtNDdhUUpIdHYtSkprSjlZRjZ4ZDN1QlFPaWtrOVM5Mm4yalg3WGdENzVHWWhoekNkUmpRczZhb0dJYjRRTFJkcV82eExJWWxGRFJCRXJ6bVJKUWF1RndTeWpkRWw0Snd5VEtlNG1uVzV4TEticE1ITGpCaDg5dm1YM1FCZFJSbWhiaXdCb05ldw?oc=5",
       "source": "Nextgov/FCW",
       "date": "2026-12-16T22:39:00.000Z",
-      "simple_summary": "The Trump administration created a new office to watch how AI is affecting jobs and the job market. They want to track what's happening as AI becomes more common at work.",
-      "why_it_matters": "The government is now paying attention to how AI might change job opportunities. This could lead to new rules or programs later."
+      "simple_summary": "The Trump administration created a new office to watch how AI is affecting jobs and the job market. They want to track what's happening to workers as AI becomes more common.",
+      "why_it_matters": "If you're worried about AI taking jobs, the government is now paying attention and gathering information about this problem."
     },
     {
       "title": "Allstate says 'almost continuous' AI cyberattacks caused recent outages",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXJhWVkzUTgtUk43MTg1RUVHb01IU0JCeC16M1VldXIxSV95LThRU2pkdU1IbGtKSElPdEVwTmxYb214aXBfcGpQOWdoZlpWOEI2Tmpham5XRzNTbENhaFZrcFo1SmVvcW9rbkxna05vOHctNXdhamJCS0QwVWhVRDZEN0NCYXJhVXpKeEJwQzBwUERGYXE2b2huREJCQlkweGo0dg?oc=5",
       "source": "FOX 5 Atlanta",
       "date": "2026-12-16T22:35:00.000Z",
-      "simple_summary": "Allstate, an insurance company, said that AI-powered hackers attacked their computer systems many times and caused outages. Customers couldn't reach the company for a while.",
-      "why_it_matters": "This shows AI is being used to attack companies in new ways. If you use Allstate, their service got disrupted. Any company online could face similar problems."
+      "simple_summary": "Insurance company Allstate experienced computer outages because they were attacked repeatedly with AI-powered hacking attempts. These attacks happened almost constantly and caused their systems to go down.",
+      "why_it_matters": "This shows that hackers are using AI to attack companies more effectively. If you have insurance with Allstate or similar companies, outages could delay your claims."
     },
     {
       "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
       "source": "AP News",
       "date": "2026-12-16T22:22:00.000Z",
-      "simple_summary": "Four states are suing AI companies to force them to add safety measures before releasing powerful new AI tools. The states want companies to prove their tools are safe first.",
-      "why_it_matters": "This is a sign that government is pushing back on AI companies. Stricter safety rules could change how quickly new AI tools come out."
+      "simple_summary": "Four states are suing AI companies to force them to test powerful new AI systems for safety before they release them to the public. The states want safety standards in place first.",
+      "why_it_matters": "This legal action might slow down how fast AI companies release new tools, which could make AI safer for everyone to use."
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "source": "TechCrunch",
       "date": "2026-12-16T22:01:11.000Z",
-      "simple_summary": "Google built a new AI tool designed specifically to find and fix computer security problems. They used it to discover dangerous flaws that hackers could have exploited.",
-      "why_it_matters": "This mostly matters to tech companies and security experts. It shows AI is becoming a tool to protect computers rather than just break into them."
+      "simple_summary": "Google built a special AI tool designed to find computer security holes and weak spots. They used it to discover dangerous flaws in important computer systems that hackers could have exploited.",
+      "why_it_matters": "This is mostly important for large technology companies and cybersecurity experts. It doesn't directly affect small business owners unless you use Google's services heavily."
     },
     {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "date": "2026-12-16T20:48:54.000Z",
-      "simple_summary": "Four state attorneys general say they can use old laws about carelessness and public harm to stop dangerous AI, without waiting for new laws to be written. They're taking action now instead of waiting for lawmakers.",
-      "why_it_matters": "This means government officials believe they already have enough legal tools to slow down risky AI. Rules could come faster than you might think."
+      "simple_summary": "Four state attorneys general say they can use old existing laws to stop dangerous AI development. They don't want to wait for new laws to be written to address AI risks.",
+      "why_it_matters": "This means states might be able to control risky AI faster by using laws that already exist instead of waiting for new ones."
     },
     {
       "title": "What does Trump's new power over the Copyright Office mean for AI?",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
       "source": "Reuters",
       "date": "2026-12-16T20:44:26.000Z",
-      "simple_summary": "Trump's administration gained control over decisions at the U.S. Copyright Office. The headline asks how this might affect AI and copyright issues.",
-      "why_it_matters": "Without details, it's hard to say. This likely matters more to creators and tech companies than to ordinary people right now."
+      "simple_summary": "The Trump administration now has power over the Copyright Office, which handles who owns creative work. This could affect how AI companies can use copyrighted material to train their systems.",
+      "why_it_matters": "If this changes copyright rules, it could affect whether AI companies can freely use writers', artists', and photographers' work without permission."
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch",
       "date": "2026-12-16T20:40:00.000Z",
-      "simple_summary": "Jensen Huang, the leader of Nvidia (a big computer chip company), resigned and then returned to his job. The timeline covers what happened during this period.",
-      "why_it_matters": "This mostly matters to investors and Nvidia employees. Unless you own Nvidia stock, this doesn't affect your daily life."
+      "simple_summary": "Nvidia's CEO Jensen Huang resigned from his job, then returned to it. The article is tracking the details and timeline of what happened.",
+      "why_it_matters": "This mostly matters to Nvidia investors. Unless you own Nvidia stock, there's nothing you need to do."
     },
     {
       "title": "Muse arrives on Meta AI glasses in the US",
       "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "source": "TechCrunch",
       "date": "2026-12-16T20:38:07.000Z",
-      "simple_summary": "Meta is adding its AI tool called Muse to its smart glasses so people can use it hands-free. The glasses can now do more tasks when you're wearing them.",
-      "why_it_matters": "If you own Meta smart glasses, you'll have new features. If you don't, there's nothing you need to do."
+      "simple_summary": "Meta is adding its AI tool called Muse to their smart glasses that people wear. Users will be able to generate images and videos directly through the glasses.",
+      "why_it_matters": "If you own Meta's smart glasses, you'll soon be able to create AI images and videos hands-free while wearing them."
     }
   ]
 }
