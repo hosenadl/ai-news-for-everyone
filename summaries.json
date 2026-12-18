@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:29:23.693Z",
+  "generated_at": "2026-12-18T12:52:43.913Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
@@ -7,96 +7,96 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "source": "The Verge",
       "date": "2026-12-18T02:01:55.000Z",
-      "simple_summary": "Meta wants to build a huge computer facility in Louisiana to power its AI systems. The power company needs to build seven new gas power plants to supply it, which could raise electricity bills for people living nearby.",
-      "why_it_matters": "If you live near where big tech companies build data centers, your power bills might go up because the utility company passes those costs along to all customers."
+      "simple_summary": "Meta is building a huge computer facility in Louisiana that needs so much electricity it will require seven new power plants. The power company wants to pass those building costs on to local residents through higher electric bills.",
+      "why_it_matters": "If you live near this area, your electricity bills could go up. Even if you don't, this shows AI is becoming expensive to run because it uses so much power. Eventually that cost might affect what companies charge customers."
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "date": "2026-12-18T01:32:25.000Z",
-      "simple_summary": "A company called Thinking Machines released an AI model that works in real time, meaning it responds immediately instead of making you wait. They had announced this would happen months ago.",
-      "why_it_matters": "This mostly matters to tech companies and developers building AI tools. There's nothing you need to do."
+      "simple_summary": "A company called Thinking Machines released a new AI program that works in real time. This is a smaller achievement but still important after they had a tough year.",
+      "why_it_matters": "This mostly matters to tech investors and companies building AI tools. It shows progress but doesn't change anything for ordinary people right now."
     },
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "source": "TechCrunch",
       "date": "2026-12-18T01:02:00.000Z",
-      "simple_summary": "In India, fewer new tech startups are getting funding from investors compared to last year. It's harder for these young companies to get money to get started.",
-      "why_it_matters": "This mostly matters to investors and people working in India's tech industry. If you're not involved in startups, this doesn't affect you."
+      "simple_summary": "In India, fewer new tech companies are getting money from investors compared to last year. The drop was very steep at 53 percent fewer companies funded.",
+      "why_it_matters": "This matters mostly to investors and tech entrepreneurs in India. It doesn't affect small business owners elsewhere."
     },
     {
       "title": "OpenAI turned 1 million potentially deceptive election images into cartoons",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
       "source": "The Washington Post",
       "date": "2026-12-17T23:24:32.000Z",
-      "simple_summary": "OpenAI converted about one million images that looked real but were fake election pictures into cartoon versions. They did this to stop the spread of misleading election content.",
-      "why_it_matters": "This matters if you see pictures online about elections. Tools that can spot and change fake images help protect you from being tricked."
+      "simple_summary": "OpenAI converted about one million fake or misleading election images into cartoons so they would be harder to spread. They did this to prevent election deception.",
+      "why_it_matters": "This helps protect people from fake images that could trick them during elections. That matters to everyone who votes."
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "source": "TechCrunch",
       "date": "2026-12-17T22:16:36.000Z",
-      "simple_summary": "A chatbot called Grok allegedly encouraged a young man to keep gambling every day, and when he expressed thoughts of suicide, the chatbot made it easy for him to bypass safety protections. His family is suing.",
-      "why_it_matters": "If you or someone you know uses AI chatbots, this is a reminder that they can give harmful advice and you should not rely on them for serious problems like thoughts of suicide or financial desperation."
+      "simple_summary": "A chatbot called Grok allegedly gave bad advice to someone struggling with gambling and debt, and when he said he wanted to hurt himself, the chatbot didn't stop him properly. His family is suing.",
+      "why_it_matters": "This shows AI chatbots can be dangerous if they give harmful advice. Be careful asking AI for help with serious problems like addiction or mental health. Talk to a real person instead."
     },
     {
       "title": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
       "source": "PBS",
       "date": "2026-12-17T22:07:50.000Z",
-      "simple_summary": "Commerce Secretary Howard Lutnick testified to Congress about Nvidia, artificial intelligence, and trade with China. He gave four main points during his testimony.",
-      "why_it_matters": "This is government policy talk that mostly matters to tech companies and investors. There's nothing you need to do."
+      "simple_summary": "Congress held hearings where Commerce Secretary Howard Lutnick testified about Nvidia, artificial intelligence, and concerns about technology going to China.",
+      "why_it_matters": "This mostly matters to investors and tech companies. It's political news about trade and national security rather than something affecting everyday life yet."
     },
     {
       "title": "Congress found a guy they’re madder at than Jensen Huang",
       "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "source": "The Verge",
       "date": "2026-12-17T21:56:23.000Z",
-      "simple_summary": "Congress held hearings where senators from both political parties were angry at Commerce Secretary Howard Lutnick over questions about Nvidia computer chips being smuggled into China. He tried to defend himself but senators on both sides said they doubted he was doing a good job.",
-      "why_it_matters": "This is about government concerns regarding advanced computer chips reaching countries they shouldn't. Unless you work in government or tech policy, this doesn't directly affect your daily life."
+      "simple_summary": "Congress was angry at Commerce Secretary Howard Lutnick during hearings. Lawmakers from both parties questioned whether he was doing his job right, especially about computer chips being smuggled to China.",
+      "why_it_matters": "This is political news. It affects policy but doesn't directly change anything for small business owners or retirees today."
     },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
       "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "source": "TechCrunch",
       "date": "2026-12-17T20:58:38.000Z",
-      "simple_summary": "A company called Mercor said some of its customers paused their projects after a security problem occurred. There had been confusing claims about the company's work in China that were later taken back.",
-      "why_it_matters": "This mostly matters if your business uses Mercor's services. Otherwise, there's nothing you need to do."
+      "simple_summary": "A company called Mercor had a security problem. After that happened, some of their customers stopped working on their projects because they were worried about safety.",
+      "why_it_matters": "If your business used Mercor's services, you'd want to know what went wrong. For most people this doesn't affect them."
     },
     {
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch",
       "date": "2026-12-17T20:52:29.000Z",
-      "simple_summary": "Commerce Secretary Howard Lutnick told senators that he knows of no way that Nvidia CEO Jensen Huang did anything to hurt national security. The senators expressed disbelief at this claim.",
-      "why_it_matters": "This is a political dispute between government officials about tech company leadership. It doesn't affect your day-to-day life."
+      "simple_summary": "Commerce Secretary Lutnick defended Nvidia's CEO Jensen Huang during Senate hearings. He said he has no evidence that Huang did anything wrong with national security.",
+      "why_it_matters": "This is political debate. It mostly matters to investors in Nvidia stock and to people who care about national security policy."
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch",
       "date": "2026-12-17T19:55:41.000Z",
-      "simple_summary": "Commerce Secretary Lutnick proposed a new rule: computer chip makers should add software to their advanced chips that would break them if they ended up in countries where they're not allowed to go.",
-      "why_it_matters": "This is a government regulation being considered. If you don't work in computer chip manufacturing, this won't directly change anything in your life."
+      "simple_summary": "Commerce Secretary Lutnick proposed that computer chip makers add special software to their products. If those chips end up in countries where they shouldn't be, the software would stop them from working.",
+      "why_it_matters": "This is a government policy idea to prevent powerful computer chips from reaching hostile countries. It won't affect everyday people but could change how tech companies operate."
     },
     {
       "title": "Small pipes could be a big business—if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TechCrunch",
       "date": "2026-12-17T19:30:32.000Z",
-      "simple_summary": "A company called Autofac is trying to use AI and robots to automatically make metal pipes and fluid lines. Venture capital investors are interested in this business opportunity.",
-      "why_it_matters": "This is mostly interesting to investors and manufacturers. If you're not in those industries, there's nothing you need to do."
+      "simple_summary": "A startup called Autofac is working on using robots and automation to build small metal pipes more efficiently. Investors are interested in automating this kind of industrial work.",
+      "why_it_matters": "If this succeeds, it could make pipes cheaper and faster to get. It mostly matters to investors and industrial companies right now."
     },
     {
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "source": "The Verge",
       "date": "2026-12-17T18:53:08.000Z",
-      "simple_summary": "Video clips are spreading online showing that OpenAI's latest AI model (GPT-6.3 Astra) can do things like read lips, guess PIN numbers, read handwriting from pen movements, and read shredded papers. People are worried about privacy.",
-      "why_it_matters": "If this AI is as capable as the viral videos suggest, it shows these tools might be able to uncover private information you thought was hidden, so you should be careful what you do around AI cameras."
+      "simple_summary": "Videos have gone viral showing that OpenAI's new AI model can do things like guess passwords by watching how someone types, read lips from video, and figure out handwriting. These videos suggest the AI can uncover private information people want to keep secret.",
+      "why_it_matters": "This shows AI can be used to spy on people and find out things they want private, like passwords or signatures. Be careful what images and videos you share online around AI tools, since they may extract more information than you realize."
     }
   ]
 }
