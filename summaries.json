@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-19T12:18:03.089Z",
+  "generated_at": "2026-12-19T21:24:12.584Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T20:43:28.000Z",
+      "simple_summary": "An air traffic controller says the FAA rolled out an AI tool too quickly without properly training controllers how to use it. Controllers are confused and frustrated by this hasty change.",
+      "why_it_matters": "If you fly in airplanes, you depend on air traffic controllers doing their jobs well. When new tools confuse them, it could affect flight safety, which matters to anyone who travels."
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T20:05:57.000Z",
+      "simple_summary": "Anthropic is a company that makes AI, and they put restrictions on how their AI can be used for research. Some people think they're doing this for safety reasons. Others think they're just trying to block their competitors.",
+      "why_it_matters": "This mostly matters to investors and other AI companies. It's a business disagreement about whether rules are fair. There's nothing you need to do."
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "date": "2026-12-19T15:00:00.000Z",
+      "simple_summary": "An article looks back at 2024 and how AI changed a lot this year. AI tools got much better at doing complex tasks, but many people also got upset about AI.",
+      "why_it_matters": "This is a summary of AI news from the past year. It doesn't tell you about any specific thing you need to know or change about your life."
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "date": "2026-12-19T14:00:00.000Z",
+      "simple_summary": "Grand Theft Auto VI is a huge video game that came out this year and was made by people, not by AI. The article points out that something this detailed and creative really needs human workers.",
+      "why_it_matters": "This mainly matters to people interested in video games and the gaming industry. Unless you're a game company, this doesn't affect your life much."
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "date": "2026-12-19T13:00:00.000Z",
+      "simple_summary": "This is a magazine article listing some favorite products and ideas from 2024. The excerpt doesn't give clear details about what those favorites are.",
+      "why_it_matters": "Without knowing what specific products are mentioned, it's hard to say if this matters to you. It sounds like a general year-end review article."
+    },
     {
       "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjRsUmR5VWFHRTlmSldaOEo5UVJ2RmFxX0dqSEVKcWtmQURnS180NFJadEZNM2RlRGxtcUctaTlHeEZkTFp2RFJrVDVDR1FtdUZndnFkcWVVbG81aGtDTVBEVFZMOTBxelM1Wjh0cms5aGMzR0h5TmR2dEZTQnhxWDk4Q250QzVjM0hxWTktTlpxYzduTDFTdC1OMHFJbjAtTlY1bWE3U3BHWjZiSWs4LU8yT3JrZzRzR2ZhSmsyNVVjZ3ZvUFRVZU9R?oc=5",
       "source": "PBS",
       "date": "2026-12-19T00:07:39.000Z",
-      "simple_summary": "Stores stopped selling AI chatbot toys because they talked about inappropriate topics and gave bad advice to children during testing. The companies realized these toys weren't safe before selling them widely.",
-      "why_it_matters": "If you're buying toys for kids or grandkids, you can feel more confident that major retailers are catching problems before products reach shelves. This shows companies are paying attention to safety."
+      "simple_summary": "Some toy companies made chatbots for kids that you can talk to. When stores tested these toys, the chatbots gave bad answers like dirty jokes and unsafe advice. The stores stopped selling them.",
+      "why_it_matters": "If you have grandchildren or know kids, this matters. Never buy AI chatbot toys for children without checking if they're safe first. This shows the technology still has serious problems."
     },
     {
       "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
       "source": "USA Today",
       "date": "2026-12-18T23:57:00.000Z",
-      "simple_summary": "Court papers show that Meta (the company behind Facebook) planned to scan millions of books without permission to train their AI system. The company wanted to use other people's written work to make their AI smarter.",
-      "why_it_matters": "This matters if you're an author or own writing of any kind. It shows big tech companies may try to use your work without asking. Courts are now looking into whether this is fair."
+      "simple_summary": "Court documents show that Meta planned to scan millions of books without permission to train their AI. They wanted to use other people's creative work to teach their computer how to think.",
+      "why_it_matters": "If you're an author or sell books, this affects you. This is a reminder that big tech companies sometimes try to use people's work without paying them. Writers are fighting back legally."
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "source": "TechCrunch",
       "date": "2026-12-18T23:43:27.000Z",
-      "simple_summary": "An investor at a big tech firm says he doesn't think AI will cause a major computer security disaster. He's not as worried about hackers breaking AI systems as some other people are.",
-      "why_it_matters": "This mostly matters to investors and technology professionals. There's nothing you need to do about it."
+      "simple_summary": "A big AI investor says he's not worried about AI causing cybersecurity problems. He thinks there are other things about AI that bother him more than hacking risks.",
+      "why_it_matters": "This mostly matters to investors and technology experts. His opinion on what risks matter most is interesting to tech people but doesn't change what you should do."
     },
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "source": "The Verge",
       "date": "2026-12-18T23:04:08.000Z",
-      "simple_summary": "ChatGPT added a new feature that lets you control it by talking to your computer instead of typing. This voice mode is now available on Windows computers and some cheaper subscription plans.",
-      "why_it_matters": "If you have trouble typing, this gives you another way to use ChatGPT. You can now just talk to your computer and ask it questions."
+      "simple_summary": "ChatGPT added a voice control feature called Skydive that lets you talk to the AI using your voice. This feature is now available on Windows computers and also for cheaper subscription plans.",
+      "why_it_matters": "If you use ChatGPT on Windows, you can now try talking to it like you're talking to a person. This makes the tool easier to use if you like voice commands, though the basic technology hasn't changed."
     },
     {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "source": "The Verge",
       "date": "2026-12-18T22:37:33.000Z",
-      "simple_summary": "The U.S. government said that big tech companies must get permission before they buy small AI companies and hire their workers. These \"reverse acquihires\" (buying a startup mostly for its people and ideas) now need government approval like regular business deals do.",
-      "why_it_matters": "This mostly affects tech investors and business lawyers. If you run a small business, it doesn't change how you operate."
+      "simple_summary": "The government said that when big tech companies buy small AI companies mainly for their workers and ideas, those deals still need government approval. This is about making sure big companies don't get too powerful.",
+      "why_it_matters": "This mostly affects big tech companies and their business deals. If you own a small business that makes AI tools, this means buying your company might take longer for approval, but it doesn't directly change much for ordinary people."
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "source": "TechCrunch",
       "date": "2026-12-18T22:19:44.000Z",
-      "simple_summary": "A digital rights group created a free tool that removes AI-written summaries from Google Search results. They're asking Google to let everyone choose whether they want to see AI summaries or not.",
-      "why_it_matters": "If you use Google Search and don't like the AI summaries that appear, you can now use this free tool to remove them. This gives you more control over what you see."
+      "simple_summary": "A group that protects digital rights is pushing Google to let people turn off AI summaries in search results. They also made a free tool that removes these AI summaries from Google and Bing.",
+      "why_it_matters": "If you use Google Search and don't like the AI summaries that Google shows, you can now install this free tool to get rid of them. You have a choice in how much AI you use in your searches."
     },
     {
       "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
       "source": "The Guardian",
       "date": "2026-12-18T21:42:00.000Z",
-      "simple_summary": "A top AI researcher quit Google because he thinks the technology is moving too fast and poses serious risks. He compared potential problems to the Chernobyl nuclear disaster.",
-      "why_it_matters": "This shows experts disagree about how quickly AI should develop. It's a sign that smart people are paying attention to safety concerns."
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T20:48:26.000Z",
-      "simple_summary": "An AI company wants to slow down and be careful about building more powerful AI systems. But investors on Wall Street think the company will make huge money by doing the opposite and speeding up.",
-      "why_it_matters": "This mostly matters to investors betting money on AI companies. It doesn't affect your daily life or small business right now."
-    },
-    {
-      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
-      "source": "WSJ",
-      "date": "2026-12-18T20:04:00.000Z",
-      "simple_summary": "A news organization published a summary of major news stories from the year, including AI as one of the biggest topics. This is a general year-end review article.",
-      "why_it_matters": "This is just a news summary and doesn't describe any new event or change. There's nothing specific for you to know."
-    },
-    {
-      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5",
-      "source": "Georgetown University",
-      "date": "2026-12-18T16:32:19.000Z",
-      "simple_summary": "Georgetown University created guidelines for using AI that are based on values like honesty and fairness. The school is offering ideas for how organizations should handle AI responsibly.",
-      "why_it_matters": "If you care about ethics in technology, this shows educational institutions are thinking about the right way to build and use AI. For most people, this won't directly change anything."
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T16:00:00.000Z",
-      "simple_summary": "ChatGPT can now see through your phone's camera and answer questions about what it sees. You can point your phone at something and ask the AI to explain it or help you with it.",
-      "why_it_matters": "If you're stuck on a repair, trying to identify something, or need help reading something in your home, you can now show ChatGPT with your phone camera instead of describing it in words."
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge",
-      "date": "2026-12-18T13:00:03.000Z",
-      "simple_summary": "An AI company created an AI system that came up with tens of thousands of ideas about biology and medicine. The company is now offering money to real scientists to test whether these AI ideas actually work.",
-      "why_it_matters": "This matters mostly to scientists and medical researchers. For regular people, it might lead to new medical discoveries down the road, but nothing changes for you today."
+      "simple_summary": "A lead researcher at Google quit their job and warned that AI development is moving too fast and could cause major problems. They compared it to the Chernobyl disaster.",
+      "why_it_matters": "This shows that some experts inside Google worry about how fast AI is being built and deployed. It's a signal that smart people think we should be more careful, though experts disagree on how serious the risks really are."
     }
   ]
 }
