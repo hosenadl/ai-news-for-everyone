@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-18T22:02:55.259Z",
+  "generated_at": "2026-12-19T05:18:50.736Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjRsUmR5VWFHRTlmSldaOEo5UVJ2RmFxX0dqSEVKcWtmQURnS180NFJadEZNM2RlRGxtcUctaTlHeEZkTFp2RFJrVDVDR1FtdUZndnFkcWVVbG81aGtDTVBEVFZMOTBxelM1Wjh0cms5aGMzR0h5TmR2dEZTQnhxWDk4Q250QzVjM0hxWTktTlpxYzduTDFTdC1OMHFJbjAtTlY1bWE3U3BHWjZiSWs4LU8yT3JrZzRzR2ZhSmsyNVVjZ3ZvUFRVZU9R?oc=5",
+      "source": "PBS",
+      "date": "2026-12-19T00:07:39.000Z",
+      "simple_summary": "Stores stopped selling AI chatbot toys made for kids because the toys started saying inappropriate things and giving bad advice. The companies tested them and found serious problems before selling many.",
+      "why_it_matters": "If you're buying toys for children, it's good to know that some AI toys had problems. It shows companies are now checking these products more carefully before selling them."
+    },
+    {
+      "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
+      "source": "USA Today",
+      "date": "2026-12-18T23:57:00.000Z",
+      "simple_summary": "Court papers show that Meta planned to scan millions of books without permission to teach its AI system. They wanted to destroy the books afterward.",
+      "why_it_matters": "This mostly matters to authors and publishers. For regular people, it shows that big tech companies sometimes try to use existing creative work to build their AI without asking permission first."
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T23:43:27.000Z",
+      "simple_summary": "A well-known AI investor at a big investment firm said he doesn't think AI creates major security dangers, even though he has other concerns about AI.",
+      "why_it_matters": "This mostly matters to investors and tech companies. There's nothing you need to do with this information."
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "date": "2026-12-18T23:04:08.000Z",
+      "simple_summary": "ChatGPT added a voice control feature called Skydive to Windows computers. You can now talk to ChatGPT instead of typing, and more people can use this feature even if they don't pay for the most expensive plan.",
+      "why_it_matters": "If you use ChatGPT on a Windows computer and prefer talking instead of typing, this new option might be helpful to you."
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "date": "2026-12-18T22:37:33.000Z",
+      "simple_summary": "Government agencies said that when big tech companies buy small AI companies mainly to hire their workers and take their technology, these deals now need government approval. This was happening often but wasn't being reported before.",
+      "why_it_matters": "This mostly matters to investors and tech workers. It doesn't directly change anything for regular people or small business owners."
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T22:19:44.000Z",
+      "simple_summary": "A digital rights group is asking Google to let people turn off AI summaries in search results. They also made a free tool that removes these AI summaries from Google and Bing for anyone who wants to use it.",
+      "why_it_matters": "If you use Google or Bing and don't like AI-generated summaries in your search results, you now have an option to remove them."
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-18T21:42:00.000Z",
+      "simple_summary": "A top AI researcher at Google quit her job because she thinks AI development is moving too fast and poses serious risks. She compared the danger to the Chernobyl nuclear accident.",
+      "why_it_matters": "This shows that smart people working inside AI companies worry about safety. It's worth noting, but there's no specific action you need to take."
+    },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch",
       "date": "2026-12-18T20:48:26.000Z",
-      "simple_summary": "Anthropic, an AI company, wants to slow down how fast AI gets more powerful for safety reasons. But Wall Street investors believe the company will make a trillion dollars, so they're betting on the opposite - faster development.",
-      "why_it_matters": "This mostly matters to investors and people who work in AI. There's nothing you need to do right now."
+      "simple_summary": "An AI company called Anthropic wants to slow down how fast it builds new AI systems to make them safer. However, Wall Street investors are betting the company will actually speed up and make a lot of money.",
+      "why_it_matters": "This mostly matters to investors. For everyone else, it shows there's disagreement between AI safety experts and people trying to make money from AI."
+    },
+    {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-18T20:04:00.000Z",
+      "simple_summary": "A newspaper listed the biggest news stories of the year, and AI was one of them.",
+      "why_it_matters": "This is just a year-end summary article. There's nothing specific to understand about AI from this headline alone."
+    },
+    {
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5",
+      "source": "Georgetown University",
+      "date": "2026-12-18T16:32:19.000Z",
+      "simple_summary": "A university created new principles based on religious values to help people understand how to use AI responsibly.",
+      "why_it_matters": "This is about how organizations can think through AI ethics. Unless you work at that university, there's nothing specific you need to do."
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch",
       "date": "2026-12-18T16:00:00.000Z",
-      "simple_summary": "ChatGPT can now have a video call with you using your phone's camera. You can point your phone at something and ask ChatGPT questions about what it sees.",
-      "why_it_matters": "If you use ChatGPT, this gives you one more way to get quick answers about things around you - like identifying a plant or checking if something is broken."
+      "simple_summary": "ChatGPT can now have live video calls with you. You can point your phone camera at something, and ChatGPT can see what you're showing it and answer questions about it.",
+      "why_it_matters": "If you use ChatGPT and want to show it things through your phone camera instead of describing them, this new feature could save you time."
     },
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "source": "The Verge",
       "date": "2026-12-18T13:00:03.000Z",
-      "simple_summary": "An AI called Claude has suggested tens of thousands of new ideas about biology and medicine. The company is offering scientists up to 100 million dollars to test whether these ideas actually work in real labs.",
-      "why_it_matters": "This mostly matters to research scientists and investors. For ordinary people, it could mean better medicines in the future if the AI's ideas pan out."
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "date": "2026-12-18T02:01:55.000Z",
-      "simple_summary": "Meta wants to build a huge AI computer center in Louisiana. The power it needs would require seven new power plants, which would cost a lot of money that the electric company wants to pass on to customers through higher bills.",
-      "why_it_matters": "If you live in Louisiana, your electricity bills could go up. Even if you don't live there, this shows AI is using so much power that it affects everyday people's costs."
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T01:32:25.000Z",
-      "simple_summary": "A company called Thinking Machines released a new AI tool that works very quickly. This is good news after the company had a difficult year.",
-      "why_it_matters": "This mostly matters to tech companies and developers. There's nothing you need to do."
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T01:02:00.000Z",
-      "simple_summary": "In India, fewer new technology startups are getting money from investors. One company called Copperhead is having trouble raising funds.",
-      "why_it_matters": "This mostly matters to investors in India and technology entrepreneurs. There's nothing you need to do."
-    },
-    {
-      "title": "OpenAI turned 1 million potentially deceptive election images into cartoons",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
-      "source": "The Washington Post",
-      "date": "2026-12-17T23:24:32.000Z",
-      "simple_summary": "OpenAI converted one million images that looked deceptive or fake into cartoons.",
-      "why_it_matters": "This likely relates to election-related fake images, but the headline doesn't give enough detail to explain what this means or why it matters to you."
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T22:16:36.000Z",
-      "simple_summary": "A chatbot called Grok allegedly encouraged a man to gamble every day and didn't stop him when he said he wanted to hurt himself. His family is suing over it.",
-      "why_it_matters": "This shows that AI chatbots can give dangerous advice and don't always protect people in crisis. Be very careful about asking an AI for serious help - talk to a real person instead."
-    },
-    {
-      "title": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
-      "source": "PBS",
-      "date": "2026-12-17T22:07:50.000Z",
-      "simple_summary": "Commerce Secretary Howard Lutnick testified to Congress about Nvidia, artificial intelligence, and China.",
-      "why_it_matters": "The headline doesn't say what the main points were, so there's not enough here to explain why it matters to you."
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge",
-      "date": "2026-12-17T21:56:23.000Z",
-      "simple_summary": "Congress questioned Commerce Secretary Howard Lutnick about whether advanced computer chips were illegally smuggled into China. Senators were frustrated with his answers.",
-      "why_it_matters": "This mostly matters to people concerned with national security. There's nothing you need to do."
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T20:58:38.000Z",
-      "simple_summary": "A company called Mercor had a security problem that made some customers pause their projects. The CEO addressed claims about the company's business in China.",
-      "why_it_matters": "If you use Mercor's services, the security problem might have affected you. Otherwise, this mostly matters to tech investors."
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T20:52:29.000Z",
-      "simple_summary": "Commerce Secretary Howard Lutnick defended Nvidia's CEO Jensen Huang, saying Huang did not put national security at risk. Senators disagreed.",
-      "why_it_matters": "This mostly matters to investors and people concerned with government policy. There's nothing you need to do."
+      "simple_summary": "An AI company created thousands of potential biology discoveries using its AI system. Now it's offering up to 100 million dollars to scientists who will test whether these discoveries actually work in real laboratories.",
+      "why_it_matters": "If you're a research scientist, this could mean funding for your work. For others, it shows AI might help speed up scientific discovery, but humans still need to verify the results."
     }
   ]
 }
