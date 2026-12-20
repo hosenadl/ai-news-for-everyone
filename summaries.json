@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:08:36.526Z",
+  "generated_at": "2026-12-20T12:26:05.780Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
@@ -7,96 +7,96 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5",
       "source": "BBC",
       "date": "2026-12-19T23:05:29.000Z",
-      "simple_summary": "A student's exam results raised questions about whether AI was used to cheat. This story involves a tragedy and concerns about AI in education.",
-      "why_it_matters": "If you have grandchildren in school, this shows why schools are worried about students using AI to do their work for them."
+      "simple_summary": "A student's unusually good exam scores made people wonder if he used AI to cheat. He has since died.",
+      "why_it_matters": "This doesn't affect you directly. It's a sad story about how AI can create suspicion, but the main issue here is the tragedy itself, not the technology."
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
       "date": "2026-12-19T20:43:28.000Z",
-      "simple_summary": "The Federal Aviation Administration put a new AI system called SMART into air traffic control towers too quickly. The workers who use it every day say they are confused and frustrated by how it works.",
-      "why_it_matters": "If you fly on airplanes, you should know that the people managing air traffic around planes may need more time to learn new tools before they use them regularly."
+      "simple_summary": "Air traffic controllers say a new AI tool called SMART was put into use too quickly. It is confusing the people who work with it every day.",
+      "why_it_matters": "If you fly in airplanes, this matters. The people controlling planes in the sky are frustrated with their new AI tool, which could affect safety."
     },
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch",
       "date": "2026-12-19T20:05:57.000Z",
-      "simple_summary": "A company called Anthropic is making decisions about which AI research to allow or restrict. Some people think this is about safety. Others think it is partly about hurting their competitors.",
-      "why_it_matters": "This mostly matters to investors and AI engineers. There is nothing you need to do."
+      "simple_summary": "Anthropic, a company that makes AI, is making choices about what its AI can and cannot do. Some people think this is for safety reasons, while others think it's just to hurt competing companies.",
+      "why_it_matters": "This mostly matters to investors and other AI companies. It doesn't change what AI tools you can use."
     },
     {
       "title": "The year AI got better, and the backlash got worse",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge",
       "date": "2026-12-19T15:00:00.000Z",
-      "simple_summary": "An AI reporter at The Verge reviewed how AI technology improved a lot this year while public worry about AI also grew stronger.",
-      "why_it_matters": "This is a summary of trends rather than a specific event. AI is becoming more powerful and more people are asking harder questions about whether that is good."
+      "simple_summary": "A reporter reviewed how AI changed in a whole year. AI became more powerful and capable, but more people also started complaining about it.",
+      "why_it_matters": "This is just a year-end summary with no specific news. It reflects that AI improved but people have mixed feelings about it."
     },
     {
       "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
       "source": "ABC7 Chicago",
       "date": "2026-12-19T14:27:25.000Z",
-      "simple_summary": "An engineer at Google quit his job. He and another engineer who left earlier had concerns about artificial intelligence.",
-      "why_it_matters": "When smart people working inside big tech companies decide to leave over safety concerns, it may be worth paying attention to why."
+      "simple_summary": "An engineer at Google quit his job. He had concerns about AI safety, following another engineer's recent departure.",
+      "why_it_matters": "This mostly matters to investors watching Google. It suggests some Google employees worry about how the company is building AI."
     },
     {
       "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
       "source": "Bloomberg",
       "date": "2026-12-19T14:00:00.000Z",
-      "simple_summary": "A news story mentions a big debate about whether money spent on AI will work out well or be wasted. The amount being discussed is 4.5 trillion dollars.",
-      "why_it_matters": "This mostly matters to investors and business leaders thinking about which companies to bet on. There is nothing you need to do right now."
+      "simple_summary": "Financial experts are debating whether trillions of dollars should keep going into AI companies or if there might be a slowdown coming.",
+      "why_it_matters": "This mostly matters to investors and stock traders. It doesn't affect what AI tools you can use in your business."
     },
     {
       "title": "Of course AI can’t make GTA VI",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "source": "The Verge",
       "date": "2026-12-19T14:00:00.000Z",
-      "simple_summary": "A major new video game called Grand Theft Auto VI came out and was made by real people, not by AI. The article points out that creating this game required careful human work and creativity.",
-      "why_it_matters": "This shows that AI cannot yet replace artists and designers who create detailed entertainment, though AI can help with smaller tasks."
+      "simple_summary": "Grand Theft Auto VI is a huge new video game made by people, not by AI. The article says that AI cannot create something with this level of quality and detail.",
+      "why_it_matters": "This matters if you create things or manage creative people. It shows that AI still cannot replace humans for complex creative work like making big video games."
     },
     {
       "title": "Our favorite Installer things of 2026",
       "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "source": "The Verge",
       "date": "2026-12-19T13:00:00.000Z",
-      "simple_summary": "A technology newsletter listed their favorite things and products from 2026. The piece mentions AI computers and other gadgets.",
-      "why_it_matters": "Without more details from the article, it is hard to say what matters here. This seems like a general roundup of tech products."
+      "simple_summary": "This is a newsletter listing favorite products and interesting things from the year. It mentions AI computers and other gadgets.",
+      "why_it_matters": "This is just a fun gift guide with no specific news you need to know."
     },
     {
       "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIWl8zZEYyd253dG83azMySHJpRHlxM1NOLTlOR0QxNE5pWnVSeVJZR2gzN1pBTktVUWVfVGQwamhtWldBOFdVYU1oT2xadjZBSlBNTWtjVFhmdDVyWHR6eG9qVDA4ZE9TSjlZcGRqWUxNZzhHTmx4cnprbEo?oc=5",
       "source": "Futurism",
       "date": "2026-12-19T11:51:00.000Z",
-      "simple_summary": "An article looks at different ways that AI could cause serious problems in the future.",
-      "why_it_matters": "It is worth understanding potential risks. However, the headline alone does not tell us which risks are most likely or what you should do about them."
+      "simple_summary": "An article discusses different ways that advanced AI could actually cause serious problems in the real world.",
+      "why_it_matters": "This is worth reading if you worry about AI risks, but it's about future possibilities, not something happening right now."
     },
     {
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
       "source": "NPR",
       "date": "2026-12-19T10:00:00.000Z",
-      "simple_summary": "Former workers at two AI companies, OpenAI and Anthropic, say their bosses cared more about winning and getting ahead than about making AI safe.",
-      "why_it_matters": "If you use AI tools, you should know that the people building them may face pressure to move fast instead of stopping to check for problems."
+      "simple_summary": "Former employees at OpenAI and Anthropic say their companies cared more about winning against competitors than about making sure their AI was safe.",
+      "why_it_matters": "This suggests that major AI companies may not be as careful about safety as they claim. It's a question to watch as these tools become more common."
     },
     {
       "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5",
       "source": "Gizmodo",
       "date": "2026-12-19T04:02:57.000Z",
-      "simple_summary": "A researcher who studied safety at Google DeepMind quit his job and warned that AI could cause a disaster similar to the Chernobyl nuclear accident.",
-      "why_it_matters": "When someone who worked inside a major AI company warns about serious danger, it is a signal that experts have real concerns about how fast this technology is moving."
+      "simple_summary": "A researcher who worked on AI safety at Google left his job. He warned that AI could cause a disaster as big as the Chernobyl nuclear accident.",
+      "why_it_matters": "This suggests some experts are very worried about how powerful AI is becoming. It's serious concern from an insider at a major company."
     },
     {
       "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
       "source": "The New York Times",
       "date": "2026-12-19T03:21:01.000Z",
-      "simple_summary": "Behind the scenes, officials at the Federal Aviation Administration are pushing to let AI handle some of the work that air traffic controllers do now.",
-      "why_it_matters": "If you fly, you should know that there are ongoing efforts to put more of the job of managing airplane traffic into AI systems, even while some controllers say they are not ready."
+      "simple_summary": "Federal Aviation Administration leaders are discussing giving AI more control over some tasks that air traffic controllers do now.",
+      "why_it_matters": "If this happens, your flights could be managed partly by AI. It's too early to know if this is good or bad, but it shows AI is moving into critical jobs like air traffic control."
     }
   ]
 }
