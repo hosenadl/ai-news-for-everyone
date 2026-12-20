@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-20T12:26:05.780Z",
+  "generated_at": "2026-12-20T21:39:48.544Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T21:05:06.000Z",
+      "simple_summary": "The U.S. Senate passed a law that controls which countries can buy American computer chips, especially the most powerful ones. The House might vote on it soon.",
+      "why_it_matters": "This mostly matters to investors and large tech companies. As an ordinary person or small business owner, you will not need to do anything about this."
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T17:26:34.000Z",
+      "simple_summary": "An actor named Timothée Chalamet hosted a TV show and used his closing speech to ask the AI industry to be more careful and responsible about how AI is built.",
+      "why_it_matters": "This is mostly a celebrity comment on a topic people are discussing. It does not change anything about how AI works or affects you today."
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T16:10:00.000Z",
+      "simple_summary": "A wealthy investor is very excited about AI and is spending a lot of money to build an imaginary world on his computer, partly run by an AI program. He even turned his house over to AI to control.",
+      "why_it_matters": "This is about one rich person's hobby. It does not affect ordinary people or small businesses."
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "date": "2026-12-20T11:59:15.000Z",
+      "simple_summary": "OpenAI says its AI program solved a very difficult math problem that mathematicians have been trying to solve for many years. If this is true, it would be a big deal in math.",
+      "why_it_matters": "This is mostly important to mathematicians and universities. It does not affect your daily life or small business work."
+    },
     {
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5",
       "source": "BBC",
       "date": "2026-12-19T23:05:29.000Z",
-      "simple_summary": "A student's unusually good exam scores made people wonder if he used AI to cheat. He has since died.",
-      "why_it_matters": "This doesn't affect you directly. It's a sad story about how AI can create suspicion, but the main issue here is the tragedy itself, not the technology."
+      "simple_summary": "A news story about a student whose exam scores were very high, which made people wonder if he cheated using AI, but then something tragic happened.",
+      "why_it_matters": "Without more details, it is hard to say what this means. It seems to be about cheating concerns in schools, which matters if you have students in your life."
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
       "date": "2026-12-19T20:43:28.000Z",
-      "simple_summary": "Air traffic controllers say a new AI tool called SMART was put into use too quickly. It is confusing the people who work with it every day.",
-      "why_it_matters": "If you fly in airplanes, this matters. The people controlling planes in the sky are frustrated with their new AI tool, which could affect safety."
+      "simple_summary": "Air traffic controllers who guide planes say that the FAA added an AI tool too quickly without enough training. Workers say the new system makes them confused and frustrated.",
+      "why_it_matters": "If you fly in airplanes, this matters because it affects how safely planes are guided. The system needs to work better before it helps everyone."
     },
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch",
       "date": "2026-12-19T20:05:57.000Z",
-      "simple_summary": "Anthropic, a company that makes AI, is making choices about what its AI can and cannot do. Some people think this is for safety reasons, while others think it's just to hurt competing companies.",
-      "why_it_matters": "This mostly matters to investors and other AI companies. It doesn't change what AI tools you can use."
+      "simple_summary": "Anthropic, a company that makes AI, is making choices about what its AI can and cannot do. Some people say this is for safety reasons. Other people say it is to block their competitors from doing certain things.",
+      "why_it_matters": "This is mostly a business disagreement between tech companies. It does not change how you use AI tools in your daily life."
     },
     {
       "title": "The year AI got better, and the backlash got worse",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge",
       "date": "2026-12-19T15:00:00.000Z",
-      "simple_summary": "A reporter reviewed how AI changed in a whole year. AI became more powerful and capable, but more people also started complaining about it.",
-      "why_it_matters": "This is just a year-end summary with no specific news. It reflects that AI improved but people have mixed feelings about it."
+      "simple_summary": "A news reporter reviewed the whole year of AI changes and says AI got much more powerful and capable, but people also became more upset and worried about it.",
+      "why_it_matters": "This is a summary of how AI has changed throughout the year. Many people are asking questions about whether AI is good or bad, so it makes sense to pay attention."
     },
     {
       "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
       "source": "ABC7 Chicago",
       "date": "2026-12-19T14:27:25.000Z",
-      "simple_summary": "An engineer at Google quit his job. He had concerns about AI safety, following another engineer's recent departure.",
-      "why_it_matters": "This mostly matters to investors watching Google. It suggests some Google employees worry about how the company is building AI."
+      "simple_summary": "An engineer at Google quit his job because he has concerns about artificial intelligence. Another Google engineer left earlier for similar reasons.",
+      "why_it_matters": "When smart people working inside AI companies leave because they are worried, it is worth paying attention to. This suggests there are real concerns about how AI is being developed."
     },
     {
       "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
       "source": "Bloomberg",
       "date": "2026-12-19T14:00:00.000Z",
-      "simple_summary": "Financial experts are debating whether trillions of dollars should keep going into AI companies or if there might be a slowdown coming.",
-      "why_it_matters": "This mostly matters to investors and stock traders. It doesn't affect what AI tools you can use in your business."
+      "simple_summary": "There is a big debate about whether the world should spend 4.5 trillion dollars on AI development or take a break and slow down.",
+      "why_it_matters": "This is mostly a debate among investors and governments. How much money gets spent on AI might affect prices of technology products over time, but you do not need to do anything right now."
     },
     {
       "title": "Of course AI can’t make GTA VI",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "source": "The Verge",
       "date": "2026-12-19T14:00:00.000Z",
-      "simple_summary": "Grand Theft Auto VI is a huge new video game made by people, not by AI. The article says that AI cannot create something with this level of quality and detail.",
-      "why_it_matters": "This matters if you create things or manage creative people. It shows that AI still cannot replace humans for complex creative work like making big video games."
+      "simple_summary": "A very popular new video game called Grand Theft Auto VI was made by real people with lots of planning and care. The article says that AI did not make this game, and that human creativity still matters.",
+      "why_it_matters": "This is mostly interesting to gamers and people in the entertainment industry. It shows that big, complicated creative projects still need humans, not just AI."
     },
     {
       "title": "Our favorite Installer things of 2026",
       "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "source": "The Verge",
       "date": "2026-12-19T13:00:00.000Z",
-      "simple_summary": "This is a newsletter listing favorite products and interesting things from the year. It mentions AI computers and other gadgets.",
-      "why_it_matters": "This is just a fun gift guide with no specific news you need to know."
-    },
-    {
-      "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIWl8zZEYyd253dG83azMySHJpRHlxM1NOLTlOR0QxNE5pWnVSeVJZR2gzN1pBTktVUWVfVGQwamhtWldBOFdVYU1oT2xadjZBSlBNTWtjVFhmdDVyWHR6eG9qVDA4ZE9TSjlZcGRqWUxNZzhHTmx4cnprbEo?oc=5",
-      "source": "Futurism",
-      "date": "2026-12-19T11:51:00.000Z",
-      "simple_summary": "An article discusses different ways that advanced AI could actually cause serious problems in the real world.",
-      "why_it_matters": "This is worth reading if you worry about AI risks, but it's about future possibilities, not something happening right now."
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-      "source": "NPR",
-      "date": "2026-12-19T10:00:00.000Z",
-      "simple_summary": "Former employees at OpenAI and Anthropic say their companies cared more about winning against competitors than about making sure their AI was safe.",
-      "why_it_matters": "This suggests that major AI companies may not be as careful about safety as they claim. It's a question to watch as these tools become more common."
-    },
-    {
-      "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5",
-      "source": "Gizmodo",
-      "date": "2026-12-19T04:02:57.000Z",
-      "simple_summary": "A researcher who worked on AI safety at Google left his job. He warned that AI could cause a disaster as big as the Chernobyl nuclear accident.",
-      "why_it_matters": "This suggests some experts are very worried about how powerful AI is becoming. It's serious concern from an insider at a major company."
-    },
-    {
-      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-19T03:21:01.000Z",
-      "simple_summary": "Federal Aviation Administration leaders are discussing giving AI more control over some tasks that air traffic controllers do now.",
-      "why_it_matters": "If this happens, your flights could be managed partly by AI. It's too early to know if this is good or bad, but it shows AI is moving into critical jobs like air traffic control."
+      "simple_summary": "A magazine published its favorite things and products from the year 2026, including items about AI computers and other cool gadgets.",
+      "why_it_matters": "This is a shopping and lifestyle guide. If you are interested in new technology products, you might enjoy reading what experts recommend, but nothing here requires you to take action."
     }
   ]
 }
