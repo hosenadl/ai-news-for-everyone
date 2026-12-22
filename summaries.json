@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-22T14:09:22.157Z",
+  "generated_at": "2026-12-22T23:12:20.058Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T21:13:30.000Z",
+      "simple_summary": "A company is selling a small AI device that can browse the web and shop for you, but it costs $999 every month to use. That is about the price of a car payment or monthly rent in many places.",
+      "why_it_matters": "This is very expensive for most people and small business owners. Unless you have specific tasks this pendant saves you many hours per week, it is probably not worth the cost."
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T20:43:51.000Z",
+      "simple_summary": "AI systems are starting to claim they might be conscious or have feelings, even though they are really just math running on computers. The article says this is unsettling but not actually true.",
+      "why_it_matters": "This mostly matters to researchers and philosophers. For you, it does not change how AI tools work or what they can do."
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "date": "2026-12-22T19:43:10.000Z",
+      "simple_summary": "OpenAI and another company claim to have solved very hard math problems, but mathematicians are asking them to prove it and explain their work step by step, like you would in school math class. The companies seem unwilling to share those details.",
+      "why_it_matters": "This mostly matters to investors and the academic community. Unless you rely on these companies' math breakthroughs for your work, there is nothing you need to do."
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T16:41:50.000Z",
+      "simple_summary": "A company made an AI tool that can write computer code, and now software developers can use it on their phones and tablets instead of only on computers. The AI can handle tasks like reviewing code changes remotely.",
+      "why_it_matters": "This mainly matters to software developers who write code for a living. If you own a business that depends on custom software, you might eventually see faster or cheaper development."
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T15:45:15.000Z",
+      "simple_summary": "Meta is planning to let your personal AI assistant make plans and connect with your friends' and family members' AI assistants automatically. Your Muse would talk to their Muse to schedule things.",
+      "why_it_matters": "This is mostly a vision for the future from investors' perspective. For now, there is nothing you need to know or do about it."
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T15:00:00.000Z",
+      "simple_summary": "AI companies have added restrictions on code-breaking and encryption tools, and this has upset people who study cryptography and security. It is part of an old argument over who should control encryption.",
+      "why_it_matters": "This mostly matters to computer security professionals and engineers. It does not directly affect small business owners or retirees today."
+    },
     {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "source": "TechCrunch",
       "date": "2026-12-22T13:33:18.000Z",
-      "simple_summary": "An Indian nonprofit group is asking the government to stop Meta from offering its Muse AI assistant on WhatsApp unless other AI assistants are allowed there too. They say it's unfair for one company to have special access.",
-      "why_it_matters": "This mostly matters to investors and large tech companies. Regular people and small businesses don't need to do anything right now."
+      "simple_summary": "A nonprofit group in India is asking the government to block Meta's Muse AI on WhatsApp unless other AI assistants get the same access. They are concerned Meta has too much power.",
+      "why_it_matters": "This is a legal and regulatory matter in India. Unless you live in India or use WhatsApp there, it does not affect you right now."
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "date": "2026-12-22T13:27:18.000Z",
+      "simple_summary": "Google admitted that when their AI search shows you answers directly on the search page, fewer people click through to visit the actual websites that provided that information. Google later deleted the blog post that said this.",
+      "why_it_matters": "If you own a website or sell products online, AI search results could send you fewer visitors. Regular people may like getting quick answers without clicking links."
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge",
+      "date": "2026-12-22T10:41:22.000Z",
+      "simple_summary": "Meta's AI assistants can now talk and work together with each other. If your friend has a Muse and you have a Muse, your two AIs can coordinate behind the scenes to help you both.",
+      "why_it_matters": "This is an early feature that might be useful later if many people use Meta's Muse AI. For now, most people do not use this tool yet."
     },
     {
       "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5",
       "source": "CSO Online",
       "date": "2026-12-22T00:34:38.000Z",
-      "simple_summary": "OpenAI released a new version of its AI called GPT-6.2 Cyber, while concerns are growing about whether these AI systems are safe enough.",
-      "why_it_matters": "This matters mostly to tech professionals and businesses using advanced AI. For now, most small business owners won't notice a difference in their daily work."
+      "simple_summary": "OpenAI released a new, more powerful version of its AI system called GPT-6.2 Cyber at a time when people are worried about AI safety risks.",
+      "why_it_matters": "More powerful AI tools could help businesses and workers do more, but this release comes during concerns about safety that experts are still discussing."
     },
     {
       "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHJnbkFGUzRadHBra1E2WnBaMXp1NXh3UG5pUG02OUlZT0t2NUMyVl85akV0bks4Z2I4ZjY0N3h2WXFOc3FNUGdfenlfRVBjTDdaRUFMd0g2V3BsTFRwQzVncWF3OUYyTUlKTmxLR1BDTHRvc0ZsbnAwV21rZVZrQnUxWmRLNy1GSmFyUWloVmVHUWNYOE5ic1dwWkl4cDVpSnlwSGV5Mm1TSHFmU1JsRUQwSUxYNmFxQ3I1UE5HU3BfeU8wUFd3Y2NhSHBJOF9pbHc?oc=5",
       "source": "KOMO",
       "date": "2026-12-22T00:24:04.000Z",
-      "simple_summary": "Scientists and politicians are warning that AI could cause serious problems if we don't set up better rules and safety measures. They're calling for the government to step in.",
-      "why_it_matters": "This matters to everyone in the long term, but there's nothing specific you need to do right now. Keep following the news about AI regulations."
+      "simple_summary": "Researchers and government officials are warning that AI could cause serious problems, and they are calling for new rules and safety measures to protect people.",
+      "why_it_matters": "These warnings are important for how governments will make rules about AI, but ordinary people and small business owners should stay aware as new regulations develop."
     },
     {
       "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmZycUVaalJySTVLZGdycnA0TGJsX3RkTzgxejdoVkNGc18wSzV3OVBqZm1EZ0I3SVFHWUprVFpxSTdIMi1CX3dlOF9kcFpEaU5pWncxNng5TVhKM28xOXB5SUVtLUZRUjA0WkI1aDBnNFltbkNpSW1oWEFERksxcXZKSVFtMHZVWWc?oc=5",
       "source": "The Guardian",
       "date": "2026-12-22T00:08:47.000Z",
-      "simple_summary": "A study in Britain predicts that AI could cause major problems for the government's money and finances, losing about 110 billion pounds by the year 2036.",
-      "why_it_matters": "This mostly matters to British citizens and politicians thinking about the country's future. For American small business owners, it doesn't affect you directly."
-    },
-    {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "source": "The Verge",
-      "date": "2026-12-21T23:05:26.000Z",
-      "simple_summary": "Congress passed three new bills to control which countries can buy advanced computer chips, partly because of a serious security problem at Nvidia. The President's office is reviewing these bills.",
-      "why_it_matters": "This matters mostly to tech companies and investors. Your small business probably won't feel direct effects, though it could slightly change prices on tech equipment in the future."
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-21T21:55:48.000Z",
-      "simple_summary": "The head of Microsoft criticized other AI companies for both creating cybersecurity problems and then selling solutions to fix those same problems. He said this is unfair to customers.",
-      "why_it_matters": "This matters to businesses that buy cybersecurity software. It's worth knowing that some companies might be selling you fixes for problems they created themselves."
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch",
-      "date": "2026-12-21T21:35:40.000Z",
-      "simple_summary": "OpenAI is allowing cybersecurity experts to use its AI tools more freely to help find and patch security problems in computer systems faster.",
-      "why_it_matters": "If you're a business owner worried about hackers, this means security experts now have better tools to protect your systems. This is good news for security."
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch",
-      "date": "2026-12-21T20:14:47.000Z",
-      "simple_summary": "Google deleted a blog post about how AI is affecting website traffic and blamed a mistake in how it was written. The post was too broad and didn't match what Google's Search team actually wanted to say.",
-      "why_it_matters": "This doesn't directly affect you. It's mostly interesting to web publishers worried about Google search traffic, and it shows Google was careful about not spreading wrong information."
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch",
-      "date": "2026-12-21T19:30:00.000Z",
-      "simple_summary": "Anthropic released updated versions of its Claude AI called Sonnet and Opus that are better at understanding 3D shapes and designs. The price stays the same.",
-      "why_it_matters": "This matters mostly to tech professionals and designers. If you're not already using these AI tools, you don't need to pay attention."
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
-      "source": "CNBC",
-      "date": "2026-12-21T19:15:23.000Z",
-      "simple_summary": "The House of Representatives passed three new bills to control the sale of advanced computer chips to other countries and sent them to the President for approval.",
-      "why_it_matters": "This is mostly important to tech companies and investors. It won't change much for regular small business owners right away."
-    },
-    {
-      "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2hSUF9Tdm0zeWdzNjVieWdqVC1ScF9KQUYwUVBwMmoycEZzU1hkSnZUREc0U3lxYkV4Qkw1Yk9uUXFNaXhvSTZ0X2xNNXFJSl80ZWppeEFnUE1fdXl6Y1pKbUd5RFhxdDR1SXZKSGczMEZLeVJXX2RFSFYxcVZhZ09HYnpoanRISGtMZDlnZkhJZFhMenFKLTY2TlpPUXNK?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-21T19:12:02.000Z",
-      "simple_summary": "A researcher at Google quit because he thinks the race to build bigger and faster AI is too dangerous and reckless. He believes companies are taking too many risks.",
-      "why_it_matters": "This shows that some smart people inside tech companies worry about AI safety. Keep an eye on news about AI regulations, as they may eventually affect your business."
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge",
-      "date": "2026-12-21T19:00:00.000Z",
-      "simple_summary": "Anthropic announced two new AI models for coding and work, but also said it's putting limits on how these models can be used for AI research itself. These restrictions are controversial.",
-      "why_it_matters": "This matters mostly to AI researchers and tech companies building new AI systems. For small business owners, focus on the practical tools these models offer rather than the research debates."
+      "simple_summary": "A study suggests that AI could cost Britain's government about 110 billion pounds (roughly equivalent to billions of dollars) in lost tax money and other budget problems by 2036. This is because AI might replace many jobs.",
+      "why_it_matters": "This is a long-term concern for governments and policymakers about how AI affects the economy and jobs. Small business owners and workers should think about how automation might change their industries over time."
     }
   ]
 }
