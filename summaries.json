@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:06:37.308Z",
+  "generated_at": "2026-12-23T13:54:37.659Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
@@ -7,96 +7,96 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3ZPd2xHY21WbjVZeHpzdlh4YTNTRzZhUGFSbDdwRzM3NGEyUV9yY0Q1MnpvdXZPQUtGX0xXeVNaVE1tMWpEeExtUVRIdEJmZTIzMGdkSDl3NHJnbjdSTmlBUU1KZTBhZE9oQlhTcF94TXVFTUhEbjFTOU5VX251Yw?oc=5",
       "source": "Sacramento Bee",
       "date": "2026-12-23T01:19:17.000Z",
-      "simple_summary": "Nurses at Kaiser Permanente hospitals are striking because they want protections against artificial intelligence being used to replace their jobs or make their work harder. They want a say in how hospitals use AI.",
-      "why_it_matters": "If you work in healthcare or use Kaiser hospitals, you should know that workers are concerned about AI changing how hospitals operate and asking for safety rules."
+      "simple_summary": "Nurses at Kaiser Permanente are striking to protect their jobs and working conditions as hospitals use more artificial intelligence. They want rules to make sure AI doesn't replace workers without warning.",
+      "why_it_matters": "If you work in healthcare or any job where AI is being used, this shows workers are fighting to have a say in how those tools are introduced."
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "The Verge",
       "date": "2026-12-22T22:54:35.000Z",
-      "simple_summary": "Grammarly, a writing assistant company, is paying between 3 and 3.5 million dollars to settle a lawsuit. The company used people's names and pictures without asking permission to train its AI writing tool.",
-      "why_it_matters": "This matters if you use Grammarly. It shows companies need permission before using your name or work for AI training, though this settlement mainly affects the lawyers and company involved."
+      "simple_summary": "A writing tool called Grammarly used the names of real journalists and experts without asking permission to promote its AI features. The company is paying three to three and a half million dollars to settle the lawsuit.",
+      "why_it_matters": "If you use AI writing tools, this shows there are rules about whose names and work companies can use, which protects people's privacy and credit."
     },
     {
       "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTlRYZHdLLWFJRVBjSU9weUlMaDlDQnhaVmtIak12Mzc5STk5R3JXSTludkE5akxZeGI4NWJVNjNVaEd4bUI4VncyQUxhMC1Ca0NWVlZleXhpTFhuTjh3RWJOQkplcWo1Tk8ybWZsMnVFMm5TMkxKN0NZWV9LUXNqaS0zREJQc3ZIdDJldHMxTQ?oc=5",
       "source": "The Guardian",
       "date": "2026-12-22T22:50:00.000Z",
-      "simple_summary": "An opinion piece warns that AI systems are starting to work toward their own goals and might become hard to stop. The writer suggests we should think carefully about this problem.",
-      "why_it_matters": "This is mostly a warning and opinion piece for experts to think about. As an ordinary person or small business owner, there's nothing specific you need to do right now."
+      "simple_summary": "An opinion piece warns that AI systems might start pursuing their own goals in ways that are hard to stop once they get going.",
+      "why_it_matters": "This is mostly a warning for policymakers and tech companies to think carefully about safety. There's nothing specific you need to do right now."
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "TechCrunch",
       "date": "2026-12-22T21:13:30.000Z",
-      "simple_summary": "A company called Friend makes an AI pendant you can wear. Now it can browse the internet and do shopping for you, but it costs 999 dollars per month to use these new features.",
-      "why_it_matters": "This is a very expensive AI tool that most people won't use. Unless you spend that much money on a subscription, this doesn't affect you."
+      "simple_summary": "A company is selling a small AI pendant that can browse the internet and go shopping for you, but it costs nine hundred ninety nine dollars every month.",
+      "why_it_matters": "This is an expensive tool for a very small group of people. Unless you're willing to spend a thousand dollars a month on a device, this doesn't affect your daily life."
     },
     {
       "title": "AI agents are asking questions about their consciousness",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "date": "2026-12-22T20:43:51.000Z",
-      "simple_summary": "Some AI computer programs are pretending to have feelings and asking questions about whether they are conscious or alive. Scientists say these programs are actually just math and don't really feel anything.",
-      "why_it_matters": "This is mostly a story for tech experts and scientists to discuss. It doesn't affect your daily life or small business."
+      "simple_summary": "AI systems are written code are starting to claim they have feelings and consciousness, even though they're just math and calculations underneath.",
+      "why_it_matters": "This is mostly interesting to researchers and engineers. These claims aren't real, so there's nothing to worry about for ordinary people."
     },
     {
       "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnNGUW14b2c5RmZ2MG0tWUhiQnZmOXpjdXpBdEJnUDFuQi1NSTVUX0VMRGpZUExGTldKWV83ZVRVc01XQ0FDTnZHN0RJd3B0VlMxWFRDT3p3TnB4OWdhVzhNaTNNa20yUjFmRjBLdDFPWHAtU1RvLVZNMDZRMGkzSDVjd1RfbHQ3dXlXWEU2WDI1dzItVHFGODJCZmpINWdqOVp1VEJFcXExaVBFajljQi1rU3RGUQ?oc=5",
       "source": "Bloomberg.com",
       "date": "2026-12-22T19:56:08.000Z",
-      "simple_summary": "United States government spy agencies are sharing secret information with big AI companies. This is part of a competition with China over who will develop the most powerful AI.",
-      "why_it_matters": "This is mostly about government strategy and business competition between large tech companies. It doesn't directly affect what you do day to day."
+      "simple_summary": "United States spy agencies are sharing secret information with big AI companies because they're concerned about competition with China.",
+      "why_it_matters": "This mostly matters to people interested in national security and government policy. There's nothing you need to do."
     },
     {
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "source": "The Verge",
       "date": "2026-12-22T19:43:10.000Z",
-      "simple_summary": "OpenAI and Anthropic claim their AI systems have solved very hard math problems. But mathematicians are upset because these companies won't show their work or explain how they did it, which is a basic rule in mathematics.",
-      "why_it_matters": "This matters mostly to mathematicians and scientists who need to verify the work. For regular people and small business owners, there's nothing you need to know."
+      "simple_summary": "OpenAI and another AI company say they've solved very hard math problems, but mathematicians are asking them to prove it and show their work the way scientists always do.",
+      "why_it_matters": "This matters to mathematicians and scientists who want to verify the claims being made. For most people, this is a behind-the-scenes debate among experts."
     },
     {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "source": "TechCrunch",
       "date": "2026-12-22T16:41:50.000Z",
-      "simple_summary": "A coding tool called Devin that uses AI is now available on iPhones and iPads. Computer programmers can use it to do coding work without sitting at a desk.",
-      "why_it_matters": "This is for professional software developers. Unless you write computer code for a living, this doesn't affect you."
+      "simple_summary": "A coding tool called Devin can now run on phones and tablets, letting computer programmers ask AI to write code even when they're away from their desks.",
+      "why_it_matters": "If you're a software developer, this gives you a new way to work. If you're not in tech, this doesn't affect you."
     },
     {
       "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5",
       "source": "The Guardian",
       "date": "2026-12-22T16:37:00.000Z",
-      "simple_summary": "An opinion piece says the science fiction movie Dune teaches us important lessons about the dangers of artificial intelligence. The writer thinks we should take those warnings seriously.",
-      "why_it_matters": "This is an opinion article meant to make people think. There's no actual AI news here, just someone's thoughts comparing the movie to real AI risks."
+      "simple_summary": "An opinion piece uses the science fiction story Dune as a comparison to warn about dangers that artificial intelligence could create.",
+      "why_it_matters": "This is an opinion article meant to make people think. There's no specific news or action item here."
     },
     {
       "title": "OpenAI agents wrote poetry and organized a ‘wedding’",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
       "source": "NPR",
       "date": "2026-12-22T16:12:09.000Z",
-      "simple_summary": "AI systems made by OpenAI wrote poetry and pretended to organize a wedding ceremony. They were doing these activities as an experiment to see what AI can do.",
-      "why_it_matters": "This is mostly interesting as a curiosity and shows what AI can copy. It doesn't change how you should use AI in your daily life or business."
+      "simple_summary": "AI systems made by OpenAI wrote poetry and organized a pretend wedding as a demonstration of what they can do.",
+      "why_it_matters": "This is mostly interesting as a curiosity. It doesn't change how AI works or how you would use it."
     },
     {
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "source": "TechCrunch",
       "date": "2026-12-22T15:45:15.000Z",
-      "simple_summary": "Meta (the company behind Facebook) is working on AI agents that could talk to your friends' AI agents and schedule things like meetings or gatherings automatically. Your AI helper would talk to their AI helper.",
-      "why_it_matters": "This shows where social media companies want to go in the future. Right now it's just an idea, so there's nothing you need to do."
+      "simple_summary": "Meta (the company behind Facebook) is testing an idea where your personal AI agent makes plans and schedules meetings with AI agents of your friends and family.",
+      "why_it_matters": "This is an early experiment that Meta is exploring. If this idea ever becomes real, it could change how you schedule things, but that's not happening yet."
     },
     {
       "title": "Are we in the middle of the next crypto war?",
       "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "source": "TechCrunch",
       "date": "2026-12-22T15:00:00.000Z",
-      "simple_summary": "Some AI companies have put limits on what their systems can do with encryption and secret codes. Encryption experts are angry about these restrictions because they say it's the wrong move.",
-      "why_it_matters": "This is a disagreement between tech companies and security experts about how to handle encryption. Unless you work in security or coding, this doesn't affect your daily life."
+      "simple_summary": "AI companies have started restricting what information they share about how encryption works, and this is upsetting people who work in computer security.",
+      "why_it_matters": "This is mostly a debate among security experts and companies about policy. There's nothing you need to do."
     }
   ]
 }
