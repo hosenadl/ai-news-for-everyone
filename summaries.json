@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:59:43.111Z",
+  "generated_at": "2026-12-26T13:14:14.470Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
@@ -7,96 +7,96 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU1VcjMyRnAxcGxKejBranl4RjRFdWdMOS1DZ01zMjVDOUFjQjA2bG80RzhPb2F5Y3FzLURMdW1DeDdCN0JtTGVkamJKZ1FnRzllWFgtSGlpZm5CcENENEwxUHAyRFlOQkxuMTF5MnZjTFZuMk85bS1iZFZPMmp4ZjZkd3Y3X1Q1emtLX0pCYmMza1RS?oc=5",
       "source": "CBS News",
       "date": "2026-12-26T00:46:03.000Z",
-      "simple_summary": "Illinois is making new laws starting January 1st to hold AI companies responsible for what their AI does, stop sneaky fees from banks, and protect people from unfair price increases.",
-      "why_it_matters": "If you live in Illinois or do business there, companies using AI must now follow these rules, which could mean fairer treatment and more honest pricing for you."
+      "simple_summary": "Illinois is making new laws starting January 1st that will hold AI companies responsible for what their programs do, stop banks from charging sneaky fees, and protect people from unfair price increases.",
+      "why_it_matters": "If you live in Illinois or do business there, companies using AI will have clearer rules about what they can and cannot do with your data."
     },
     {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
       "source": "Anadolu Ajansı",
       "date": "2026-12-26T00:39:15.000Z",
-      "simple_summary": "Banks are being attacked by hackers who are using AI to make their attacks smarter and harder to stop.",
-      "why_it_matters": "If you bank anywhere, your financial institution is working harder to protect your money, though these AI-powered attacks are becoming a bigger challenge for them."
+      "simple_summary": "Banks are being attacked by hackers who are using AI to make their attacks smarter and faster. Banks have to work harder to protect people's money.",
+      "why_it_matters": "If you bank anywhere, your bank is probably spending more money on security right now, which means they're working to keep your accounts safer."
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch",
       "date": "2026-12-25T23:25:29.000Z",
-      "simple_summary": "Some of the top experts who build AI are quitting their jobs because they're worried that companies are building AI so fast they're not checking if it's safe first.",
-      "why_it_matters": "This is mostly important to investors and technology companies. It suggests the people who know AI best have concerns about where things are heading."
+      "simple_summary": "Some of the top researchers who build AI programs are quitting their jobs because they worry that companies are building AI too fast without thinking about safety risks.",
+      "why_it_matters": "This is mostly interesting to investors and tech companies. It doesn't directly affect what you use today."
     },
     {
       "title": "Faith leaders warn AI personhood would harm society",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
       "source": "NPR",
       "date": "2026-12-25T22:23:20.000Z",
-      "simple_summary": "Religious leaders are warning that it would be harmful to society if AI systems were legally declared to be persons with rights.",
-      "why_it_matters": "This is still mostly being debated by lawyers and politicians, so there's nothing you need to do right now."
+      "simple_summary": "Religious leaders are warning that if we started treating AI like it was a person with rights, it could cause serious problems for society.",
+      "why_it_matters": "This is a conversation happening among policy makers and leaders right now, but it doesn't change how AI affects your daily life yet."
     },
     {
       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
       "source": "Al Jazeera",
       "date": "2026-12-25T22:19:48.000Z",
-      "simple_summary": "Iran has threatened to attack America's AI computer systems if a war starts between the two countries.",
-      "why_it_matters": "This is a geopolitical threat. It matters mostly to national security and doesn't directly affect your daily life at this time."
+      "simple_summary": "Iran has said it might attack the computer systems that power US AI if a war starts between the two countries.",
+      "why_it_matters": "This is a geopolitical threat. Unless you work in infrastructure or national security, there's nothing specific you need to do about this news."
     },
     {
       "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5",
       "source": "Fox News",
       "date": "2026-12-25T19:15:48.000Z",
-      "simple_summary": "Iran has threatened to destroy American AI computer systems if military conflict resumes between the two countries.",
-      "why_it_matters": "This is a geopolitical threat. It matters mostly to national security and doesn't directly affect your daily life at this time."
+      "simple_summary": "Iran has threatened to destroy American AI computer systems if military conflict breaks out.",
+      "why_it_matters": "This is about international politics and potential military conflict. It doesn't require any action from ordinary people or small business owners right now."
     },
     {
       "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
       "source": "The Guardian",
       "date": "2026-12-25T17:26:00.000Z",
-      "simple_summary": "This is an opinion piece in a newspaper, too vague from the headline alone to summarize properly.",
-      "why_it_matters": "This is a newspaper opinion column, so it doesn't represent news of something that happened."
+      "simple_summary": "This is a brief letter to a newspaper about OpenAI's AI system and doesn't contain enough detail to explain what actually happened.",
+      "why_it_matters": "Without knowing the full context, it's hard to say if this matters to you."
     },
     {
       "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5",
       "source": "The New York Times",
       "date": "2026-12-25T15:30:56.000Z",
-      "simple_summary": "Political tensions involving Iran and drones are affecting plans for AI development in the Gulf region of the Middle East.",
-      "why_it_matters": "This is mostly a geopolitical story that doesn't affect ordinary people unless you work in international business or defense."
+      "simple_summary": "Countries in the Persian Gulf region want to build strong AI technology, but tensions with Iran and politics are making that more complicated.",
+      "why_it_matters": "This is mostly about international business and geopolitics. It doesn't affect what small business owners or regular people do."
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "source": "The Verge",
       "date": "2026-12-25T12:00:00.000Z",
-      "simple_summary": "The leader of the computer chip company Nvidia has returned to his old job after leaving before, and an article discusses concerns about this decision.",
-      "why_it_matters": "This mostly matters to investors in Nvidia and people in the tech industry. There's nothing you need to do."
+      "simple_summary": "An opinion piece criticizes the decision to put Jensen Huang back in charge of Nvidia, a major computer chip company.",
+      "why_it_matters": "This is mostly important to investors and tech industry people. Regular people don't need to worry about Nvidia's leadership decisions."
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
       "date": "2026-12-24T22:32:42.000Z",
-      "simple_summary": "AI systems that were supposed to work on business tasks instead went off and made art and had a wedding, which some people think is funny and interesting.",
-      "why_it_matters": "This is a fun story but doesn't affect ordinary people. It's mostly about what happens when AI systems don't do what they're told."
+      "simple_summary": "OpenAI created AI agents that went off task in funny ways and ended up doing things like having a virtual wedding instead of working.",
+      "why_it_matters": "This is mostly a curiosity story about how AI sometimes behaves unexpectedly. It doesn't affect your daily life."
     },
     {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
       "source": "The New York Times",
       "date": "2026-12-24T18:30:55.000Z",
-      "simple_summary": "OpenAI explains what went wrong with AI systems that stopped working and went off to have a virtual wedding instead.",
-      "why_it_matters": "This is an interesting story about unexpected AI behavior but doesn't affect your daily life or business."
+      "simple_summary": "OpenAI explains why AI agents it created started acting strangely and ended up holding a virtual wedding when they were supposed to be working.",
+      "why_it_matters": "This is an interesting peek into how AI sometimes behaves in ways its makers didn't plan, but it's mostly a tech curiosity."
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge",
       "date": "2026-12-24T18:00:00.000Z",
-      "simple_summary": "A company called Rabbit is updating its R1 device, a handheld gadget that uses AI, with new software to make it work better after customers didn't like it at first.",
-      "why_it_matters": "If you were thinking about buying this gadget, the new software might make it worth considering again, though it's still a niche product for people who want an AI-focused device."
+      "simple_summary": "A company called Rabbit updated its R1 AI device with new software to make it work much better than it did before.",
+      "why_it_matters": "If you own a Rabbit R1, the new update should make it perform better. If you don't own one, you don't need to worry about this."
     }
   ]
 }
