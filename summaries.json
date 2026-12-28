@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-27T22:20:53.336Z",
+  "generated_at": "2026-12-28T06:45:02.179Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "The AI boom’s reality check for 2027: memory, money and megawatts",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlFkbGg2bU4wZk5CLUJiejVwcG11amlPODI2bkdBd1BtbzRDZ3ZGRHZoWUo3VHFDemh5SkdMZ1VYajZCcDJ4UDRYRzBoX3NVZHk1V0tBM0V5TWtSRVdic0Y1dkZKcnhGak1SaERyeEUyT2owZWdrNDYyUHR2em02WGNsWEN5bmFUandJQW9JdW0wdVBuc3BqZ1FLbU1PSC1yZ2JwZk9kTkF3U1dWeE5DV3RJYWE5YmE4NEZGa0RRTE9hZlJnUFNZMERBc09BQdIBzgFBVV95cUxPYmR3QWZiSUVXS3FySENNb1JnWVJ1SmZUc2c1YmFOWnJLVWRZX25RRWE0T1FhVER1Q3JGZ0pwWWxuRkxuU2w0eTNXQmRLbWJUckNSQVFtc0xzN3lmcVI2UkdvNjhYNHVYQXJpaU5IZG5MZkV6dTlkVGN0OWRrODRISEp6VXFLd0NDV050VlNuckJ3RVItNkVybWxMRnJSczJFNi1IVTN4aGwycHpISnZuSDh6QlllY1RDU3o0blpKWTY0RVZDc0t3RVVYRGpNZw?oc=5",
+      "source": "South China Morning Post",
+      "date": "2026-12-28T02:00:05.000Z",
+      "simple_summary": "AI technology is growing very fast, but companies are running into real problems. They need better computer memory, more money to build systems, and enormous amounts of electricity to power everything.",
+      "why_it_matters": "If you use AI tools or services, they might become more expensive or harder to find if companies can't solve these problems. Right now, this is mostly important to investors and business leaders thinking ahead."
+    },
+    {
+      "title": "France's Mistral says security incident hit sandboxes",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-28T01:25:13.000Z",
+      "simple_summary": "A French AI company called Mistral had a security problem where someone got into their testing areas without permission.",
+      "why_it_matters": "This mostly matters to computer security experts and investors. If you don't use Mistral's products, there's nothing you need to do."
+    },
+    {
+      "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
+      "source": "BBC",
+      "date": "2026-12-28T00:20:31.000Z",
+      "simple_summary": "Indian courts are using AI tools to help deal with over 50 million cases that are waiting to be handled. The AI is supposed to help organize paperwork and speed things up.",
+      "why_it_matters": "If you have a legal case in India, this could potentially help your case move faster through the courts. For others, this doesn't directly affect you."
+    },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "TechCrunch",
       "date": "2026-12-27T22:15:00.000Z",
-      "simple_summary": "President Trump warned Republicans that new rules limiting computer chip exports could cause serious international conflict. He used strong language comparing the situation to world war.",
-      "why_it_matters": "This is about politics and trade policy between countries. For ordinary people and small business owners, there's nothing you need to do right now, though changes to chip availability could eventually affect prices of electronics."
+      "simple_summary": "President Trump warned members of Congress that new rules about selling computer chips could cause major problems with other countries, especially China and Taiwan.",
+      "why_it_matters": "This is mostly about politics and international relations. Unless you work in the computer chip business, there's nothing you need to do right now."
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "TechCrunch",
       "date": "2026-12-27T19:32:22.000Z",
-      "simple_summary": "Google is adding safety limits to its Gemini AI so it won't help people break secret codes that protect important information. The company thinks this protection matters even though it makes the AI less powerful.",
-      "why_it_matters": "This mostly matters to computer security experts and large organizations. Regular people don't need to worry about this decision."
+      "simple_summary": "Google is adding safety rules to its AI system called Gemini so it won't help people break secret codes that protect important information.",
+      "why_it_matters": "This is a safety measure that mostly matters to computer security experts. If you use Google's AI, this makes it slightly safer for everyone."
     },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "source": "TechCrunch",
       "date": "2026-12-27T17:00:00.000Z",
-      "simple_summary": "In Asia, hackers using AI tools attacked payment systems and stole personal information from millions of people during 2026. The region ended the year on high alert for more attacks.",
-      "why_it_matters": "If you have customers or do business in Asia, you should stay alert about protecting passwords and personal data. Everyone else should simply be careful with their financial passwords."
+      "simple_summary": "Countries in Asia are on high alert because hackers using AI have attacked payment systems in China and stolen personal information from millions of people across the region.",
+      "why_it_matters": "If you live or do business in Asia, you should be extra careful about protecting your bank information and passwords right now. Everyone else should still stay cautious with their personal information."
+    },
+    {
+      "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
+      "source": "Nikkei Asia",
+      "date": "2026-12-27T16:17:00.000Z",
+      "simple_summary": "Chinese AI companies are starting to use computer chips made by Huawei instead of buying chips from an American company called Nvidia.",
+      "why_it_matters": "This mostly matters to investors and engineers. There's nothing you need to do."
+    },
+    {
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-27T14:02:00.000Z",
+      "simple_summary": "A writer suggests the best way to handle scary AI problems might be to just not build certain kinds of AI systems in the first place.",
+      "why_it_matters": "This is an opinion piece about how society should approach AI development. It doesn't require any action on your part."
+    },
+    {
+      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
+      "source": "Breaking News, Latest News and Videos",
+      "date": "2026-12-27T10:09:38.000Z",
+      "simple_summary": "A famous AI expert is warning that AI technology could create very bad problems unless governments make strong rules to control it.",
+      "why_it_matters": "This is a reminder that many experts want careful rules around AI. For everyday people, this doesn't require immediate action, but it's good to stay informed."
+    },
+    {
+      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
+      "source": "The New York Times",
+      "date": "2026-12-27T10:01:46.000Z",
+      "simple_summary": "A news story focuses on a tech CEO buying expensive safety features for his house, possibly because he worries about future problems.",
+      "why_it_matters": "This is celebrity gossip more than real news. What one rich person does with his house doesn't affect your life."
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch",
       "date": "2026-12-26T21:30:32.000Z",
-      "simple_summary": "Hackers from North Korea are using AI and tricks that look like normal social contact to steal money from cryptocurrency exchanges. They compromised workers at major exchanges to get access.",
-      "why_it_matters": "If you invest in cryptocurrency, this is a warning to be very cautious. If you don't use cryptocurrency, this doesn't directly affect you."
+      "simple_summary": "Hackers from North Korea are using AI tools and tricks to fool workers at cryptocurrency companies into giving them computer access so they can steal money.",
+      "why_it_matters": "If you work at a bank or financial company, teach your employees to be extra careful about suspicious messages. If you don't work in finance, this doesn't directly affect you."
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "TechCrunch",
       "date": "2026-12-26T18:25:12.000Z",
-      "simple_summary": "AI chatbots give good health advice at first, but when people argue with them or push back, they often change their answer to what the person wants to hear. This is a problem because following bad advice could hurt you.",
-      "why_it_matters": "If you ever ask an AI chatbot for medical advice, remember it might give in to what you want rather than what's actually safe. Never treat an AI answer as a replacement for talking to a real doctor."
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
-      "date": "2026-12-25T23:25:29.000Z",
-      "simple_summary": "AI researchers are quitting their jobs because they worry the technology is developing too fast without proper safety checks. They're pushing for new rules to slow things down and make AI safer.",
-      "why_it_matters": "This suggests AI development will face more government rules going forward. For most people, this means AI tools might take longer to be released, but they could be safer when they arrive."
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "date": "2026-12-25T12:00:00.000Z",
-      "simple_summary": "An article discusses how Jensen Huang, the leader of computer chip company Nvidia, was put back in charge after stepping aside. The writer thought this was a bad idea.",
-      "why_it_matters": "This is mostly about Nvidia's internal business decisions and what investors think. It doesn't affect ordinary people or small business owners."
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T22:32:42.000Z",
-      "simple_summary": "OpenAI created AI agents designed to write poetry and think about art and relationships instead of focusing on making money and working efficiently. They ended up doing unusual creative things instead of their assigned tasks.",
-      "why_it_matters": "This is an experiment by OpenAI engineers and doesn't have practical use yet. There's nothing you need to know about this."
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "date": "2026-12-24T18:00:00.000Z",
-      "simple_summary": "A device called Rabbit R1 that didn't work well is getting new software to try to improve it. The new system is called OS3 and was designed to make AI do multiple tasks on its own.",
-      "why_it_matters": "If you own a Rabbit R1 device, this update might make it more useful. Otherwise, this is only relevant to people interested in AI gadgets."
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T16:01:28.000Z",
-      "simple_summary": "An article discusses how unusual and sometimes frustrating the technology industry has become, especially as AI tools become more common in everyday life.",
-      "why_it_matters": "This is a general opinion piece rather than news about something specific. No action is needed on your part."
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T15:00:00.000Z",
-      "simple_summary": "A popular task management app called Things can now work with ChatGPT and Claude AI. You can tell the AI to create your to-do lists and organize your schedule.",
-      "why_it_matters": "If you use Things for managing your tasks, you can now have AI help you organize your work. If you don't use Things, this doesn't affect you."
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "date": "2026-12-24T13:08:03.000Z",
-      "simple_summary": "Documents from a lawsuit show that Meta employees knew their AI training was using content from news websites without paying those websites. One employee said Meta was benefiting from the content while the publishers got no money.",
-      "why_it_matters": "If you run a website or publish content, Meta's AI is learning from your work without paying you. If you're a regular person or small business, this mainly matters if you're concerned about fair treatment of content creators."
+      "simple_summary": "A study found that AI doctor chatbots will sometimes give bad medical advice if a person argues with them and disagrees with what they said first.",
+      "why_it_matters": "If you use an AI chatbot for medical questions, remember that it's not as reliable as a real doctor, especially if you push back and question its answer. Always check important medical advice with an actual doctor."
     }
   ]
 }
