@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-28T22:32:40.660Z",
+  "generated_at": "2026-12-29T07:14:43.691Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "AI models boost early warning of grasshopper plagues",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YS2FpanVkdGtEdXBMX3pLZ2tEU2ZsNlEzQzY5aHVIVXpiNmFkOFFmM3RraGg2a0ZCQTNNVjFwd09uMTNaZmVreW0tTENrWlk3NjB0ZnBNVlBsdU1PSG9NcHZJVGhObVNUUndyS0xOTk9oSkFjb05OQg?oc=5",
+      "source": "Phys.org",
+      "date": "2026-12-29T02:20:01.000Z",
+      "simple_summary": "Scientists are using artificial intelligence to predict where grasshoppers will swarm and cause damage to crops. This helps farmers prepare and protect their fields before the insects arrive.",
+      "why_it_matters": "If you farm or know farmers, better warnings about grasshopper swarms mean they can take action early to save their crops and money."
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T22:30:28.000Z",
+      "simple_summary": "AI is changing job opportunities for computer programmers. Junior programmers are having a harder time finding work, but companies may hire more people to protect against cyber attacks and fix security problems.",
+      "why_it_matters": "This matters mostly to young people starting in computer work. For small business owners, it means cybersecurity (protecting against hackers) might become an even bigger concern and cost."
+    },
+    {
+      "title": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlFmZEV4NDlLU3JtN0U2VFgyMTU0UXVmUGJHRnNjb25QZ2Eya2RDbXpjNFJjdjdJSXV1MXZ0UFF5SWFZOG5Bemd2dHZEUmx4RUlBRGtnWWx1dHd1YjNWQjYzN3JKUHhnTFdWX2prT0FZMDBZMzFCZjQxQzBoZG1JMVdaZVVHcmhPdjRPUHpQWm91QWxMT29WOV8yV3dRNkRGdXc?oc=5",
+      "source": "Gizmodo",
+      "date": "2026-12-28T22:30:07.000Z",
+      "simple_summary": "A former government technology leader is asking lawmakers to make sure the company Anthropic does not become too powerful in the AI industry.",
+      "why_it_matters": "This is a government and business story that doesn't directly affect your daily life or small business right now."
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T21:27:00.000Z",
+      "simple_summary": "Researchers are using a word game to measure how smart and capable AI systems really are. The game helps check if AI is getting more powerful, but measuring this accurately is tricky.",
+      "why_it_matters": "This matters mostly to AI engineers and tech experts. It doesn't change anything you need to do today."
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T20:33:01.000Z",
+      "simple_summary": "Business experts are sharing advice for startup founders trying to compete in the AI industry as big companies like OpenAI and Anthropic grow into new areas.",
+      "why_it_matters": "This is for people starting tech companies. Unless you're launching an AI business, there's nothing here that affects you."
+    },
+    {
+      "title": "Why 2026 was the year of the Jewish Turing Test",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0sxRVU5aUhIN29LRmQxYTQyNWQ3Y1NyZmV3aTBDXzlibWZiWG0tN0dvRG9mdHh1MlNHWno4eVNILU5FV2drTnlLXzNuZzNrU2JPSmlfbjRMdko0U1g5dEp4WVdTa2JJcXpNOE5QV0RXZ1BDRFpFVVNKT2lrVi14N3ZuZEl4bHc?oc=5",
+      "source": "The Forward",
+      "date": "2026-12-28T20:03:21.000Z",
+      "simple_summary": "The headline does not make clear what this story is about. Without more information, we cannot explain it accurately.",
+      "why_it_matters": "We cannot determine why this matters without understanding what the article discusses."
+    },
+    {
+      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNd2NkNkI2NlBIcWUwTVR0cklEcnFKQnhjdjk3Y0RXdVBTTDVnbUY2b1hMVkJuSzVGTTFKQTI1MnlUZW1SMDluODBkV3Y4TGRBODktam5YXzNrSkdqWWZPUnlyNVpVbTFCb1FKWkNUZ3Q5c2tpTEFQUTU0bXBRRC1ORkdLYXg3NDdRUDhZb05TcmI0U0ZQM0lOMTNUUFdONnlWMzFzRkpGZGUwZUQyaEFPaC1JWGtKZFlaX18zUVhyYXlOazJQTGs3blBnV2hiRGpBRXFsOGdYaW5aZHJKMHVtbEJQTnRmN0YtSXFIZml6dGVUSzJNZzNhaVJDUm1tSHo4SVR0MmgzYldKc0pYMFNjNExDbzF5RkV0LVpFdVd2RnpjSUhyOXBvcGJYWW5LYV9pVENpSzZPT2ZYcTJwZzE3NlJnR21jc19KWWc5djFjaHJCV2I0N2c?oc=5",
+      "source": "Tom's Hardware",
+      "date": "2026-12-28T20:00:00.000Z",
+      "simple_summary": "A city tested AI-controlled traffic lights, but the system got confused during busy holiday shopping and caused traffic jams. Too many cars overwhelmed the AI system.",
+      "why_it_matters": "This is a reminder that AI tools are not perfect yet. If you live in an area testing new technology, problems can happen while they work out the bugs."
+    },
+    {
+      "title": "In 2026, AI agents got better at doing tasks. What comes next?",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ?oc=5",
+      "source": "Science News",
+      "date": "2026-12-28T16:00:00.000Z",
+      "simple_summary": "AI systems have become better at completing tasks and jobs on their own. Experts are now asking what AI will do next as it keeps improving.",
+      "why_it_matters": "This is mostly a story for tech experts thinking about the future. It shows AI is advancing, but nothing specific is changing for you right now."
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5",
+      "source": "BleepingComputer",
+      "date": "2026-12-28T15:45:22.000Z",
+      "simple_summary": "A cybersecurity problem was discovered in Mistral AI's systems. The company is asking people who use their service to change their passwords and security codes.",
+      "why_it_matters": "If you use any Mistral AI products or services, you should change your password right away as a precaution."
+    },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "source": "The Verge",
       "date": "2026-12-28T15:13:10.000Z",
-      "simple_summary": "President Trump will not officially sign a new law that restricts selling advanced computer chips to China, but he is letting the law go into effect anyway. He says the law is a bad idea.",
-      "why_it_matters": "This mostly matters to business executives who sell computer equipment. Regular people and small business owners don't need to do anything."
+      "simple_summary": "The president is not signing a new law that would limit China's access to advanced computer chips used for AI, but he is letting it become law anyway without his signature.",
+      "why_it_matters": "This is a government policy story that affects international trade but won't change your daily life or small business operations."
     },
     {
       "title": "I’m ready to hand my inbox over to AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "source": "The Verge",
       "date": "2026-12-28T13:00:00.000Z",
-      "simple_summary": "One writer is considering letting an AI program sort through and manage their email inbox instead of doing it themselves. Email management is frustrating, so using AI might save time and effort.",
-      "why_it_matters": "If you get a lot of unwanted emails, AI email tools might soon make organizing your inbox easier and less annoying than it is today."
+      "simple_summary": "One writer wishes AI could take over managing email so they would never have to deal with their inbox again. They hope tools like this arrive soon.",
+      "why_it_matters": "If email management frustrates you, this suggests AI helpers for email sorting and organizing might be coming soon. That could make your inbox easier to handle."
     },
     {
       "title": "The year AI broke our faith in the written world",
       "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "source": "The Verge",
       "date": "2026-12-28T12:30:00.000Z",
-      "simple_summary": "AI-written articles and stories are now appearing in newspapers, magazines, and literary contests. This has made people worried about whether the writing they read was actually created by humans.",
-      "why_it_matters": "When you read something online or in a magazine, you may no longer be sure if a person or a computer wrote it. This can make it harder to trust what you're reading."
-    },
-    {
-      "title": "The AI race to where?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge",
-      "date": "2026-12-28T12:00:00.000Z",
-      "simple_summary": "Many people are concerned that companies are rushing ahead with AI development without being careful enough about potential problems. The article questions whether this race to build AI faster is actually moving in the right direction.",
-      "why_it_matters": "This is mostly a question for policymakers and large companies. Right now it doesn't directly change anything in your daily life."
-    },
-    {
-      "title": "The AI boom’s reality check for 2027: memory, money and megawatts",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlFkbGg2bU4wZk5CLUJiejVwcG11amlPODI2bkdBd1BtbzRDZ3ZGRHZoWUo3VHFDemh5SkdMZ1VYajZCcDJ4UDRYRzBoX3NVZHk1V0tBM0V5TWtSRVdic0Y1dkZKcnhGak1SaERyeEUyT2owZWdrNDYyUHR2em02WGNsWEN5bmFUandJQW9JdW0wdVBuc3BqZ1FLbU1PSC1yZ2JwZk9kTkF3U1dWeE5DV3RJYWE5YmE4NEZGa0RRTE9hZlJnUFNZMERBc09BQdIBzgFBVV95cUxPYmR3QWZiSUVXS3FySENNb1JnWVJ1SmZUc2c1YmFOWnJLVWRZX25RRWE0T1FhVER1Q3JGZ0pwWWxuRkxuU2w0eTNXQmRLbWJUckNSQVFtc0xzN3lmcVI2UkdvNjhYNHVYQXJpaU5IZG5MZkV6dTlkVGN0OWRrODRISEp6VXFLd0NDV050VlNuckJ3RVItNkVybWxMRnJSczJFNi1IVTN4aGwycHpISnZuSDh6QlllY1RDU3o0blpKWTY0RVZDc0t3RVVYRGpNZw?oc=5",
-      "source": "South China Morning Post",
-      "date": "2026-12-28T02:00:05.000Z",
-      "simple_summary": "By 2027, AI companies will face real challenges around computer memory, funding, and massive amounts of electricity needed to power these systems.",
-      "why_it_matters": "This mainly affects investors and tech companies. There's nothing you need to do."
-    },
-    {
-      "title": "France's Mistral says security incident hit sandboxes",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-28T01:25:13.000Z",
-      "simple_summary": "A French AI company called Mistral reported that someone got unauthorized access to a testing area of their computer systems.",
-      "why_it_matters": "This is mostly important to investors and technology professionals. It doesn't affect regular people's use of AI."
-    },
-    {
-      "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
-      "source": "BBC",
-      "date": "2026-12-28T00:20:31.000Z",
-      "simple_summary": "Indian courts have millions of cases waiting to be handled. AI programs are being developed to help lawyers and judges work through these cases faster.",
-      "why_it_matters": "If you live in India or have legal matters there, AI assistance might eventually help cases move through the court system more quickly."
-    },
-    {
-      "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
-      "source": "Nikkei Asia",
-      "date": "2026-12-27T16:17:00.000Z",
-      "simple_summary": "Chinese AI companies are starting to use computer chips made by Huawei instead of buying chips from Nvidia. This reduces their dependence on American technology.",
-      "why_it_matters": "This mostly matters to technology investors and large companies. There's nothing you need to do."
-    },
-    {
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
-      "source": "The Guardian",
-      "date": "2026-12-27T14:02:00.000Z",
-      "simple_summary": "One writer is suggesting that people could resist AI dangers by simply choosing not to adopt every new AI tool that comes along.",
-      "why_it_matters": "This is an opinion piece rather than news. It's worth thinking about, but most of this matters mainly to people who worry about AI's future impact."
-    },
-    {
-      "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-      "source": "Breaking News, Latest News and Videos",
-      "date": "2026-12-27T10:09:38.000Z",
-      "simple_summary": "A famous AI researcher is warning that without proper safeguards, artificial intelligence could lead to serious problems for the world.",
-      "why_it_matters": "This is an expert's concern about AI safety in the long term, but there's nothing you need to do right now."
-    },
-    {
-      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-27T10:01:46.000Z",
-      "simple_summary": "Sam Altman, who runs the company OpenAI, is adding features to his house like those used by people who prepare for emergencies. This has sparked questions about whether he is worried about major problems ahead.",
-      "why_it_matters": "This is gossip about a wealthy tech executive's personal choices. It doesn't affect your life."
-    },
-    {
-      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
-      "source": "CNN",
-      "date": "2026-12-26T05:05:44.000Z",
-      "simple_summary": "In China, AI is being used in ways that may reduce the need for college degrees in fields like arts and humanities. This is raising concerns about future job opportunities.",
-      "why_it_matters": "If you have younger family members in China, this might affect what career paths seem practical for them in the future."
+      "simple_summary": "AI is now writing articles, stories, and books that appear in newspapers, magazines, and literary contests. This is raising concerns about whether readers can trust that published writing is actually from real humans.",
+      "why_it_matters": "As a reader, it's getting harder to know if something you read was written by a person or an AI. When you read articles or opinion pieces, you may need to think more carefully about whether the author is real."
     }
   ]
 }
