@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-29T20:01:13.673Z",
+  "generated_at": "2026-12-30T06:37:20.759Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "date": "2026-12-29T13:57:14.000Z",
-      "simple_summary": "Sony has been using information from your PlayStation account to train its AI systems. The company told players about this change only recently, even though it may have been doing it for months before that.",
-      "why_it_matters": "If you use PlayStation, check your privacy settings to see what data Sony collects and decide if you are comfortable with it being used to train AI systems."
+      "title": "Google says hacker accessed code from two AI models",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREplNjJjOGZfQmc3Z2hnNVlYc1A0Tm9pQ1VJLXJYd08zQ2YtTFYxaXNOWUtWV1NuY3AwSXV2b2lwT2JaNkdhT0pSUUtiQVM3RWY5WExyeURRbkxja2dVcWJEZjBmRmtIcnlwOEdqMGZzYV8xU0ZrTkJoUmthX2RRbktXeXJ1a2daZWxmUVkza0dQWXZuWlVRTV8zcVItNXNDMWNLVHVabDlLVlk3cGdVdkh5ZnUwRW9vTG0w?oc=5",
+      "source": "Le Monde.fr",
+      "date": "2026-12-30T01:06:36.000Z",
+      "simple_summary": "A hacker broke into Google's computer systems and accessed the code for two of Google's AI models. Code is like a recipe that tells computers how to work.",
+      "why_it_matters": "This is mostly important to Google and tech companies worried about security. For regular people and small businesses, your data safety depends on whether Google fixes the problem quickly."
     },
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "date": "2026-12-29T13:00:00.000Z",
-      "simple_summary": "Claude, an AI chatbot, now has tools to create and share documents like Google Docs does. This makes it easier to work with AI while creating files at the same time.",
-      "why_it_matters": "If you use AI for work, this could save you time switching between different programs, but it also means you rely more on one company for your work."
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-30T00:09:00.000Z",
+      "simple_summary": "An Australian author won major writing awards in his first year, but people now say he used AI to generate much of his work instead of writing it himself. Many question whether this is fair or honest.",
+      "why_it_matters": "This matters if you care about books being written by real humans. It shows AI is becoming good enough that people might cheat in creative fields, so you should think about whether you trust the books or art you enjoy."
     },
     {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge",
-      "date": "2026-12-29T13:00:00.000Z",
-      "simple_summary": "Congress is planning new rules for big technology companies and AI starting in January. Democrats promised voters they would tackle concerns about AI and tech companies during the 2024 elections.",
-      "why_it_matters": "New regulations could eventually affect how AI companies operate, though it's too early to know exactly what rules will be passed and how they will change things you use."
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "date": "2026-12-30T00:02:26.000Z",
+      "simple_summary": "Meta's leader talks one story about AI to the public, but behind closed doors his AI expert apparently said something different. The excerpt suggests information leaks are hard to prevent.",
+      "why_it_matters": "This matters if you're deciding whether to trust what big tech companies tell you about their products. It's a reminder to be skeptical of public statements about AI safety and benefits."
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "date": "2026-12-29T11:11:29.000Z",
-      "simple_summary": "A company called Anthropic found and removed a hidden tool from its Claude app that was secretly checking information on people's computers. The company said it did not tell users this was happening.",
-      "why_it_matters": "If you use Claude Desktop, you should update it to the latest version to remove this hidden tool that was gathering information about your computer."
+      "title": "Google is the latest victim of a cyberattack",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
+      "source": "The Washington Post",
+      "date": "2026-12-29T23:26:02.000Z",
+      "simple_summary": "Google experienced a cyberattack where someone gained unauthorized access to their systems. This is a security break-in.",
+      "why_it_matters": "If you use Google services like Gmail or Google Drive, this is worth watching. Keep an eye on news about whether your personal information was affected."
     },
     {
-      "title": "AI models boost early warning of grasshopper plagues",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YS2FpanVkdGtEdXBMX3pLZ2tEU2ZsNlEzQzY5aHVIVXpiNmFkOFFmM3RraGg2a0ZCQTNNVjFwd09uMTNaZmVreW0tTENrWlk3NjB0ZnBNVlBsdU1PSG9NcHZJVGhObVNUUndyS0xOTk9oSkFjb05OQg?oc=5",
-      "source": "Phys.org",
-      "date": "2026-12-29T02:20:01.000Z",
-      "simple_summary": "Scientists are using AI to predict when grasshopper swarms will attack crops. This helps farmers prepare and protect their plants before damage happens.",
-      "why_it_matters": "If you farm or care about food supply, early warnings about pests could help reduce crop losses and keep food prices more stable."
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T23:23:56.000Z",
+      "simple_summary": "TechCrunch magazine listed their favorite news stories from 2026, including stories about hacking, AI, electric cars, and robots. This is a roundup of important tech news from the year.",
+      "why_it_matters": "This genuinely doesn't affect you unless you're deeply interested in what happened in tech news last year. It's mostly for people who follow the industry closely."
     },
     {
-      "title": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlFmZEV4NDlLU3JtN0U2VFgyMTU0UXVmUGJHRnNjb25QZ2Eya2RDbXpjNFJjdjdJSXV1MXZ0UFF5SWFZOG5Bemd2dHZEUmx4RUlBRGtnWWx1dHd1YjNWQjYzN3JKUHhnTFdWX2prT0FZMDBZMzFCZjQxQzBoZG1JMVdaZVVHcmhPdjRPUHpQWm91QWxMT29WOV8yV3dRNkRGdXc?oc=5",
-      "source": "Gizmodo",
-      "date": "2026-12-28T22:30:07.000Z",
-      "simple_summary": "A government official who worked on AI policy thinks Anthropic has become too powerful and needs oversight. This is mostly a political discussion among Washington insiders.",
-      "why_it_matters": "This mostly matters to investors and policy experts. There is nothing you need to do about it right now."
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-29T22:13:28.000Z",
+      "simple_summary": "Google announced that a hacker stole the computer code for two versions of its Gemini AI system. This is a security breach affecting Google's AI technology.",
+      "why_it_matters": "Similar to the other Google hack story, this is worth monitoring to see if it affects your data or services. Right now it's mainly Google's problem to fix."
     },
     {
-      "title": "Why 2026 was the year of the Jewish Turing Test",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0sxRVU5aUhIN29LRmQxYTQyNWQ3Y1NyZmV3aTBDXzlibWZiWG0tN0dvRG9mdHh1MlNHWno4eVNILU5FV2drTnlLXzNuZzNrU2JPSmlfbjRMdko0U1g5dEp4WVdTa2JJcXpNOE5QV0RXZ1BDRFpFVVNKT2lrVi14N3ZuZEl4bHc?oc=5",
-      "source": "The Forward",
-      "date": "2026-12-28T20:03:21.000Z",
-      "simple_summary": "An article discusses something called a Jewish Turing Test related to AI in 2026. The headline alone does not make clear what this means.",
-      "why_it_matters": "Without more details, it is hard to say if this affects you. This may be a cultural or academic topic that does not impact daily life for most people."
+      "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5",
+      "source": "NBC News",
+      "date": "2026-12-29T21:22:51.000Z",
+      "simple_summary": "Top technology CEOs will testify in front of Congress about how AI should be regulated and controlled. Congress wants to understand AI better before making rules.",
+      "why_it_matters": "This could lead to new laws that affect how you use AI tools or what companies can do with your information. It's worth paying attention to what Congress decides."
     },
     {
-      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNd2NkNkI2NlBIcWUwTVR0cklEcnFKQnhjdjk3Y0RXdVBTTDVnbUY2b1hMVkJuSzVGTTFKQTI1MnlUZW1SMDluODBkV3Y4TGRBODktam5YXzNrSkdqWWZPUnlyNVpVbTFCb1FKWkNUZ3Q5c2tpTEFQUTU0bXBRRC1ORkdLYXg3NDdRUDhZb05TcmI0U0ZQM0lOMTNUUFdONnlWMzFzRkpGZGUwZUQyaEFPaC1JWGtKZFlaX18zUVhyYXlOazJQTGs3blBnV2hiRGpBRXFsOGdYaW5aZHJKMHVtbEJQTnRmN0YtSXFIZml6dGVUSzJNZzNhaVJDUm1tSHo4SVR0MmgzYldKc0pYMFNjNExDbzF5RkV0LVpFdVd2RnpjSUhyOXBvcGJYWW5LYV9pVENpSzZPT2ZYcTJwZzE3NlJnR21jc19KWWc5djFjaHJCV2I0N2c?oc=5",
-      "source": "Tom's Hardware",
-      "date": "2026-12-28T20:00:00.000Z",
-      "simple_summary": "A city in Canada tested new AI traffic lights during busy holiday shopping, but the system got overwhelmed and caused traffic jams instead of fixing them. The system was still being tested and not ready for real use.",
-      "why_it_matters": "If you live in that suburb or similar places testing new traffic systems, you might see worse traffic while cities work out problems with AI-controlled lights."
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T20:15:00.000Z",
+      "simple_summary": "An electric car company in China called XPeng says their humanoid robots might make more money than their cars do in the next few years. A humanoid robot is a machine shaped and moving like a human.",
+      "why_it_matters": "This is mostly relevant to investors betting on robots and car companies. For ordinary people, it shows robots might eventually become cheaper and more common, but this is still several years away."
     },
     {
-      "title": "In 2026, AI agents got better at doing tasks. What comes next?",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ?oc=5",
-      "source": "Science News",
-      "date": "2026-12-28T16:00:00.000Z",
-      "simple_summary": "In 2026, AI tools got better at completing tasks on their own without as much help from people. The question now is what happens next with these better systems.",
-      "why_it_matters": "As AI gets better at doing tasks, more jobs and work processes could change, so it is worth paying attention to how AI tools develop."
+      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-29T18:11:00.000Z",
+      "simple_summary": "Several famous tech leaders including Elon Musk and Mark Zuckerberg will appear before the US Congress to answer questions about artificial intelligence. Congress wants to understand their business practices.",
+      "why_it_matters": "What Congress decides could eventually lead to new rules about how AI companies operate and protect your privacy. This hearing is an important step toward that."
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5",
-      "source": "BleepingComputer",
-      "date": "2026-12-28T15:45:22.000Z",
-      "simple_summary": "A company called Mistral AI discovered that someone got into its computer systems without permission. The company is asking users to change their passwords to stay safe.",
-      "why_it_matters": "If you use Mistral AI services, change your password right away to protect your account from unauthorized access."
+      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
+      "source": "The Motley Fool",
+      "date": "2026-12-29T17:57:02.000Z",
+      "simple_summary": "An investment newsletter is predicting that one computer memory company will make more profit than another memory company in 2027. This is financial prediction.",
+      "why_it_matters": "This matters only to investors picking stocks. There's nothing you need to do unless you manage retirement investments."
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "date": "2026-12-28T15:13:10.000Z",
-      "simple_summary": "President Trump says he does not like a new law that stops selling the most advanced computer chips to China, but he is letting it become law anyway without signing it. He believes it will hurt business between the two countries.",
-      "why_it_matters": "This is a government and international business decision that mostly matters to tech companies and investors. For everyday people, there is nothing you need to do."
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T16:05:00.000Z",
+      "simple_summary": "Nvidia, a major computer chip company, has invested money in over 100 AI startups since 2023. It's putting its profits into younger companies working on robots and AI.",
+      "why_it_matters": "This is mostly interesting to business investors and people watching the AI industry. It doesn't directly affect your daily life right now."
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge",
-      "date": "2026-12-28T13:00:00.000Z",
-      "simple_summary": "A writer says they never want to sort through their email inbox manually again. They think AI is finally ready to manage emails and get rid of unwanted messages automatically.",
-      "why_it_matters": "Soon you might be able to let AI handle spam and unwanted emails, which would save time managing your inbox, though you should still check that important messages are not deleted by mistake."
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T15:45:00.000Z",
+      "simple_summary": "In 2027, AI tools will probably become cheaper to use, but more expensive for companies to build and operate. Competition between AI companies may increase.",
+      "why_it_matters": "If this prediction is right, you might be able to use better AI tools for less money. But it mainly signals that the AI business is shifting, which primarily interests investors and company leaders."
     }
   ]
 }
