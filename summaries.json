@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-30T06:37:20.759Z",
+  "generated_at": "2026-12-30T19:37:23.422Z",
   "model": "claude-haiku-4-5",
   "stories": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "date": "2026-12-30T14:28:47.000Z",
+      "simple_summary": "Hackers broke into Google's computers and stole some code from their new Gemini AI models. The FBI is now investigating what happened.",
+      "why_it_matters": "If you use Google services, it's worth knowing that Google had a security problem, though they're working to fix it. There's nothing you need to do right now."
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "date": "2026-12-30T13:00:00.000Z",
+      "simple_summary": "Many AI companies rent computer power from Nvidia chips to run their AI systems. These companies may face trouble in 2027 because Nvidia's support for them might change.",
+      "why_it_matters": "This mostly matters to investors and AI companies. It won't directly affect your daily life or small business unless you're already using AI services."
+    },
+    {
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "date": "2026-12-30T12:00:00.000Z",
+      "simple_summary": "Throughout 2026, AI systems had many security problems and got hacked repeatedly. People are working to make AI safer, but there's still a lot of trouble happening.",
+      "why_it_matters": "This shows that AI tools still have real safety issues. Be cautious about what personal information you give to any AI service."
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "date": "2026-12-30T11:00:48.000Z",
+      "simple_summary": "Google is removing a Camera Coach feature from its Pixel phones that it promised would help you take better photos. The feature is being shut down after only about a year.",
+      "why_it_matters": "If you have a Pixel phone, one helpful camera feature will disappear on January 31st. It shows that Google sometimes stops supporting AI features it launches."
+    },
     {
       "title": "Google says hacker accessed code from two AI models",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREplNjJjOGZfQmc3Z2hnNVlYc1A0Tm9pQ1VJLXJYd08zQ2YtTFYxaXNOWUtWV1NuY3AwSXV2b2lwT2JaNkdhT0pSUUtiQVM3RWY5WExyeURRbkxja2dVcWJEZjBmRmtIcnlwOEdqMGZzYV8xU0ZrTkJoUmthX2RRbktXeXJ1a2daZWxmUVkza0dQWXZuWlVRTV8zcVItNXNDMWNLVHVabDlLVlk3cGdVdkh5ZnUwRW9vTG0w?oc=5",
       "source": "Le Monde.fr",
       "date": "2026-12-30T01:06:36.000Z",
-      "simple_summary": "A hacker broke into Google's computer systems and accessed the code for two of Google's AI models. Code is like a recipe that tells computers how to work.",
-      "why_it_matters": "This is mostly important to Google and tech companies worried about security. For regular people and small businesses, your data safety depends on whether Google fixes the problem quickly."
+      "simple_summary": "This headline repeats information from earlier reports about Google's security breach involving stolen AI code.",
+      "why_it_matters": "Same as story 0. A security problem happened at Google, but there's nothing you personally need to do."
     },
     {
       "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
       "source": "The Guardian",
       "date": "2026-12-30T00:09:00.000Z",
-      "simple_summary": "An Australian author won major writing awards in his first year, but people now say he used AI to generate much of his work instead of writing it himself. Many question whether this is fair or honest.",
-      "why_it_matters": "This matters if you care about books being written by real humans. It shows AI is becoming good enough that people might cheat in creative fields, so you should think about whether you trust the books or art you enjoy."
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "date": "2026-12-30T00:02:26.000Z",
-      "simple_summary": "Meta's leader talks one story about AI to the public, but behind closed doors his AI expert apparently said something different. The excerpt suggests information leaks are hard to prevent.",
-      "why_it_matters": "This matters if you're deciding whether to trust what big tech companies tell you about their products. It's a reminder to be skeptical of public statements about AI safety and benefits."
+      "simple_summary": "An Australian author won literary prizes for his first book, but people are now saying he used AI to write much of it instead of writing it himself.",
+      "why_it_matters": "This matters if you care about honest writing and fair competition among authors. It shows AI can produce work that fools readers and prize judges."
     },
     {
       "title": "Google is the latest victim of a cyberattack",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
       "source": "The Washington Post",
       "date": "2026-12-29T23:26:02.000Z",
-      "simple_summary": "Google experienced a cyberattack where someone gained unauthorized access to their systems. This is a security break-in.",
-      "why_it_matters": "If you use Google services like Gmail or Google Drive, this is worth watching. Keep an eye on news about whether your personal information was affected."
+      "simple_summary": "Google experienced a cyberattack where hackers stole information from their systems.",
+      "why_it_matters": "Same as story 0. This is about a security problem at Google. There's nothing you need to do unless you're a Google employee."
     },
     {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T23:23:56.000Z",
-      "simple_summary": "TechCrunch magazine listed their favorite news stories from 2026, including stories about hacking, AI, electric cars, and robots. This is a roundup of important tech news from the year.",
-      "why_it_matters": "This genuinely doesn't affect you unless you're deeply interested in what happened in tech news last year. It's mostly for people who follow the industry closely."
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "date": "2026-12-29T22:44:41.000Z",
+      "simple_summary": "Meta's young AI leader said at a private event that AI will eventually be much smarter than humans and that humans might not need to work in the future.",
+      "why_it_matters": "This is mostly interesting to AI watchers and tech investors. It doesn't change anything about AI today, but it shows some tech leaders think big changes are coming."
     },
     {
       "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
       "source": "Reuters",
       "date": "2026-12-29T22:13:28.000Z",
-      "simple_summary": "Google announced that a hacker stole the computer code for two versions of its Gemini AI system. This is a security breach affecting Google's AI technology.",
-      "why_it_matters": "Similar to the other Google hack story, this is worth monitoring to see if it affects your data or services. Right now it's mainly Google's problem to fix."
+      "simple_summary": "This headline repeats information from earlier reports about hackers stealing code from Google's Gemini AI models.",
+      "why_it_matters": "Same as story 0. A security breach happened, but there's nothing you need to do."
     },
     {
       "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5",
       "source": "NBC News",
       "date": "2026-12-29T21:22:51.000Z",
-      "simple_summary": "Top technology CEOs will testify in front of Congress about how AI should be regulated and controlled. Congress wants to understand AI better before making rules.",
-      "why_it_matters": "This could lead to new laws that affect how you use AI tools or what companies can do with your information. It's worth paying attention to what Congress decides."
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T20:15:00.000Z",
-      "simple_summary": "An electric car company in China called XPeng says their humanoid robots might make more money than their cars do in the next few years. A humanoid robot is a machine shaped and moving like a human.",
-      "why_it_matters": "This is mostly relevant to investors betting on robots and car companies. For ordinary people, it shows robots might eventually become cheaper and more common, but this is still several years away."
+      "simple_summary": "Tech company leaders will be called to speak in front of Democrats in Congress about how AI should be regulated and used safely.",
+      "why_it_matters": "This matters because Congress is trying to understand AI and may make new rules. What they decide could eventually affect how AI tools work for regular people."
     },
     {
       "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
       "source": "The Guardian",
       "date": "2026-12-29T18:11:00.000Z",
-      "simple_summary": "Several famous tech leaders including Elon Musk and Mark Zuckerberg will appear before the US Congress to answer questions about artificial intelligence. Congress wants to understand their business practices.",
-      "why_it_matters": "What Congress decides could eventually lead to new rules about how AI companies operate and protect your privacy. This hearing is an important step toward that."
+      "simple_summary": "Important tech leaders like Elon Musk and Mark Zuckerberg will testify before US Congress about AI policy.",
+      "why_it_matters": "Same as story 9. Congress is trying to make decisions about AI regulation that could affect how these tools work in the future."
     },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
       "source": "The Motley Fool",
       "date": "2026-12-29T17:57:02.000Z",
-      "simple_summary": "An investment newsletter is predicting that one computer memory company will make more profit than another memory company in 2027. This is financial prediction.",
-      "why_it_matters": "This matters only to investors picking stocks. There's nothing you need to do unless you manage retirement investments."
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T16:05:00.000Z",
-      "simple_summary": "Nvidia, a major computer chip company, has invested money in over 100 AI startups since 2023. It's putting its profits into younger companies working on robots and AI.",
-      "why_it_matters": "This is mostly interesting to business investors and people watching the AI industry. It doesn't directly affect your daily life right now."
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T15:45:00.000Z",
-      "simple_summary": "In 2027, AI tools will probably become cheaper to use, but more expensive for companies to build and operate. Competition between AI companies may increase.",
-      "why_it_matters": "If this prediction is right, you might be able to use better AI tools for less money. But it mainly signals that the AI business is shifting, which primarily interests investors and company leaders."
+      "simple_summary": "An investment newsletter predicts a certain computer chip maker will do better than a competitor in 2027.",
+      "why_it_matters": "This mostly matters to investors. There's nothing you need to do unless you own these stocks."
     }
   ]
 }
