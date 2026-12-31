@@ -1,102 +1,86 @@
 {
-  "generated_at": "2026-12-31T06:31:55.862Z",
+  "generated_at": "2026-12-31T19:54:36.135Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch",
-      "date": "2026-12-30T15:27:00.000Z",
-      "simple_summary": "Google has been showing pop-up messages in Docs suggesting you use its Gemini AI writing tool. This article explains how to turn off those annoying pop-ups.",
-      "why_it_matters": "If you use Google Docs and find these pop-ups distracting, now you know how to stop them from appearing."
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUjQ5VVRVc2ZVZGlOWEIxNTh6SkhxVUpBT25jYUl1bXZTQ3dNX2I4ZUpEbzRtNlE3S0VRRWNFdDJxUV9KSHVKQ0k0QVNBOEZKemUxVXc3NGRNYnQ4bzhqNWpUeEZrWVk0Ulg1Z2lCVnc3dlZkYVo2T1kwR3lqQQ?oc=5",
+      "source": "The Hacker News",
+      "date": "2026-12-31T01:14:00.000Z",
+      "simple_summary": "Hackers used artificial intelligence to break into a software system called HaloPSA before the company publicly announced the security weakness. The hackers got in through a weak spot in how the software handles requests.",
+      "why_it_matters": "If you use HaloPSA to manage your business appointments or tickets, check if your software was updated to fix this problem. Contact your software provider to make sure you're protected."
     },
     {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge",
-      "date": "2026-12-30T14:28:47.000Z",
-      "simple_summary": "Hackers broke into Google's computers and stole some secret code for Google's Gemini AI program. The FBI is now helping Google investigate what happened.",
-      "why_it_matters": "This matters mostly to investors and tech companies. If you use Google services, your personal data may or may not have been affected, though Google hasn't said much about what was taken."
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-31T00:03:00.000Z",
+      "simple_summary": "A leader at Meta who works on artificial intelligence made offensive comments in a private meeting, saying that artificial intelligence is better than people and using a hurtful word. He apologized after his comments became public.",
+      "why_it_matters": "This is mostly about how the person behaved at a company event. It doesn't affect how Meta's AI tools work or how you use them."
     },
     {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "date": "2026-12-30T13:00:00.000Z",
-      "simple_summary": "Many new AI companies were started with help and money from Nvidia, a company that makes the expensive computers AI runs on. Those AI companies might struggle if Nvidia stops supporting them.",
-      "why_it_matters": "This mostly matters to investors and AI company owners. It doesn't directly affect regular people or small businesses that just use AI tools."
+      "title": "This one number explains fears of the AI boom going bust",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM01COUUxTXpmZ0hYREU4b0RCdUFOamFtTGVNcFBIZm13bjAzY0pSRzQyd3piYlFhRURFVTIwcGdXSUVwZ1JVU2lySDFhdmN0MWtScFZYNTJQVTlYeGJCaTRVTzh3ZlhyX0dTX2piRGIyOWFPbFVJbUcyckxSc2ozakttY1pVNzBzb1lvQnhQR0ktSU56dmhFRV9RVTRqYk5ERWN0NHlB?oc=5",
+      "source": "The Washington Post",
+      "date": "2026-12-30T22:00:00.000Z",
+      "simple_summary": "An article discusses why some people worry that the artificial intelligence business boom might slow down or fail. The article focuses on one specific number or statistic that shows this concern.",
+      "why_it_matters": "Without knowing the specific number, it is hard to say. Generally, if AI companies slow down, it might affect prices of AI tools or how fast new products come out, but this is mostly a story for investors."
     },
     {
-      "title": "The year AI hacked it all",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source": "The Verge",
-      "date": "2026-12-30T12:00:00.000Z",
-      "simple_summary": "Throughout 2026, hackers attacked AI companies repeatedly, stealing information or breaking into their systems. Many security problems happened, one after another.",
-      "why_it_matters": "If you use AI tools or cloud services, this shows those companies are having security problems. It's worth being cautious about what personal information you share with AI platforms."
+      "title": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5",
+      "source": "6abc Philadelphia",
+      "date": "2026-12-30T21:37:28.000Z",
+      "simple_summary": "Five state governors are working together to create common rules for how artificial intelligence should be used and controlled. They want states to coordinate rather than each make different rules.",
+      "why_it_matters": "If new AI rules pass, your business might need to follow them when using AI tools. But right now this is governors discussing ideas, not new laws yet."
     },
     {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "date": "2026-12-30T11:00:48.000Z",
-      "simple_summary": "Google promised a Camera Coach feature on its Pixel phones that would help you take better pictures. Now Google is removing it and apologizing to users.",
-      "why_it_matters": "If you own a Pixel 10 or 11 phone, this feature will disappear from your camera app on January 31st. Google promised features it couldn't deliver."
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
+      "source": "NPR",
+      "date": "2026-12-30T17:16:54.000Z",
+      "simple_summary": "Someone stole secret computer code that Google uses to build its artificial intelligence systems. The federal government is trying to find out who did it.",
+      "why_it_matters": "This is a serious crime story, but it doesn't directly affect you. Keep using strong passwords for your accounts and stay alert for suspicious emails, as you normally would."
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "date": "2026-12-30T00:02:26.000Z",
-      "simple_summary": "Meta (Facebook's parent company) has been telling the public cheerful stories about its AI work. However, private recordings show its top AI person said something very different behind closed doors.",
-      "why_it_matters": "This suggests large AI companies may not be honest about their AI progress and plans. It's worth questioning what any big tech company promises about AI."
+      "title": "The Best Political Cartoons on Congress, Cuba and Artificial Intelligence: The Week in Cartoons Dec. 30-Jan. 4",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0ZCWEwydGNfOXhrVWNmZ29TZmlwbGxoSFc0aXBBd1JnNl9GNHJmd3pidWNsenZFSUkzWlVjUkVwc3ZyNG1JTXNGRDFfWkNWaU5yVVloNjdORFBYNU1qb1V5dmw0UnVncVhyMU1EVzZsUjRPM0wzYVFBMjVja25GMTlDSmVLMVNZZEtSTktuaWo0LXFYWTVhaGdWRDNfblJGVndobDlCS3NvdUo3Znp0cXJUTk1veUJTLWhjejdxSmU5TjlzeWVteXRSS3NtVWJzX200QXlRa0xKUlg0?oc=5",
+      "source": "U.S. News &amp; World Report",
+      "date": "2026-12-30T16:57:00.000Z",
+      "simple_summary": "A collection of political cartoons from the past week includes jokes and drawings about artificial intelligence and other topics. This is mostly humorous commentary on current events.",
+      "why_it_matters": "This doesn't affect you. It is entertainment and opinion pieces."
     },
     {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T23:23:56.000Z",
-      "simple_summary": "This is a list of articles the news organization TechCrunch published in 2026 about important stories they uncovered through their own reporting.",
-      "why_it_matters": "This mostly matters to journalists and people who follow news closely. There's nothing you need to do with this information."
+      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHclNXQ2d1anFyMHhHa21qbmlRQkxjOW52aEZ4TXp5eU9maGVnVEp4dHVvMENLM2ZxNUdyOFJucGRtQ1U4X0hhdVA4ZWRyRXg3Q0NOVmVrYTVJMUJISDhXZk44cHE1ZGxsYWxRUTR4S3A?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-30T16:02:00.000Z",
+      "simple_summary": "An article looks back at several strange or silly things that happened in 2026 related to artificial intelligence and how it was used to create or edit images. The examples include unusual or controversial images.",
+      "why_it_matters": "This doesn't affect you. It is a commentary piece about odd moments in the news."
     },
     {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "date": "2026-12-29T22:44:41.000Z",
-      "simple_summary": "Meta's 29-year-old head of AI was secretly recorded saying insulting things about humans and predicting that AI would become smarter than people, making human workers unnecessary.",
-      "why_it_matters": "This shows what some AI leaders privately believe about AI's future, even if their company's public statements sound different. It suggests these leaders think major changes to work are coming."
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5",
+      "source": "BBC",
+      "date": "2026-12-30T15:32:19.000Z",
+      "simple_summary": "A leader at Meta who works on artificial intelligence apologized for making offensive comments and name-calling in a private meeting. The leaked audio of his comments caused controversy.",
+      "why_it_matters": "This is about how the person behaved at a company event. It doesn't change how Meta's AI tools work or how you use them."
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T20:15:00.000Z",
-      "simple_summary": "XPeng, a Chinese car company, is now building humanoid robots that look and move like people. The CEO says robots could earn more money than cars in three to four years.",
-      "why_it_matters": "This matters mostly to investors and engineers. For now, these robots are not available to regular people or small businesses."
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "source": "The New York Times",
+      "date": "2026-12-29T20:42:51.000Z",
+      "simple_summary": "In a private meeting at a company retreat, a Meta artificial intelligence leader made insulting comments about people and suggested that artificial intelligence would eventually replace humans. His comments were recorded and shared publicly.",
+      "why_it_matters": "This is corporate news about bad behavior by one person. It doesn't affect how AI tools work or how you use them."
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T16:05:00.000Z",
-      "simple_summary": "Nvidia, the company that makes powerful computer chips, has invested money in over 100 new AI companies since 2023. This article lists their biggest investments.",
-      "why_it_matters": "This mostly matters to investors. It doesn't directly affect how you use AI tools or run your business."
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T15:45:00.000Z",
-      "simple_summary": "In 2027, using AI tools will probably get cheaper for customers. However, building new AI systems will get more expensive for the companies making them.",
-      "why_it_matters": "If you use AI tools, they may cost less money next year. Some big AI companies might struggle with high costs, which could change which tools are available."
-    },
-    {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "date": "2026-12-29T13:57:14.000Z",
-      "simple_summary": "Sony has been using personal information from PlayStation accounts to train its AI systems, without clearly telling users ahead of time. The company only announced this policy change after already collecting the data.",
-      "why_it_matters": "If you own a PlayStation, Sony has been collecting your personal data for AI training without your permission. You should read Sony's new privacy policy to understand what data they're using."
+      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
+      "source": "The Motley Fool",
+      "date": "2026-12-29T17:57:02.000Z",
+      "simple_summary": "An investment article predicts that a certain company that makes computer memory chips for artificial intelligence will do better than a competitor called Micron in the year 2027. This is a prediction meant to help investors decide where to put their money.",
+      "why_it_matters": "This mostly matters to investors deciding which companies to buy stock in. There is nothing you need to do about it."
     }
   ]
 }
