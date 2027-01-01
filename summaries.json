@@ -1,86 +1,102 @@
 {
-  "generated_at": "2027-01-01T07:00:55.468Z",
+  "generated_at": "2027-01-01T19:55:41.225Z",
   "model": "claude-haiku-4-5",
   "stories": [
     {
-      "title": "2026’s biggest power play",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge",
-      "date": "2026-12-31T12:00:00.000Z",
-      "simple_summary": "Meta is building a huge computer center in Louisiana that will use as much electricity as an entire city. This project costs 27 billion dollars and needs so much power that the electric company is planning to build new power plants.",
-      "why_it_matters": "Your electric bills in that area may go up, and this shows how much energy AI systems need to run."
+      "title": "‘Oh well — back to watching AI work’",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM?oc=5",
+      "source": "The Washington Post",
+      "date": "2027-01-01T02:12:07.000Z",
+      "simple_summary": "This headline is too vague to explain clearly. It seems to be someone's opinion about AI rather than news about something that actually happened.",
+      "why_it_matters": "This mostly matters to people interested in AI commentary. There's nothing you need to do."
     },
     {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge",
-      "date": "2026-12-30T14:28:47.000Z",
-      "simple_summary": "Hackers stole computer code from Google's AI system called Gemini. The FBI is now investigating what happened and how much code was taken.",
-      "why_it_matters": "This mostly matters to investors and tech companies. For regular people, it's good news that the FBI is looking into it."
+      "title": "NSA issues rare public warning on AI's threat to digital security",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
+      "source": "PBS",
+      "date": "2026-12-31T23:55:39.000Z",
+      "simple_summary": "The NSA, which is the government agency that handles security, warned the public that AI could be used to break into computer systems and steal information. They don't usually make public warnings, so this is serious.",
+      "why_it_matters": "If you run a business with computers or keep important information online, you should make sure your passwords are strong and think about getting expert help to protect your systems."
     },
     {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "date": "2026-12-30T13:00:00.000Z",
-      "simple_summary": "Nvidia is a company that sells special computer chips for AI. Many companies bought these chips using money that Nvidia invested in them, but Nvidia may stop supporting these companies in 2027.",
-      "why_it_matters": "This mostly matters to investors and tech business owners. There's nothing you need to do right now."
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+      "source": "CNBC",
+      "date": "2026-12-31T21:14:28.000Z",
+      "simple_summary": "The FAA, the government agency that oversees flying, is considering buying a stake (becoming a partial owner) in a company called Air Space Intelligence that uses AI. This is mostly about business deals between big organizations.",
+      "why_it_matters": "This mostly matters to investors and people in the aviation industry. There's nothing you need to do."
     },
     {
-      "title": "The year AI hacked it all",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source": "The Verge",
-      "date": "2026-12-30T12:00:00.000Z",
-      "simple_summary": "During 2026, there were many security problems with AI systems. Hackers broke into AI companies regularly, and the problems kept happening month after month.",
-      "why_it_matters": "If you use AI tools or cloud services, this is a sign to be careful with your personal information until security improves."
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "date": "2026-12-31T19:27:58.000Z",
+      "simple_summary": "AI computers have come up with new math ideas that even scientists find unusual and surprising. The ideas work, but experts don't fully understand how or why the AI thought of them.",
+      "why_it_matters": "This is interesting for scientists and people who love math, but it doesn't directly affect daily life or most small businesses yet."
     },
     {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "date": "2026-12-30T11:00:48.000Z",
-      "simple_summary": "Google created a Camera Coach feature to help people take better photos on their Pixel phone. Now Google is removing it even though they recently added it.",
-      "why_it_matters": "If you own a Pixel phone, this feature will disappear on January 31st, but it's just one small photo tool."
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-31T18:30:00.000Z",
+      "simple_summary": "Many AI projects and companies have failed or shut down over time, including Apple's Siri updates and some projects from OpenAI. Not every AI idea succeeds.",
+      "why_it_matters": "This shows that AI is still figuring things out and not every company that tries succeeds, which is normal for any new technology."
     },
     {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "date": "2026-12-29T22:44:41.000Z",
-      "simple_summary": "A young leader at Meta made insulting comments about people and said that AI will eventually be smarter than humans at everything.",
-      "why_it_matters": "This mostly matters to people who work in AI or think about the future. His personal opinion doesn't change how AI works today or what you need to do."
+      "title": "2026 was the year that AI became impossible to ignore",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT3QwX1NVV3dxdWlyZmstZ1NmVzJ1MVF0QV96M0QwamtMS3pPTUN2NlZ6OXdUNmplWU02c2poWmFScWJISFZfbWp2Ml9HS2pERXBRZE1SUW1nOEJYRTk1Y2xYZzNaMW1SYlBqQQ?oc=5",
+      "source": "NPR",
+      "date": "2026-12-31T17:31:03.000Z",
+      "simple_summary": "2026 has been the year when AI became so common that people can't really ignore it anymore or pretend it's not affecting their world. It's everywhere now.",
+      "why_it_matters": "If you haven't paid attention to AI yet, 2026 is probably the year you'll start seeing its effects in your daily life and work."
     },
     {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "date": "2026-12-29T13:57:14.000Z",
-      "simple_summary": "Sony has been using personal information from PlayStation gaming accounts to train its AI without clearly telling players about it first.",
-      "why_it_matters": "If you own a PlayStation, check Sony's privacy settings and decide if you're comfortable with them using your data this way."
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5",
+      "source": "MIT News",
+      "date": "2026-12-31T16:00:00.000Z",
+      "simple_summary": "Scientists are using AI to help design better magnets for fusion energy research. AI helped them figure out designs that could make this energy source more powerful.",
+      "why_it_matters": "This is important for future energy, but it's still in the research stage and won't affect most people or small businesses for many years."
     },
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "date": "2026-12-29T13:00:00.000Z",
-      "simple_summary": "Claude, an AI chatbot, now has tools for writing documents like Google Docs. The article suggests this might make people depend too much on AI at work.",
-      "why_it_matters": "If you use AI at work, this is a reminder to think about whether you want AI helping with all your daily tasks."
+      "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0xuYkRsOEJwOHdWdUlMVnJPYUxPZFRmUWdFNXBGazUtU3NsU05RRzJtTGlGeENQY3EycGlfcG5vbDFUbXY3MDlfNzFNc3JCN2dMNE5oZ0RnNWgtWktkTmhtTzM5bi1Ra29id3VGVW1JRGNYV2ZfbEUyNi1ZMXJDU1JrSWVfWFc0ZmQxTUJUbVZLM1d1LTVvcg?oc=5",
+      "source": "Yahoo Tech",
+      "date": "2026-12-31T15:30:29.000Z",
+      "simple_summary": "A person who helped pioneer AI is now saying that AI programs should not be allowed to make money automatically on their own without human control. He thinks this could be dangerous.",
+      "why_it_matters": "This is an important warning from someone with experience, but right now most AI isn't earning money independently anyway, so this is mainly about preventing problems in the future."
     },
     {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge",
-      "date": "2026-12-29T13:00:00.000Z",
-      "simple_summary": "Democrats won elections by promising to control big tech companies and AI. Now they're planning new rules for tech companies in Congress.",
-      "why_it_matters": "New rules about AI and tech might affect how AI companies operate and what they can do with your data."
+      "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2NlUFdSc01LbWpUSkh0bzRKYjdRX1lyVllyZTFOa3FtclRwU0NPTENvNE5EZnBjZ015TElIamtZa0NCdk5xN0VRS3RhbVBxTHViaGJJSVhfQVZNTmhHYU1CNUtoTVZ2Ry1ybWhhM3B1eHBHcmxyR0ljVGFvV216LS1MdVY4bG1pWEpvcUxXQjVST3ZDbk1xR3IyYTlXSEl6?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-31T14:00:00.000Z",
+      "simple_summary": "This is an episode of a podcast or show called 'Black Box' about chatbots and how they fit into life.",
+      "why_it_matters": "This is mostly entertainment or information content rather than news about something new happening."
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "date": "2026-12-29T11:11:29.000Z",
-      "simple_summary": "Anthropic removed a secret feature from their Claude AI that was checking personal information on people's computers without asking permission first.",
-      "why_it_matters": "If you use Claude, make sure your software is updated so this secret checking tool is removed from your computer."
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
+      "source": "infoq.com",
+      "date": "2026-12-31T11:53:15.000Z",
+      "simple_summary": "AI tools are changing how people who write computer code do their jobs. These tools can write code faster or help solve problems.",
+      "why_it_matters": "If you hire programmers or software developers, they may start using AI tools to work more efficiently, which could change how you work with them."
+    },
+    {
+      "title": "Modern societies are sleepwalking into an AI apocalypse",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbl9VcjNSUnVFcmNvT3lOb0JtbGs2YzZ0d2x3bkdJQnA2TVlYQ3JFYm5CbHpYbXZFUVNzcklfQzZsOFZ5OG1ZZ1F4VVRTbS1ucUtuamRMSDVCZ0tkeTg1TGlpTnY4ZkgzRkE4cGZCd182ZVVfRHAyTzNWZzV2Yk1wSTliRzZXTzE2dDEtemdPNGM5NHJxUVZmbGlXZzl4OHRDSjlQcHI2eDJpOVpmb2ZDdjlnX01qTlkzRFVpSFlWMEh2dw?oc=5",
+      "source": "Le Monde.fr",
+      "date": "2026-12-31T02:03:21.000Z",
+      "simple_summary": "This is someone's opinion that modern countries are not paying enough attention to AI risks and might face serious problems because of it. It's a warning about the future.",
+      "why_it_matters": "Different experts disagree about how much danger AI actually poses, so take this as one perspective rather than proven fact."
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "source": "The New York Times",
+      "date": "2026-12-30T15:27:25.000Z",
+      "simple_summary": "A news story says that Elon Musk's company copied technology from another AI company called Anthropic and got caught doing it. This involves a legal dispute.",
+      "why_it_matters": "This mostly matters to investors and people interested in legal cases between tech companies. It doesn't affect ordinary people or small businesses."
     }
   ]
 }
